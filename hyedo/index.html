@@ -270,9 +270,10 @@ h2{font-family:var(--serif);font-size:clamp(1.65rem,2.7vw,2.35rem);line-height:1
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
 .tags span{font-size:11.5px;color:var(--green);background:var(--green-soft);padding:4px 10px;border-radius:2px;font-weight:500}
 .person.small .person-body{padding:26px 28px}
-.person-photo.noimg{justify-content:center;gap:30px;padding:34px 0 0}
+.person-photo.noimg{justify-content:space-between;padding:34px 0 0}
+.person-photo.noimg .mono-eyebrow{margin:0;padding:0 18px;text-align:center;font-size:10.5px;letter-spacing:.22em;color:rgba(159,214,199,.85);line-height:1.7}
 .person-photo.noimg .mono{
-  margin:0 auto;width:132px;height:132px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  margin:auto;width:132px;height:132px;border-radius:50%;display:flex;align-items:center;justify-content:center;
   font-family:var(--serif);font-size:44px;letter-spacing:.04em;color:#fff;
   border:1px solid rgba(159,214,199,.45);background:rgba(255,255,255,.04);
 }
@@ -720,6 +721,7 @@ html[lang="en"] .res-card > .en{display:none}
         <article class="person">
           <div class="person-main">
             <aside class="person-photo noimg">
+              <p class="mono-eyebrow">SOCIAL IMPACT &amp; SOCIAL BUSINESS</p>
               <div class="mono" aria-hidden="true">DK</div>
               <div class="photo-cap">
                 <p class="person-role" data-ko="연구소장 · Institute Director" data-en="Institute Director">연구소장 · Institute Director</p>
