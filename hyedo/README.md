@@ -1,6 +1,6 @@
-# 글로벌미래도시연구소 홈페이지 시안
+# 미래도시전략연구소 홈페이지
 
-Global Future City Research Institute — 국문·영문 홈페이지 시안
+Institute for Future Urban Strategy (IFUS) — 국문·영문 홈페이지
 공개 주소: https://books.linsk.co.kr/hyedo/
 
 ## 파일 구성
@@ -10,6 +10,8 @@ Global Future City Research Institute — 국문·영문 홈페이지 시안
 | `index.html` | 전체 페이지 (한 파일에 스타일·스크립트 포함) |
 | `favicon.svg` | 브라우저 탭 아이콘 (로고 심볼) |
 | `assets/jihye-nam.jpg` | 남지혜 박사(대표이사 · 공동연구원 및 자문) 프로필 사진 — People 두 번째 카드 |
+| `data/archive.json` | 연구 아카이브 공개 데이터 (학술논문·출판물·보고서·특허·보도자료). **공개 가능한 항목만** 담습니다 |
+| `admin/index.html` | 아카이브 편집·JSON 내보내기 도구 (`noindex`, 공개 메뉴에 연결하지 않음) |
 
 외부 라이브러리 없이 정적 파일만으로 동작합니다. GitHub Pages(`main` 브랜치 루트)에 그대로 배포됩니다.
 
@@ -42,16 +44,30 @@ Global Future City Research Institute — 국문·영문 홈페이지 시안
 
 ## 표기 원칙 (수정 시 지켜 주세요)
 
-- 연구소는 **(주)혜도씨앤씨 부설** 연구소이며(국문 `(주)혜도씨앤씨 부설` / 영문 `Affiliated with HYEDO C&C Co., Ltd.`), 정부 공인 기업부설연구소가 아닙니다. 이 문구는 About·Footer·JSON-LD(`parentOrganization: HYEDO C&C Co., Ltd.`)에 유지합니다.
-- `혜도` · `HYEDO` 는 **연구소 명칭으로는 쓰지 않습니다**(구 명칭). 소속 법인 표기로만 `(주)혜도씨앤씨` / `HYEDO C&C Co., Ltd.`를 씁니다.
-- 연구소명은 국문 **글로벌미래도시연구소**, 영문 **Global Future City Research Institute**, 배지·서브 문구는 **GLOBAL URBAN FUTURES**로 통일합니다(2026-11-29 확정).
-- 논문·저서는 **개인 연구실적(설립 이전)** 과 **연구소 설립 이후 성과(2026.12~)** 로 나누어 표기합니다. 설립 이전 실적은 **공동연구원 남지혜 박사 개인 실적**으로만 쓰고 연구소 성과로 옮겨 적지 않습니다.
+- 연구소는 **㈜혜도씨앤씨 부설 사내 연구소**이며(영문 `Affiliated with HYEDO C&C Co., Ltd.`), **정부 공식 인정 기업부설연구소가 아닙니다**. 이 문구는 About·Footer·JSON-LD(`parentOrganization: HYEDO C&C Co., Ltd.`)에 유지합니다.
+- 연구소명은 국문 **미래도시전략연구소**, 영문 **Institute for Future Urban Strategy (IFUS)**, 슬로건 **도시의 미래와 자본의 가치를 연구합니다** / **Researching the Future of Cities and the Value of Capital**, 배지 문구는 **GLOBAL URBAN FUTURES**입니다(2026-11-30 최종 확정).
+- `연구전담요원` · `정부 인증` · `세액공제 대상` 표현은 쓰지 않습니다.
+- 4대 연구영역: **TRACK 01 미래도시 및 도시전략 · TRACK 02 부동산 및 AI 프롭테크 · TRACK 03 경제·자본·임팩트 투자 · TRACK 04 기업경영 및 사회혁신**.
+- 소장·공동연구원의 개인 논문·저서와 이전 경력은 **[개인 연구]**, ㈜혜도씨앤씨가 수행한 연구는 **[법인 연구]**로 구분합니다. 두 법인(㈜혜도씨앤씨·㈜린스크)의 연구비·인력·성과는 합산하지 않습니다.
+- 헤더는 2단(브랜드 줄 + 메뉴 줄)이고 메뉴는 10개입니다. 10개가 한 줄에 들어가지 않는 폭에서는 자동으로 두 줄로 접히고, 1080px 이하에서는 햄버거 메뉴로 바뀝니다.
 - 확인되지 않은 협력기관·연구실적·법인정보를 채워 넣지 않습니다. 확정된 뒤에 해당 자리에만 기입합니다.
 - 2027년 과제는 "착수 예정"으로 표시하며, 수주·협약이 끝나기 전에는 "진행 중"으로 바꾸지 않습니다.
 
 ## 미리보기 스크린샷
 
 `downloads/hyedo_institute/screenshots/` 에 데스크톱(1440px)·모바일(390px) 국문·영문 캡처가 있습니다.
+
+## 2026-11-30 연구소명·구조 최종 개편 (대표 지시)
+
+- 연구소명 **`미래도시전략연구소` / `Institute for Future Urban Strategy (IFUS)`**, 슬로건 **`도시의 미래와 자본의 가치를 연구합니다.` / `Researching the Future of Cities and the Value of Capital.`**
+- 출범 예정일 **2026년 12월 14일**, 소속 **㈜혜도씨앤씨**, 연구소장 **김동욱 박사**, 대표이사 **남지혜 박사**
+- 연구영역을 4개 트랙으로 재편: TRACK 01 미래도시 및 도시전략 / TRACK 02 부동산 및 AI 프롭테크 / TRACK 03 경제·자본·임팩트 투자 / TRACK 04 기업경영 및 사회혁신
+- 김동욱 소장의 사회적 가치·임팩트 투자·소셜 비즈니스 전문성을 About 본문과 TRACK 03·04의 중심에 배치
+- 헤더 메뉴 10개(2단 헤더): 연구소 소개 / 연구소장 및 연구진 / 연구영역 / 연구과제 / 학술논문 / 연구보고서 및 정책 브리프 / 특허 및 기술개발 / 전문서적 및 출판물 / 보도자료 / 공동연구 및 연구용역 문의
+- 섹션: 01 소개 · 02 소장 및 연구진 · 03 연구영역 · 04 연구과제 · 05 학술논문·전문서적 및 출판물 · 06 연구보고서 및 정책 브리프 · 07 특허 및 기술개발 · 08 보도자료 · 09 공동연구 및 협력 · 10 문의
+- **연구 아카이브**: `data/archive.json`(11개 필드 + ISBN) + `admin/index.html`(편집·내보내기, `noindex`). 홈페이지는 이 JSON을 읽어 05·06·07·08 목록을 다시 그리며, 스크립트가 없거나 파일을 못 읽으면 정적 스냅샷이 그대로 보입니다.
+- **보안**: 공개 HTML·JSON에 미발표 원고, 출원 전 기술자료, 개인정보, 임대자산 규모·임차인 정보, 법인 재무정보를 넣지 않습니다. 관리자 도구는 인증 기능이 없으므로 접근 통제는 GitHub 저장소 쓰기 권한으로 합니다.
+- 제목·메타·OG·JSON-LD(`foundingDate: 2026-12-14`)·카피라이트 일괄 갱신
 
 ## 2026-11-30 연구소장 경력 1건 추가 (대표 지시)
 
@@ -77,7 +93,7 @@ Global Future City Research Institute — 국문·영문 홈페이지 시안
 
 - 소속 법인: `(주)린스크 부설` / `Affiliated with LINSK Inc.` → **`(주)혜도씨앤씨 부설` / `Affiliated with HYEDO C&C Co., Ltd.`**
 - 반영 위치: meta description, JSON-LD `parentOrganization`, 히어로 아이브로, About 본문·개요표, 표시 기준 안내, 문의처 안내, Footer
-- 연구소 이름(`글로벌미래도시연구소` / `Global Future City Research Institute`)은 그대로 유지
+- 연구소 이름은 2026-11-30 **`미래도시전략연구소` / `Institute for Future Urban Strategy (IFUS)`**로 최종 변경 (이전 명칭 `글로벌미래도시연구소`)
 
 ## 2026-11-29 소속·트랙 표기 수정
 
