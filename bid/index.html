@@ -127,7 +127,7 @@ table.t .agg{white-space:normal;min-width:130px;max-width:230px;color:var(--body
 .starbtn{font-size:16px;line-height:1;padding:3px 2px;color:#C3CED9;transition:.12s}
 .starbtn:hover{transform:scale(1.14)}
 .starbtn.on{color:#E0A32A;text-shadow:0 0 10px rgba(224,163,42,.4)}
-.excl{display:inline-flex;align-items:center;gap:5px;font-size:11px;color:var(--muted)}
+.excl{display:inline-flex;align-items:center;gap:5px;font-size:11px;color:var(--muted);white-space:nowrap}
 .excl input{accent-color:#C0553F;width:14px;height:14px}
 tr.excluded td{opacity:.45}
 tr.excluded td.nm{text-decoration:line-through}
@@ -159,7 +159,7 @@ tr.excluded td.nm{text-decoration:line-through}
 .judge.warn{background:rgba(199,154,59,.2);color:#F5C86A;border:1px solid rgba(199,154,59,.5)}
 .judge.bad{background:rgba(192,85,63,.24);color:#FFA79A;border:1px solid rgba(192,85,63,.55)}
 .slider-wrap{margin-top:4px}
-input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:8px;border-radius:99px;background:linear-gradient(90deg,#C9D6E3 0%,#C9D6E3 16.6%,#0F9B74 16.6%,#0F9B74 50%,#C9D6E3 50%,#C9D6E3 83.3%,#C9A34B 83.3%,#C9A34B 100%);outline:none;margin:10px 0 6px}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:8px;border-radius:99px;background:linear-gradient(90deg,#C9D6E3 0%,#C9D6E3 41.7%,#0F9B74 41.7%,#0F9B74 75%,#C9A34B 75%,#C9A34B 100%);outline:none;margin:10px 0 6px}
 input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;border-radius:50%;background:#fff;border:3px solid #0F9B74;box-shadow:0 2px 8px rgba(11,35,56,.3);cursor:grab}
 input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:#fff;border:3px solid #0F9B74;cursor:grab}
 .slider-scale{display:flex;justify-content:space-between;font-size:10.5px;color:var(--faint);font-variant-numeric:tabular-nums;margin-top:2px}
@@ -246,7 +246,7 @@ footer .fbox{border-top:1px solid var(--line);padding-top:14px;display:flex;just
   table.t tr{border:1px solid var(--line);border-radius:12px;margin:9px 10px;padding:6px 4px 8px;background:#fff;box-shadow:0 1px 2px rgba(11,35,56,.04)}
   table.t td{border:0;padding:5px 10px;white-space:normal;display:flex;gap:10px;align-items:flex-start}
   table.t td::before{content:attr(data-l);flex:none;width:62px;font-size:10.5px;font-weight:800;color:var(--faint);padding-top:2px;letter-spacing:.2px}
-  table.t td.nm{font-size:13.5px;min-width:0;max-width:none;padding-top:7px}
+  table.t td.nm{font-size:13.5px;min-width:0;max-width:none;padding-top:7px;display:block}
   table.t td.nm::before{display:none}
   table.t td.nm .src{margin-top:3px}
   table.t td.agg{font-size:12px;min-width:0;max-width:none}
@@ -357,7 +357,7 @@ footer .fbox{border-top:1px solid var(--line);padding-top:14px;display:flex;just
               <th>마감일시</th>
               <th>입찰일시</th>
               <th style="text-align:center;width:44px">관심</th>
-              <th style="width:60px">제외</th>
+              <th style="width:76px">제외</th>
             </tr>
           </thead>
           <tbody id="tbody"></tbody>
