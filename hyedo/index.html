@@ -1407,6 +1407,7 @@ html[lang="en"] .res-card > .en{display:none}
     papers:{ko:'학술논문',en:'Paper'}, books:{ko:'전문서적·출판물',en:'Book'},
     reports:{ko:'연구보고서',en:'Report'}, patents:{ko:'특허',en:'Patent'}, press:{ko:'보도자료',en:'Press'}
   };
+  var STATUS_EN = {'기획':'Planned','연구 중':'In progress','투고':'Submitted','심사 중':'Under review','게재 확정':'Accepted','발간 예정':'Forthcoming','발간 완료':'Published'};
   var ARC_LISTS = {papers:'papersList', books:'booksList', reports:'reportsList', patents:'patentsList', press:'pressList'};
   var ARC_EMPTY = {reports:'reportsEmpty', patents:'patentsEmpty', press:'pressEmpty'};
   function arcEsc(v){
@@ -1432,7 +1433,8 @@ html[lang="en"] .res-card > .en{display:none}
         var abs = lang === 'en' ? (it.abstract_en || '') : (it.abstract_ko || '');
         var own = it.ownership === '법인 연구' ? (lang === 'en' ? 'Corporate research' : it.ownership)
                                               : (lang === 'en' ? 'Personal research' : it.ownership);
-        var kind = [CAT_LABEL[cat] ? CAT_LABEL[cat][lang] : cat, own, it.status].filter(Boolean).join(' · ');
+        var stat = lang === 'en' ? (STATUS_EN[it.status] || it.status || '') : (it.status || '');
+        var kind = [CAT_LABEL[cat] ? CAT_LABEL[cat][lang] : cat, own, stat].filter(Boolean).join(' · ');
         var meta = [it.author, it.publisher, it.date, it.isbn ? 'ISBN ' + it.isbn : ''].filter(Boolean).join(' · ');
         var links = '';
         if (it.doi) links += '<a href="' + arcEsc(it.doi.indexOf('http') === 0 ? it.doi : 'https://doi.org/' + it.doi) + '" target="_blank" rel="noopener">DOI</a>';
