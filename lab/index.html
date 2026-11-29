@@ -1602,6 +1602,13 @@ section[id]{scroll-margin-top:92px}
       btns[j].classList.toggle('on', on);
       btns[j].setAttribute('aria-pressed', on ? 'true' : 'false');
     }
+    var mb = document.getElementById('menuBtn');
+    if (mb){
+      var openNow = mb.getAttribute('aria-expanded') === 'true';
+      mb.setAttribute('aria-label', lang === 'en'
+        ? (openNow ? 'Close menu' : 'Open menu')
+        : (openNow ? '메뉴 닫기' : '메뉴 열기'));
+    }
     document.title = META[lang].title;
     var md = document.querySelector('meta[name="description"]');
     if (md) md.setAttribute('content', META[lang].desc);
