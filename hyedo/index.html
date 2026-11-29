@@ -270,6 +270,13 @@ h2{font-family:var(--serif);font-size:clamp(1.65rem,2.7vw,2.35rem);line-height:1
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
 .tags span{font-size:11.5px;color:var(--green);background:var(--green-soft);padding:4px 10px;border-radius:2px;font-weight:500}
 .person.small .person-body{padding:26px 28px}
+.person-photo.noimg{justify-content:space-between}
+.person-photo.noimg .mono{
+  margin:auto;width:132px;height:132px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  font-family:var(--serif);font-size:44px;letter-spacing:.04em;color:#fff;
+  border:1px solid rgba(159,214,199,.45);background:rgba(255,255,255,.04);
+}
+.small-photo{width:74px;height:74px;border-radius:50%;object-fit:cover;object-position:50% 16%;margin-bottom:18px;border:1px solid var(--line)}
 .avatar{
   width:64px;height:64px;border-radius:50%;background:var(--navy);color:#fff;
   display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:20px;letter-spacing:.02em;
@@ -650,7 +657,7 @@ html[lang="en"] .res-card > .en{display:none}
         <div class="about-body">
           <p data-ko="도시 문제는 한 분야의 언어로 풀리지 않습니다. 부동산 시장의 숫자, 외국인이 정착하는 동네의 조건, 도시 브랜드가 만들어지는 방식, 국제 교류가 남기는 관계는 서로 맞물려 있습니다. 연구소는 이 맞물림을 하나의 연구 단위로 봅니다." data-en="Urban problems are not solved in the language of one field. Real estate numbers, the conditions of the neighbourhood where a foreign resident settles, the way a city brand is made, and the relationships that international exchange leaves behind are interlocked. We treat that interlocking as a single unit of research.">도시 문제는 한 분야의 언어로 풀리지 않습니다. 부동산 시장의 숫자, 외국인이 정착하는 동네의 조건, 도시 브랜드가 만들어지는 방식, 국제 교류가 남기는 관계는 서로 맞물려 있습니다. 연구소는 이 맞물림을 하나의 연구 단위로 봅니다.</p>
           <p data-ko="방법은 현장에서 시작합니다. 유학생·이주민·임차인·소규모 자산가처럼 정책의 사각에 놓인 사람들의 조건을 먼저 확인하고, 설문과 인터뷰, 공개 데이터, 정책 문서를 함께 검토합니다. 결론은 읽히는 보고서와 정책 브리프, 그리고 필요하면 논문으로 공개합니다." data-en="Our method starts in the field. We first examine the conditions of people often left at the edge of policy — international students, migrants, tenants, small-scale asset holders — and read survey and interview data together with public statistics and policy documents. Findings are published as readable reports, policy briefs and, where appropriate, journal articles.">방법은 현장에서 시작합니다. 유학생·이주민·임차인·소규모 자산가처럼 정책의 사각에 놓인 사람들의 조건을 먼저 확인하고, 설문과 인터뷰, 공개 데이터, 정책 문서를 함께 검토합니다. 결론은 읽히는 보고서와 정책 브리프, 그리고 필요하면 논문으로 공개합니다.</p>
-          <p data-ko="연구소는 <strong>(주)혜도씨앤씨 부설</strong>로 출범합니다. 별도 법인을 세우지 않고 혜도씨앤씨의 인력과 사업 경험을 토대로 하며, 연구 성과는 연구소 명의로 관리합니다. 출범 이후의 성과와 설립 이전의 개인 연구실적은 명확히 구분해 공개합니다." data-en="The institute launches as a research body <strong>affiliated with HYEDO C&amp;C Co., Ltd.</strong> No separate legal entity is created; the institute builds on the people and business experience of HYEDO C&amp;C, and manages its research output under the institute's name. Post-launch output is clearly separated from the director's earlier personal research record.">연구소는 <strong>(주)혜도씨앤씨 부설</strong>로 출범합니다. 별도 법인을 세우지 않고 혜도씨앤씨의 인력과 사업 경험을 토대로 하며, 연구 성과는 연구소 명의로 관리합니다. 출범 이후의 성과와 설립 이전의 개인 연구실적은 명확히 구분해 공개합니다.</p>
+          <p data-ko="연구소는 <strong>(주)혜도씨앤씨 부설</strong>로 출범합니다. 별도 법인을 세우지 않고 혜도씨앤씨의 인력과 사업 경험을 토대로 하며, 연구 성과는 연구소 명의로 관리합니다. 출범 이후의 성과와 설립 이전의 개인 연구실적은 명확히 구분해 공개합니다." data-en="The institute launches as a research body <strong>affiliated with HYEDO C&amp;C Co., Ltd.</strong> No separate legal entity is created; the institute builds on the people and business experience of HYEDO C&amp;C, and manages its research output under the institute's name. Post-launch output is clearly separated from earlier personal research records.">연구소는 <strong>(주)혜도씨앤씨 부설</strong>로 출범합니다. 별도 법인을 세우지 않고 혜도씨앤씨의 인력과 사업 경험을 토대로 하며, 연구 성과는 연구소 명의로 관리합니다. 출범 이후의 성과와 설립 이전의 개인 연구실적은 명확히 구분해 공개합니다.</p>
 
           <div class="pillars">
             <div>
@@ -679,8 +686,9 @@ html[lang="en"] .res-card > .en{display:none}
               <div class="row"><dt data-ko="영문명" data-en="English">영문명</dt><dd>Global Future City Research Institute</dd></div>
               <div class="row"><dt data-ko="소속" data-en="Affiliation">소속</dt><dd data-ko="(주)혜도씨앤씨 부설" data-en="Affiliated with HYEDO C&amp;C Co., Ltd.">(주)혜도씨앤씨 부설</dd></div>
               <div class="row"><dt data-ko="출범 목표" data-en="Launch target">출범 목표</dt><dd data-ko="2026년 12월" data-en="December 2026">2026년 12월</dd></div>
-              <div class="row"><dt data-ko="대표이사 겸 연구소장" data-en="Director &amp; CEO">대표이사 겸 연구소장</dt><dd data-ko="남지혜 박사" data-en="Jihye Nam, Ph.D.">남지혜 박사</dd></div>
-              <div class="row"><dt data-ko="공동연구 및 사업화 담당" data-en="Joint Research &amp; Commercialization">공동연구 및 사업화 담당</dt><dd data-ko="김동욱" data-en="Dongwook Kim">김동욱</dd></div>
+              <div class="row"><dt data-ko="연구소장" data-en="Institute Director">연구소장</dt><dd data-ko="김동욱 박사" data-en="Dong-Uk Kim, Ph.D.">김동욱 박사</dd></div>
+              <div class="row"><dt data-ko="공동연구·사업화 총괄" data-en="Joint Research &amp; Commercialization">공동연구·사업화 총괄</dt><dd data-ko="김동욱 박사" data-en="Dong-Uk Kim, Ph.D.">김동욱 박사</dd></div>
+              <div class="row"><dt data-ko="대표이사 ((주)혜도씨앤씨)" data-en="CEO, HYEDO C&amp;C Co., Ltd.">대표이사 ((주)혜도씨앤씨)</dt><dd data-ko="남지혜 박사" data-en="Jihye Nam, Ph.D.">남지혜 박사</dd></div>
               <div class="row"><dt data-ko="연구전담요원" data-en="Research personnel">연구전담요원</dt><dd data-ko="미확정 — 두 사람은 연구전담요원으로 신고·인정된 자가 아닙니다" data-en="Not registered — neither is a certified research-dedicated staff member">미확정 — 두 사람은 연구전담요원으로 신고·인정된 자가 아닙니다</dd></div>
               <div class="row"><dt data-ko="연구분야" data-en="Research">연구분야</dt><dd data-ko="도시브랜딩, 외국인 주거, 건설기업 경영사례, 가족기업 승계, 부동산 자산관리 (5대 핵심) + 인구·미래도시, AI·프롭테크, 국제협력, 지속가능도시 (연계)" data-en="Urban branding, migrant housing, construction-firm management cases, family-business succession, real-asset management (five core) + demography, AI &amp; proptech, international cooperation, sustainable cities">도시브랜딩, 외국인 주거, 건설기업 경영사례, 가족기업 승계, 부동산 자산관리 (5대 핵심) + 인구·미래도시, AI·프롭테크, 국제협력, 지속가능도시 (연계)</dd></div>
               <div class="row"><dt data-ko="소재지" data-en="Location">소재지</dt><dd><span class="todo" data-ko="[확인 후 업데이트 예정]" data-en="[To be updated]">[확인 후 업데이트 예정]</span></dd></div>
@@ -704,35 +712,36 @@ html[lang="en"] .res-card > .en{display:none}
         <div>
           <p class="eyebrow">People</p>
           <h2 id="people-h" data-ko="연구진" data-en="People">연구진</h2>
-          <p class="sec-lead" data-ko="출범 단계의 연구소는 대표이사 겸 연구소장과 공동연구 및 사업화 담당으로 시작합니다. 두 사람 모두 현재 연구전담요원으로 신고·인정된 자가 아니며, 충원 계획은 연구과제 확정에 맞춰 순차적으로 공개합니다." data-en="The institute begins with a director (who is also the CEO) and a joint-research and commercialisation colleague. Neither is currently registered as research-dedicated staff, and further appointments will be announced as the research programme is confirmed.">출범 단계의 연구소는 대표이사 겸 연구소장과 공동연구 및 사업화 담당으로 시작합니다. 두 사람 모두 현재 연구전담요원으로 신고·인정된 자가 아니며, 충원 계획은 연구과제 확정에 맞춰 순차적으로 공개합니다.</p>
+          <p class="sec-lead" data-ko="출범 단계의 연구소는 연구소장(공동연구·사업화 총괄 겸임)과, 연구소를 부설한 (주)혜도씨앤씨 대표이사의 공동연구·자문으로 시작합니다. 두 사람 모두 현재 연구전담요원으로 신고·인정된 자가 아니며, 충원 계획은 연구과제 확정에 맞춰 순차적으로 공개합니다." data-en="The institute begins with its director — who also heads joint research and commercialisation — and the CEO of HYEDO C&amp;C, the company that hosts the institute, in a joint-research and advisory role. Neither is currently registered as research-dedicated staff, and further appointments will be announced as the research programme is confirmed.">출범 단계의 연구소는 연구소장(공동연구·사업화 총괄 겸임)과, 연구소를 부설한 (주)혜도씨앤씨 대표이사의 공동연구·자문으로 시작합니다. 두 사람 모두 현재 연구전담요원으로 신고·인정된 자가 아니며, 충원 계획은 연구과제 확정에 맞춰 순차적으로 공개합니다.</p>
         </div>
       </div>
 
       <div class="people-grid">
         <article class="person">
           <div class="person-main">
-            <aside class="person-photo">
-              <img src="assets/jihye-nam.jpg" alt="남지혜 박사 프로필 사진" width="880" height="1100">
+            <aside class="person-photo noimg">
+              <div class="mono" aria-hidden="true">DK</div>
               <div class="photo-cap">
-                <p class="person-role" data-ko="대표이사 겸 연구소장 · Director &amp; CEO" data-en="Director &amp; CEO">대표이사 겸 연구소장 · Director &amp; CEO</p>
-                <h3 data-ko="남지혜 박사" data-en="Jihye Nam, Ph.D.">남지혜 박사</h3>
-                <p class="en-name" data-ko="Jihye Nam, Ph.D." data-en="남지혜 박사">Jihye Nam, Ph.D.</p>
-                <p class="photo-meta" data-ko="국제학 박사 · 도시·주거·국제협력 연구" data-en="Ph.D. in International Studies · Cities, housing and international cooperation">국제학 박사 · 도시·주거·국제협력 연구</p>
+                <p class="person-role" data-ko="연구소장 · Institute Director" data-en="Institute Director">연구소장 · Institute Director</p>
+                <h3 data-ko="김동욱 박사" data-en="Dong-Uk Kim, Ph.D.">김동욱 박사</h3>
+                <p class="en-name" data-ko="Dong-Uk Kim, Ph.D." data-en="김동욱 박사">Dong-Uk Kim, Ph.D.</p>
+                <p class="photo-meta" data-ko="국제학 박사 · 소셜 임팩트·소셜 비즈니스 전문가" data-en="Ph.D. in International Studies · Social Impact &amp; Social Business Specialist">국제학 박사 · 소셜 임팩트·소셜 비즈니스 전문가</p>
               </div>
             </aside>
             <div class="person-body">
-              <p class="bio" data-ko="국제학 박사로 도시·주거·국제협력 연구와 기획을 함께 해 왔습니다. 부산대학교 국제전문대학원과 영산대학교 호텔컨벤션학과에서 겸임교수로 강의하고, 10년 차 PCO로 국제회의·도시 이벤트를 기획·운영해 왔습니다. (주)린스크와 출판사 린스크북스를 운영하며 연구 결과를 책과 콘텐츠로 옮기는 일을 해 왔습니다." data-en="A Ph.D. in International Studies, she has worked across research, planning and delivery in cities, housing and international cooperation. She lectures at Pusan National University's Graduate School of International Studies and at Youngsan University's Department of Hotel &amp; Convention, and has spent a decade as a PCO planning and running international conferences and city events. She runs LINSK Co., Ltd. and the publisher LINSK Books, turning research into books and public content.">국제학 박사로 도시·주거·국제협력 연구와 기획을 함께 해 왔습니다. 부산대학교 국제전문대학원과 영산대학교 호텔컨벤션학과에서 겸임교수로 강의하고, 10년 차 PCO로 국제회의·도시 이벤트를 기획·운영해 왔습니다. (주)린스크와 출판사 린스크북스를 운영하며 연구 결과를 책과 콘텐츠로 옮기는 일을 해 왔습니다.</p>
+              <p class="bio" data-ko="(주)혜도씨앤씨 부설 글로벌미래도시연구소 연구소장으로서 연구소의 연구 기획과 운영, 공동연구·사업화 총괄을 맡습니다. 소셜 임팩트·소셜 비즈니스 전문가로 (사)유누스코리아 이사장, 부산대학교 국제전문대학원 겸임교수, 한국사회적기업진흥원 자문위원을 지금 함께 맡고 있고, 그 전에는 사회적기업연구원에서 책임연구원으로 사회적기업가육성팀을 이끌었습니다. 사회적 가치와 사업성을 함께 보는 시각으로, 연구 과제가 실제 사업과 정책으로 이어지도록 협력기관과의 실무를 조율합니다." data-en="As director of the Global Future City Research Institute, affiliated with HYEDO C&amp;C Co., Ltd., he leads research planning and operations and oversees joint research and commercialisation. A social impact and social business specialist, he currently chairs Yunus Korea and serves as an adjunct professor at Pusan National University's Graduate School of International Studies and as an advisor to the Korea Social Enterprise Promotion Agency; before that he was a senior researcher and led the social entrepreneur development team at the Social Enterprise Research Institute. Bringing a view that holds social value and commercial viability together, he coordinates work with partner institutions so that research findings carry through into projects and policy.">(주)혜도씨앤씨 부설 글로벌미래도시연구소 연구소장으로서 연구소의 연구 기획과 운영, 공동연구·사업화 총괄을 맡습니다. 소셜 임팩트·소셜 비즈니스 전문가로 (사)유누스코리아 이사장, 부산대학교 국제전문대학원 겸임교수, 한국사회적기업진흥원 자문위원을 지금 함께 맡고 있고, 그 전에는 사회적기업연구원에서 책임연구원으로 사회적기업가육성팀을 이끌었습니다. 사회적 가치와 사업성을 함께 보는 시각으로, 연구 과제가 실제 사업과 정책으로 이어지도록 협력기관과의 실무를 조율합니다.</p>
               <ul class="cvlist">
-                <li><span class="k" data-ko="학력" data-en="Education">학력</span><span data-ko="부산대학교 국제전문대학원 국제학 박사 · 이화여자대학교 경영전문대학원 석사 · Griffith University 호텔·이벤트경영 학사" data-en="Ph.D. in International Studies, Pusan National University · M.B.A., Ewha Womans University · B.A. in Hotel &amp; Event Management, Griffith University">부산대학교 국제전문대학원 국제학 박사 · 이화여자대학교 경영전문대학원 석사 · Griffith University 호텔·이벤트경영 학사</span></li>
-                <li><span class="k" data-ko="경력" data-en="Career">경력</span><span data-ko="(주)린스크 대표 · 린스크북스 대표 · 나무컨벤션 대표(PCO) · 부산대 국제전문대학원 겸임교수(2023~) · 영산대 호텔컨벤션학과 겸임교수(2026~)" data-en="CEO, LINSK Co., Ltd. · Publisher, LINSK Books · CEO, Namoo Convention (PCO) · Adjunct Professor, Pusan National University (2023–) · Adjunct Professor, Youngsan University (2026–)">(주)린스크 대표 · 린스크북스 대표 · 나무컨벤션 대표(PCO) · 부산대 국제전문대학원 겸임교수(2023~) · 영산대 호텔컨벤션학과 겸임교수(2026~)</span></li>
-                <li><span class="k" data-ko="활동" data-en="Service">활동</span><span data-ko="국회 보좌진(2010–2013) · (사)한국MICE관광학회 업계이사(2023.03–2025.02) · 부산형 RISE·글로컬 사업 기획" data-en="National Assembly aide (2010–2013) · Industry Director, Korea MICE Tourism Society (2023.03–2025.02) · Programme planning for Busan RISE and Glocal projects">국회 보좌진(2010–2013) · (사)한국MICE관광학회 업계이사(2023.03–2025.02) · 부산형 RISE·글로컬 사업 기획</span></li>
-                <li><span class="k" data-ko="저서" data-en="Books">저서</span><span data-ko="《내 안에 피어나는 꽃을 믿어》 · 《AI 시대의 이벤트 기획과 운영》 외" data-en="Still Blooming · Event Planning and Operations in the Age of AI">《내 안에 피어나는 꽃을 믿어》 · 《AI 시대의 이벤트 기획과 운영》 외</span></li>
+                <li><span class="k" data-ko="직함" data-en="Title">직함</span><span data-ko="(주)혜도씨앤씨 부설 글로벌미래도시연구소 연구소장 · 공동연구·사업화 총괄" data-en="Director, Global Future City Research Institute (affiliated with HYEDO C&amp;C Co., Ltd.) · Head of Joint Research &amp; Commercialization">(주)혜도씨앤씨 부설 글로벌미래도시연구소 연구소장 · 공동연구·사업화 총괄</span></li>
+                <li><span class="k" data-ko="분야" data-en="Field">분야</span><span data-ko="소셜 임팩트·소셜 비즈니스 전문가 (Social Impact &amp; Social Business Specialist)" data-en="Social Impact &amp; Social Business Specialist">소셜 임팩트·소셜 비즈니스 전문가 (Social Impact &amp; Social Business Specialist)</span></li>
+                <li><span class="k" data-ko="학력" data-en="Education">학력</span><span data-ko="부산대학교 국제전문대학원 국제지역협력전공 석사 · 국제학 박사(2022)" data-en="M.A. in International Area Cooperation and Ph.D. in International Studies, Pusan National University (2022)">부산대학교 국제전문대학원 국제지역협력전공 석사 · 국제학 박사(2022)</span></li>
+                <li><span class="k" data-ko="경력" data-en="Career">경력</span><span data-ko="현) (사)유누스코리아 이사장(2024~) · 현) 부산대학교 국제전문대학원 겸임교수(2023~) · 현) 한국사회적기업진흥원 자문위원(2026~) · 전) 사회적기업연구원 책임연구원·사회적기업가육성팀 팀장(2016~2023)" data-en="Chair, Yunus Korea (2024–) · Adjunct Professor, Pusan National University Graduate School of International Studies (2023–) · Advisor, Korea Social Enterprise Promotion Agency (2026–) · Former Senior Researcher and Team Leader, Social Entrepreneur Development Team, Social Enterprise Research Institute (2016–2023)">현) (사)유누스코리아 이사장(2024~) · 현) 부산대학교 국제전문대학원 겸임교수(2023~) · 현) 한국사회적기업진흥원 자문위원(2026~) · 전) 사회적기업연구원 책임연구원·사회적기업가육성팀 팀장(2016~2023)</span></li>
+                <li><span class="k" data-ko="저서" data-en="Books">저서</span><span data-ko="《소셜 비즈니스 모델》(2025)" data-en="Social Business Models (2025)">《소셜 비즈니스 모델》(2025)</span></li>
               </ul>
               <div class="tags">
-                <span data-ko="도시브랜딩" data-en="Urban branding">도시브랜딩</span>
-                <span data-ko="외국인 정주" data-en="Migrant settlement">외국인 정주</span>
-                <span data-ko="국제협력" data-en="International cooperation">국제협력</span>
-                <span data-ko="MICE·도시이벤트" data-en="MICE &amp; city events">MICE·도시이벤트</span>
+                <span data-ko="소셜 임팩트" data-en="Social impact">소셜 임팩트</span>
+                <span data-ko="소셜 비즈니스" data-en="Social business">소셜 비즈니스</span>
+                <span data-ko="사회적경제" data-en="Social economy">사회적경제</span>
+                <span data-ko="사업화 연계" data-en="Commercialisation">사업화 연계</span>
               </div>
             </div>
           </div>
@@ -741,12 +750,16 @@ html[lang="en"] .res-card > .en{display:none}
         <div class="people-side">
         <article class="person small">
           <div class="person-body">
-            <div class="avatar" aria-hidden="true">DK</div>
-            <p class="person-role" data-ko="공동연구 및 사업화 담당" data-en="Joint Research &amp; Commercialization">공동연구 및 사업화 담당</p>
-            <h3 data-ko="김동욱" data-en="Dongwook Kim">김동욱</h3>
-            <p class="en-name" data-ko="Dongwook Kim" data-en="김동욱">Dongwook Kim</p>
-            <p class="bio" data-ko="공동연구 과제의 기획과 사업화 연계, 협력기관 실무를 맡습니다. 연구 결과가 실제 사업과 정책으로 이어지도록 중간에서 조율합니다." data-en="Responsible for planning joint research, linking results to business development, and working with partner institutions — coordinating so that findings carry through into actual projects and policy.">공동연구 과제의 기획과 사업화 연계, 협력기관 실무를 맡습니다. 연구 결과가 실제 사업과 정책으로 이어지도록 중간에서 조율합니다.</p>
-            <p class="person-note"><b data-ko="학력·경력 프로필은 확인 후 업데이트 예정입니다." data-en="Education and career profile to be updated.">학력·경력 프로필은 확인 후 업데이트 예정입니다.</b></p>
+            <img class="small-photo" src="assets/jihye-nam.jpg" alt="남지혜 박사 프로필 사진" width="880" height="1100">
+            <p class="person-role" data-ko="대표이사 · 공동연구원 및 자문" data-en="CEO · Joint Researcher &amp; Advisory">대표이사 · 공동연구원 및 자문</p>
+            <h3 data-ko="남지혜 박사" data-en="Jihye Nam, Ph.D.">남지혜 박사</h3>
+            <p class="en-name" data-ko="Jihye Nam, Ph.D." data-en="남지혜 박사">Jihye Nam, Ph.D.</p>
+            <p class="bio" data-ko="연구소를 부설한 (주)혜도씨앤씨의 대표이사로, 연구소의 공동연구와 자문을 맡습니다. 국제학 박사로 도시·주거·국제협력 연구와 기획을 함께 해 왔고, 부산대학교 국제전문대학원과 영산대학교 호텔컨벤션학과에서 겸임교수로 강의하고 있습니다. 10년 차 PCO로 국제회의·도시 이벤트를 기획·운영했으며, (주)린스크와 출판사 린스크북스를 운영하며 연구 결과를 책과 콘텐츠로 옮기는 일을 해 왔습니다." data-en="As CEO of HYEDO C&amp;C Co., Ltd., the company that hosts the institute, she takes part in its joint research and advisory work. A Ph.D. in International Studies, she has worked across research, planning and delivery in cities, housing and international cooperation, and lectures as an adjunct professor at Pusan National University's Graduate School of International Studies and at Youngsan University's Department of Hotel &amp; Convention. She spent a decade as a PCO planning and running international conferences and city events, and runs LINSK Co., Ltd. and the publisher LINSK Books, turning research into books and public content.">연구소를 부설한 (주)혜도씨앤씨의 대표이사로, 연구소의 공동연구와 자문을 맡습니다. 국제학 박사로 도시·주거·국제협력 연구와 기획을 함께 해 왔고, 부산대학교 국제전문대학원과 영산대학교 호텔컨벤션학과에서 겸임교수로 강의하고 있습니다. 10년 차 PCO로 국제회의·도시 이벤트를 기획·운영했으며, (주)린스크와 출판사 린스크북스를 운영하며 연구 결과를 책과 콘텐츠로 옮기는 일을 해 왔습니다.</p>
+            <ul class="cvlist">
+              <li><span class="k" data-ko="학력" data-en="Education">학력</span><span data-ko="부산대학교 국제전문대학원 국제학 박사 · 이화여자대학교 경영전문대학원 석사 · Griffith University 호텔·이벤트경영 학사" data-en="Ph.D. in International Studies, Pusan National University · M.B.A., Ewha Womans University · B.A. in Hotel &amp; Event Management, Griffith University">부산대학교 국제전문대학원 국제학 박사 · 이화여자대학교 경영전문대학원 석사 · Griffith University 호텔·이벤트경영 학사</span></li>
+              <li><span class="k" data-ko="경력" data-en="Career">경력</span><span data-ko="(주)린스크 대표 · 린스크북스 대표 · 나무컨벤션 대표(PCO) · 부산대 국제전문대학원 겸임교수(2023~) · 영산대 호텔컨벤션학과 겸임교수(2026~)" data-en="CEO, LINSK Co., Ltd. · Publisher, LINSK Books · CEO, Namoo Convention (PCO) · Adjunct Professor, Pusan National University (2023–) · Adjunct Professor, Youngsan University (2026–)">(주)린스크 대표 · 린스크북스 대표 · 나무컨벤션 대표(PCO) · 부산대 국제전문대학원 겸임교수(2023~) · 영산대 호텔컨벤션학과 겸임교수(2026~)</span></li>
+              <li><span class="k" data-ko="저서" data-en="Books">저서</span><span data-ko="《내 안에 피어나는 꽃을 믿어》 · 《AI 시대의 이벤트 기획과 운영》 외" data-en="Still Blooming · Event Planning and Operations in the Age of AI">《내 안에 피어나는 꽃을 믿어》 · 《AI 시대의 이벤트 기획과 운영》 외</span></li>
+            </ul>
           </div>
         </article>
 
@@ -916,15 +929,15 @@ html[lang="en"] .res-card > .en{display:none}
         <div>
           <p class="eyebrow">Publications</p>
           <h2 id="pub-h" data-ko="논문 및 저서" data-en="Publications">논문 및 저서</h2>
-          <p class="sec-lead" data-ko="연구소 설립 이전의 연구실적은 연구소장 개인의 실적으로, 설립 이후의 성과는 연구소 성과로 구분해 표기합니다." data-en="Research produced before the institute's establishment is listed as the director's personal record; output after establishment is listed as the institute's.">연구소 설립 이전의 연구실적은 연구소장 개인의 실적으로, 설립 이후의 성과는 연구소 성과로 구분해 표기합니다.</p>
+          <p class="sec-lead" data-ko="연구소 설립 이전의 개인 연구실적은 개인 실적으로, 설립 이후의 성과는 연구소 성과로 구분해 표기합니다." data-en="Research produced before the institute's establishment is listed as personal record; output after establishment is listed as the institute's.">연구소 설립 이전의 개인 연구실적은 개인 실적으로, 설립 이후의 성과는 연구소 성과로 구분해 표기합니다.</p>
         </div>
       </div>
 
       <div class="pub-split">
         <div class="pub-col">
           <span class="pub-badge past" data-ko="설립 이전 · 개인 실적" data-en="Before establishment · Personal record">설립 이전 · 개인 실적</span>
-          <h3 data-ko="대표이사 겸 연구소장 남지혜 박사 개인 연구실적" data-en="Personal research record of Jihye Nam, Ph.D., Director &amp; CEO">대표이사 겸 연구소장 남지혜 박사 개인 연구실적</h3>
-          <p class="desc" data-ko="연구소 설립 이전에 남지혜 박사 개인 명의로 발표한 저서와 논문입니다. 연구소의 연구성과로 표기하지 않습니다." data-en="Books and articles published under the director's own name before the institute was established. These are not presented as the institute's research output.">연구소 설립 이전에 남지혜 박사 개인 명의로 발표한 저서와 논문입니다. 연구소의 연구성과로 표기하지 않습니다.</p>
+          <h3 data-ko="공동연구원 남지혜 박사 개인 실적" data-en="Personal record of Jihye Nam, Ph.D., Joint Researcher">공동연구원 남지혜 박사 개인 실적</h3>
+          <p class="desc" data-ko="연구소 설립 이전에 남지혜 박사(공동연구원) 개인 명의로 발표한 저서와 논문입니다. 연구소의 연구성과로 표기하지 않습니다." data-en="Books and articles published under Jihye Nam's own name before the institute was established. These are not presented as the institute's research output.">연구소 설립 이전에 남지혜 박사(공동연구원) 개인 명의로 발표한 저서와 논문입니다. 연구소의 연구성과로 표기하지 않습니다.</p>
 
           <div class="pub-list">
             <article class="pub-item">
@@ -969,7 +982,7 @@ html[lang="en"] .res-card > .en{display:none}
 
           <div class="notice" style="margin-top:22px">
             <b data-ko="구분 원칙" data-en="Classification rule">구분 원칙</b><br>
-            <span data-ko="설립 이전 성과는 ‘대표이사 겸 연구소장 개인 연구실적’으로만 표기하며, 연구소의 실적으로 합산하지 않습니다. 연구소 명의 성과는 발표일이 2026년 12월 이후인 경우에만 등록합니다." data-en="Work completed before establishment is labelled only as the director's personal record and is not counted as institute output. Output is registered under the institute's name only when published after December 2026.">설립 이전 성과는 ‘대표이사 겸 연구소장 개인 연구실적’으로만 표기하며, 연구소의 실적으로 합산하지 않습니다. 연구소 명의 성과는 발표일이 2026년 12월 이후인 경우에만 등록합니다.</span>
+            <span data-ko="설립 이전 성과는 ‘공동연구원 남지혜 박사 개인 실적’으로만 표기하며, 연구소의 실적으로 합산하지 않습니다. 연구소 명의 성과는 발표일이 2026년 12월 이후인 경우에만 등록합니다." data-en="Work completed before establishment is labelled only as the personal record of Jihye Nam, Ph.D. (joint researcher) and is not counted as institute output. Output is registered under the institute's name only when published after December 2026.">설립 이전 성과는 ‘공동연구원 남지혜 박사 개인 실적’으로만 표기하며, 연구소의 실적으로 합산하지 않습니다. 연구소 명의 성과는 발표일이 2026년 12월 이후인 경우에만 등록합니다.</span>
           </div>
         </div>
       </div>
