@@ -9,6 +9,9 @@
 <meta name="apple-mobile-web-app-title" content="남지혜 비서실" />
 <link rel="apple-touch-icon" href="apple-touch-icon.png" />
 <link rel="icon" type="image/png" href="apple-touch-icon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&display=swap" rel="stylesheet">
 
 <title>남지혜 비서실 · LINSK</title>
 <style>
@@ -104,12 +107,13 @@
 
   /* ── tabs ── */
   nav.tabs{
-    display:grid; grid-template-columns:repeat(3,1fr);
+    display:grid; grid-template-columns:repeat(4,1fr);
     gap:6px; padding:12px 12px 10px;
     background:#FFF5FA;
     border-bottom:1px solid var(--line-soft);
     flex:0 0 auto;
   }
+  @media (max-width:519px){ nav.tabs{grid-template-columns:repeat(4,1fr); gap:5px; padding:10px 8px 8px;} .tab{font-size:10px; padding:8px 1px;} .tab span.em{font-size:11px;} }
   .tab{
     appearance:none; border:1px solid var(--line);
     background:rgba(255,255,255,.72);
@@ -121,7 +125,6 @@
   }
   .tab span.em{font-size:12px;}
   /* 10개 탭: 마지막 한 칸은 한 줄을 다 쓰게 */
-  @media (max-width:1023px){ #tab-memo{grid-column:1 / -1;} }
   .tab:active{transform:scale(.97);}
   .tab[aria-selected="true"]{
     background:linear-gradient(135deg, #FF1E8A 0%, #C2185B 62%, #9C1450 100%);
@@ -282,7 +285,7 @@
     .pc-side{display:flex; flex-direction:column; flex:0 0 328px; min-height:0; overflow-y:auto;
       border-left:1px solid var(--line-soft); background:linear-gradient(180deg,#FFF9FC 0%, #FFF1F8 100%);
       padding:14px 14px 18px;}
-    nav.tabs{grid-template-columns:repeat(10,1fr); padding:14px 18px 12px; gap:5px;}
+    nav.tabs{grid-template-columns:repeat(12,1fr); padding:14px 18px 12px; gap:5px;}
     .tab{font-size:11.5px;}
     .qgrid{grid-template-columns:repeat(3,1fr);}
     .member .face{width:27px; height:27px;}
@@ -1203,8 +1206,7 @@
   .ach-form .acts .save{background:linear-gradient(135deg,#FF1E8A,#C2185B); border-color:#B01060; color:#FFF6FA;}
 
   /* ══════════ AI 협업 탭 (v1.0 통합 · 신규) ══════════ */
-  @media (min-width:1024px){ nav.tabs{grid-template-columns:repeat(11,1fr);} }
-  @media (max-width:1023px){ #tab-collab{grid-column:1 / -1;} }
+  @media (min-width:1024px){ nav.tabs{grid-template-columns:repeat(12,1fr);} }
   .ac-stats{display:grid; grid-template-columns:repeat(4,1fr); gap:6px; margin:2px 0 4px;}
   .ac-stat{background:var(--paper); border:1px solid var(--line); border-radius:13px; padding:9px 6px; text-align:center; box-shadow:var(--shadow);}
   .ac-stat b{display:block; font-size:15px; color:#C2185B; line-height:1.25;}
@@ -1255,6 +1257,7 @@
     border:1px solid var(--line); background:#FFFCFE; color:var(--ink);}
   @media (min-width:1024px){ .ac-roles{grid-template-columns:repeat(4,minmax(0,1fr));} }
 </style>
+<link rel="stylesheet" href="live.css">
 </head>
 <body>
 
@@ -1269,7 +1272,8 @@
   </header>
 
   <nav class="tabs" role="tablist" aria-label="비서실 메뉴">
-    <button class="tab" role="tab" id="tab-map" aria-selected="true" data-view="map"><span class="em">🗺️</span>오피스 맵</button>
+    <button class="tab" role="tab" id="tab-live" aria-selected="true" data-view="live"><span class="em">🏢</span>라이브 오피스</button>
+    <button class="tab" role="tab" id="tab-map" aria-selected="false" data-view="map"><span class="em">🗺️</span>오피스 맵</button>
     <button class="tab" role="tab" id="tab-achv" aria-selected="false" data-view="achv"><span class="em">🏆</span>2026 성과</button>
     <button class="tab" role="tab" id="tab-cal" aria-selected="false" data-view="cal"><span class="em">📅</span>월별 스케줄</button>
     <button class="tab" role="tab" id="tab-channel" aria-selected="false" data-view="channel"><span class="em">🏢</span>채널보드</button>
@@ -1286,7 +1290,7 @@
   <main id="main">
 
     <!-- ══════ 오피스 맵 ══════ -->
-    <section class="view active" id="view-map" role="tabpanel" aria-labelledby="tab-map">
+    <section class="view" id="view-map" role="tabpanel" aria-labelledby="tab-map">
       <div class="banner">
         <span class="tag">🌸 남지혜 비서실 본부</span>
         <h2>지혜님, 라라 공주단 34명이 대기 중이에요 🎀</h2>
@@ -1361,6 +1365,79 @@
       </div>
     </section>
 
+
+    <!-- ══════ 🏢 라이브 오피스 (2D 구경 모드) + 💬 대화채팅실 ══════ -->
+    <section class="view active" id="view-live" role="tabpanel" aria-labelledby="tab-live">
+      <div class="lv-hero">
+        <span class="tag">🏢 라이브 오피스 · 실시간 구경</span>
+        <h2>지금 비서실이 살아 움직여요 🎀</h2>
+        <p>오픈형 사무실·다용도 회의실·셀프카페·24시 무료 편의점·사랑방·놀이공간. 34명 라라 비서단과 🎩 소장님·🕶️ 보디가드 5명이 걸어 다니며 일하고, 대표님께 먼저 말을 걸어요.</p>
+        <div class="statline">
+          <span class="st"><span class="dot"></span> <b>40</b>명 활동 중</span>
+          <span class="st">🚪 6개 공간</span>
+          <span class="st sky">📢 회의 소집</span>
+          <span class="st sky">🍰 간식 · 🍕 야식</span>
+        </div>
+      </div>
+
+      <div class="lv-acts" role="group" aria-label="라이브 오피스 조작">
+        <button type="button" class="pri" data-lv-act="meet">📢 회의 소집</button>
+        <button type="button" class="plain" data-lv-act="work">💼 업무 복귀</button>
+        <button type="button" class="plain" data-lv-act="rest">☕ 휴식 타임</button>
+        <button type="button" class="cake" data-lv-act="snack">🍰 간식 쏘기</button>
+        <button type="button" class="night" data-lv-act="night">🍕 야식 쏘기</button>
+      </div>
+
+      <div class="lv-filter" id="lvFilter" role="group" aria-label="법인·캐릭터 필터"></div>
+
+      <div class="lv-shell">
+        <div class="lv-stagewrap">
+          <div class="lv-stage" id="lvStage" aria-label="2D 라이브 오피스 평면도"></div>
+          <div class="lv-foot">
+            <span><i class="k" style="background:#E8833A"></i>혜도건설</span>
+            <span><i class="k" style="background:#8E6BE8"></i>혜도씨앤씨</span>
+            <span><i class="k" style="background:#E8247E"></i>린스크</span>
+            <span><i class="k" style="background:#12A8C8"></i>가이스트</span>
+            <span><i class="k" style="background:#C79A22"></i>그룹 공통</span>
+            <span><i class="k" style="background:#00AEEF"></i>특별 손님</span>
+            <span>🎀 캐릭터를 누르면 담당자 카드</span>
+          </div>
+        </div>
+
+        <aside class="lv-chat" aria-label="비서실 대화채팅실">
+          <div class="lv-chat-h">
+            <span class="ci" aria-hidden="true">💬</span>
+            <div>
+              <span class="ct">비서실 대화채팅실</span>
+              <span class="cs">라라 비서들이 대표님께 먼저 말을 걸어요</span>
+            </div>
+            <span class="live-dot"><i></i>LIVE</span>
+          </div>
+          <div class="lv-log" id="lvLog" aria-live="polite" aria-label="대화 기록"></div>
+          <div class="lv-quick" id="lvQuick" role="group" aria-label="빠른 한마디">
+            <button type="button" data-q="회의 소집하자">📢 회의 소집</button>
+            <button type="button" data-q="다들 일하자">💼 다들 일하자</button>
+            <button type="button" data-q="잠깐 휴식 타임">☕ 휴식 타임</button>
+            <button type="button" data-q="간식 쏠게">🍰 간식 쏘기</button>
+            <button type="button" data-q="야식 쏠게">🍕 야식 쏘기</button>
+            <button type="button" data-q="편의점 뭐 있어?">🏪 편의점 뭐 있어?</button>
+            <button type="button" data-q="소장님 뭐 해요?">🎩 소장님 뭐 해요?</button>
+            <button type="button" data-q="세무 검수 챙겨줘">🧾 세무 검수</button>
+          </div>
+          <form class="lv-form" id="lvForm" autocomplete="off">
+            <input id="lvInput" type="text" maxlength="90" placeholder="대표님, 한 줄만 적어 주세요 (예: 회의 소집)" aria-label="대표님 한 줄 지시" />
+            <button type="submit">보내기</button>
+          </form>
+        </aside>
+      </div>
+
+      <div class="lv-feed">
+        <div class="lv-feed-h"><b>📋 실시간 활동 피드</b><span class="n">0건 · 실시간</span></div>
+        <ul class="lv-feed-list" id="lvFeedList">
+          <li class="lv-feed-empty">아직 활동이 없어요. 위 버튼을 눌러 보세요!</li>
+        </ul>
+      </div>
+    </section>
 
     <!-- ══════ 🏆 2026 성과 ══════ -->
     <section class="view" id="view-achv" role="tabpanel" aria-labelledby="tab-achv">
@@ -4536,8 +4613,16 @@
 
   /* initial */
   if(keySaved()){ $('aiState').textContent = '키 저장됨'; $('aiState').classList.remove('off'); }
-})();
-</script>
+
+  /* ── 라이브 오피스(live.js)에 34인 팀·법인 배지·아바타를 넘겨 줍니다 ── */
+  window.LIVE_OFFICE_DATA = {
+    team: TEAM,
+    corps: CORPS,
+    corpOrder: CORP_ORDER,
+    pimg: pimg,
+    openMember: openMember
+  };
+})();</script>
 
 <script>
 /* ══════════ AI 협업 탭 (v1.0 통합 · 추가 전용) ══════════
@@ -4952,5 +5037,6 @@
   });
 })();
 </script>
+<script src="live.js"></script>
 </body>
 </html>
