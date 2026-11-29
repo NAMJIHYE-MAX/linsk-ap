@@ -109,8 +109,9 @@ def card(item):
         links.append('<a href="%s" target="_blank" rel="noopener">DOI %s</a>' % (
             esc(item["doi"]), esc(item["doi"].replace("https://doi.org/", ""))))
     for ln in item.get("links", []):
-        links.append('<a href="%s" target="_blank" rel="noopener">%s</a>' % (
-            esc(ln["url"]), esc(ko(ln["label"]))))
+        lab = ln.get("label") or {"ko": ln["url"], "en": ln["url"]}
+        links.append('<a href="%s" target="_blank" rel="noopener" data-ko="%s" data-en="%s">%s</a>' % (
+            esc(ln["url"]), esc(ko(lab)), esc(en(lab)), esc(ko(lab))))
     if item.get("pdf"):
         links.append('<a href="%s" target="_blank" rel="noopener">PDF</a>' % esc(item["pdf"]))
     link_html = ('<p class="meta oc-links">%s</p>' % " · ".join(links)) if links else ""
@@ -152,7 +153,7 @@ def card(item):
         "st_ko": esc(status), "st_en": esc(STATUS[status]),
         "title_ko": esc(ko(item["title"])), "title_en": esc(en(item["title"])),
         "date_ko": esc(pub_date),
-        "date_en": esc(en(item["publisher"]) + ((" · " + item["publishedAt"]) if item["publishedAt"] else ((" · " + item["targetDate"] + " target") if item.get("targetDate") else ""))),
+        "date_en": esc(en(item["publisher"]) + ((" · " + item["publishedAt"]) if item["publishedAt"] else ((" · " + item["targetDate"] + " target") if item.get("targetDate") else ""))).rstrip(" ·"),
         "abs_ko": esc(ko(item["abstract"])), "abs_en": esc(en(item["abstract"])),
         "rows": rows, "links": link_html,
     }
@@ -171,8 +172,8 @@ EMPTY = {
         <p class="arc-empty-d" data-ko="출원 전 기술자료·명세서·청구항은 공개하지 않습니다. 등록이 확인된 특허만 등록번호와 함께 게재하며, 그 전까지는 이 영역을 비워 둡니다." data-en="Pre-filing technical materials, specifications and claims are not published. Only patents whose registration is verified are listed, with their registration numbers; until then the section stays empty.">출원 전 기술자료·명세서·청구항은 공개하지 않습니다. 등록이 확인된 특허만 등록번호와 함께 게재하며, 그 전까지는 이 영역을 비워 둡니다.</p>
       </article>""",
     "REPORTS": """      <p class="arc-note" data-ko="정책 브리프는 발간이 확정된 뒤에만 게재합니다. 현재 공개된 브리프는 없습니다." data-en="Policy briefs are published only after release is confirmed. No brief has been published yet.">정책 브리프는 발간이 확정된 뒤에만 게재합니다. 현재 공개된 브리프는 없습니다.</p>""",
-    "PROJECTS": """      <p class="arc-note" data-ko="외부 기관과의 협약·연구용역으로 확정된 과제는 현재 없습니다. 확정된 과제만 별도 표기합니다." data-en="There are currently no projects confirmed by an external agreement or commissioned study. Only confirmed projects are marked as such.">외부 기관과의 협약·연구용역으로 확정된 과제는 현재 없습니다. 확정된 과제만 별도 표기합니다.</p>""",
-    "PAPERS": """      <p class="arc-note" data-ko="투고·심사 중인 논문은 게재가 확정될 때까지 공개하지 않습니다." data-en="Papers under submission or review are not published until acceptance is confirmed.">투고·심사 중인 논문은 게재가 확정될 때까지 공개하지 않습니다.</p>""",
+    "PROJECTS": "",
+    "PAPERS": "",
     "PUBLICATIONS": "",
 }
 
