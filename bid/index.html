@@ -395,14 +395,14 @@ footer .fbox{border-top:1px solid var(--line);padding-top:14px;display:flex;just
             </div>
             <div class="field">
               <label for="gA">A값 <span class="u">원</span></label>
-              <input class="inp" id="gA" inputmode="numeric" value="120,000,000">
+              <input class="inp" id="gA" inputmode="numeric" value="620,000,000">
               <div class="tip">국민연금·건강보험·퇴직공제·노무비 등</div>
             </div>
           </div>
           <div class="two">
             <div class="field">
               <label for="gCost">순공사원가 <span class="u">원</span></label>
-              <input class="inp" id="gCost" inputmode="numeric" value="3,600,000,000">
+              <input class="inp" id="gCost" inputmode="numeric" value="3,850,000,000">
               <div class="tip">A값 비중 점검용</div>
             </div>
             <div class="field">
@@ -893,7 +893,7 @@ $('fQ').addEventListener('input',function(){ F.q=this.value.trim(); render(); })
 
 /* ===== 시뮬레이터 ===== */
 ['gBase','gA','gCost'].forEach(function(id){ commaIn($(id)); });
-var sim = LS.get(K_SIM,{base:'5,000,000,000',a:'120,000,000',cost:'3,600,000,000',rate:'87.745',bidRate:'88.045',simv:'100.3939'});
+var sim = LS.get(K_SIM,{base:'5,000,000,000',a:'620,000,000',cost:'3,850,000,000',rate:'87.745',bidRate:'88.045',simv:'100.3939'});
 if(sim.base) $('gBase').value=sim.base;
 if(sim.a) $('gA').value=sim.a;
 if(sim.cost) $('gCost').value=sim.cost;
