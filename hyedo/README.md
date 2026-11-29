@@ -53,6 +53,11 @@ Global Future City Research Institute — 국문·영문 홈페이지 시안
 
 `downloads/hyedo_institute/screenshots/` 에 데스크톱(1440px)·모바일(390px) 국문·영문 캡처가 있습니다.
 
+## 2026-11-30 연구소장 경력 1건 추가 (대표 지시)
+
+- 김동욱 박사(연구소장) 경력란에 확인된 이력 한 줄 추가: `2024.02 서울대 웰니스융합센터 × (사)유누스코리아 평창올림픽 레거시 포럼 공동 주관` / `Co-hosted PyeongChang Olympic Legacy Forum with SNU Wellness Convergence Center & Yunus Korea, Feb 2024`
+- 확인된 실적만 넣고, 올해 예정된 행사 등 확인되지 않은 내용은 추가하지 않았습니다.
+
 ## 2026-11-30 핵심 연구분야 1개 삭제 (대표 지시)
 
 - Research 섹션에서 핵심 연구분야 한 항목을 삭제하고 **`4대 핵심 연구분야` / `Four Core Research Areas`** 로 재편. 남은 핵심 영역은 도시브랜딩 / 외국인 주거 / 건설기업 경영사례 / 부동산 자산관리.
