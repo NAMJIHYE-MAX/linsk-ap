@@ -99,6 +99,8 @@ def card(item):
     pub_date = ko(item["publisher"]) + " · " + (item["publishedAt"] or "")
     if not item["publishedAt"] and item.get("targetDate"):
         pub_date = ko(item["publisher"]) + " · " + item["targetDate"] + " 목표"
+    if not item["publishedAt"] and not item.get("targetDate"):
+        pub_date = ko(item["publisher"])
     authors_ko = ", ".join(ko(a) for a in item["authors"])
     authors_en = ", ".join(en(a) for a in item["authors"])
 
@@ -150,7 +152,7 @@ def card(item):
         "st_ko": esc(status), "st_en": esc(STATUS[status]),
         "title_ko": esc(ko(item["title"])), "title_en": esc(en(item["title"])),
         "date_ko": esc(pub_date),
-        "date_en": esc(en(item["publisher"]) + " · " + (item["publishedAt"] or (item.get("targetDate", "") + " target" if item.get("targetDate") else ""))),
+        "date_en": esc(en(item["publisher"]) + ((" · " + item["publishedAt"]) if item["publishedAt"] else ((" · " + item["targetDate"] + " target") if item.get("targetDate") else ""))),
         "abs_ko": esc(ko(item["abstract"])), "abs_en": esc(en(item["abstract"])),
         "rows": rows, "links": link_html,
     }
