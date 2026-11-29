@@ -472,6 +472,7 @@ footer .fbox{border-top:1px solid var(--line);padding-top:14px;display:flex;just
             <div class="rl"><span class="k">하한선 대비 여유</span><span class="v em" id="oMargin">-</span></div>
             <div class="rl"><span class="k">여유율 (예정가격−A값 기준)</span><span class="v" id="oMarginRate">-</span></div>
             <div class="rl"><span class="k">A값 비중 (예정가격 대비)</span><span class="v" id="oAPct">-</span></div>
+            <div class="rl"><span class="k">A값 / 순공사원가</span><span class="v" id="oCostPct">-</span></div>
           </div>
           <div id="oJudge" class="judge ok">계산 대기</div>
         </div>
@@ -937,6 +938,7 @@ function renderSim(){
   $('oMarginRate').textContent = (c.marginPct>=0?'+':'')+c.marginPct.toFixed(3)+'%p';
   $('oMarginRate').className = 'v ' + (c.marginPct<0? 'red' : (c.marginPct<0.3? 'amber':''));
   $('oAPct').textContent = c.P? (c.Ause/c.P*100).toFixed(2)+'%' : '-';
+  $('oCostPct').textContent = c.cost? (c.A/c.cost*100).toFixed(2)+'%' : '-';
   var j=$('oJudge');
   if(c.margin<0){ j.className='judge bad'; j.textContent='⛔ 하한선 미달 — 투찰률을 올리십시오'; }
   else if(c.marginPct<0.3){ j.className='judge warn'; j.textContent='⚠️ 여유 부족 ('+c.marginPct.toFixed(2)+'%p) — +0.3%p 권장'; }
