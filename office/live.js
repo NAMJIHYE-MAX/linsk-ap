@@ -588,7 +588,8 @@
 
   function showBubble(a, text, ms) {
     if (typeof text !== 'string' || !text) text = a.bubble || roomWord(a);
-    if (text.length > 13) text = text.slice(0, 12) + '…';
+    var lim = stageEl.classList.contains('tall') ? 10 : 13;
+    if (text.length > lim) text = text.slice(0, lim - 1) + '…';
     a.bubble = text;
     a.bubUntil = Date.now() + (ms || 4200);
     a.bubEl.textContent = text;
@@ -603,7 +604,7 @@
     var now = Date.now();
     var cand = actors.filter(function (a) { return a.bubUntil < now; });
     if (!cand.length) return;
-    var n = (mode === 'meet') ? 2 : 3;
+    var n = (mode === 'meet') ? 2 : (stageEl.classList.contains('tall') ? 2 : 3);
     for (var i = 0; i < n && cand.length; i++) {
       var a = cand.splice(Math.floor(Math.random() * cand.length), 1)[0];
       showBubble(a, roomWord(a), 3200);

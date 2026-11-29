@@ -555,7 +555,12 @@ body.no-motion .lv-msg, body.no-motion .lv-feed-list li{animation:none;}
 
 /* ── 좁은 화면 ── */
 @media (max-width:519px){
-  .lv-hero h2{font-size:18px;}
+  .lv-hero{padding:12px 14px 12px;}
+  .lv-hero p{display:none;}
+  .lv-hero h2{font-size:17px; margin:6px 0 2px;}
+  .lv-hero .statline{margin-top:7px;}
+  .lv-acts button{padding:8px 9px; font-size:10.5px;}
+  .lv-filter{padding-bottom:7px;}
   .lv-acts button{padding:8px 10px; font-size:11px;}
   .lv-log{max-height:260px;}
   .lv-toast{font-size:11px;}
