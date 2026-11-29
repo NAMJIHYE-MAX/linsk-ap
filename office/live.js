@@ -244,8 +244,8 @@
   }
 
   var SPOTS = {
-    cafe: [[0.62, 0.3], [0.42, 0.42], [0.86, 0.4], [0.62, 0.55], [0.4, 0.68], [0.82, 0.7], [0.55, 0.86], [0.8, 0.86], [0.24, 0.55], [0.9, 0.6]],
-    store: [[0.32, 0.3], [0.55, 0.32], [0.8, 0.3], [0.5, 0.5], [0.28, 0.62], [0.7, 0.62], [0.45, 0.8], [0.75, 0.82], [0.2, 0.46], [0.88, 0.5]],
+    cafe: [[0.62, 0.26], [0.42, 0.4], [0.86, 0.38], [0.62, 0.52], [0.4, 0.64], [0.82, 0.66], [0.55, 0.84], [0.8, 0.84], [0.24, 0.52], [0.9, 0.58], [0.3, 0.76], [0.7, 0.34], [0.5, 0.72], [0.9, 0.8]],
+    store: [[0.32, 0.28], [0.55, 0.3], [0.8, 0.28], [0.5, 0.48], [0.28, 0.6], [0.7, 0.6], [0.45, 0.78], [0.75, 0.8], [0.2, 0.44], [0.88, 0.48], [0.35, 0.68], [0.6, 0.7]],
     lounge: [[0.3, 0.3], [0.55, 0.3], [0.78, 0.32], [0.4, 0.55], [0.62, 0.56], [0.84, 0.58], [0.3, 0.76], [0.55, 0.78], [0.8, 0.8], [0.2, 0.5]],
     play: [[0.72, 0.3], [0.5, 0.42], [0.88, 0.46], [0.66, 0.58], [0.4, 0.62], [0.8, 0.72], [0.55, 0.78], [0.3, 0.82], [0.9, 0.82], [0.42, 0.26]]
   };
@@ -798,6 +798,25 @@
     if (b) b.textContent = txt;
   }
 
+  /* 인원을 방별로 고르게 나눠 주는 헬퍼 (겹침 최소화) */
+  function planRooms(counts) {
+    var arr = [];
+    Object.keys(counts).forEach(function (k) {
+      for (var i = 0; i < counts[k]; i++) arr.push(k);
+    });
+    for (var j = arr.length - 1; j > 0; j--) { var t = Math.floor(Math.random() * (j + 1)); var tmp = arr[j]; arr[j] = arr[t]; arr[t] = tmp; }
+    return arr;
+  }
+  function placeByPlan(plan, onlyIf) {
+    var idx = 0;
+    actors.forEach(function (a, i) {
+      if (onlyIf && !onlyIf(a, i)) return;
+      var r = plan[i % plan.length];
+      goTo(a, r, i);
+      a.bubble = roomWord(a);
+    });
+  }
+
   function setBoard(txt) {
     boardText = txt;
     var el = document.getElementById('lvBoardTxt');
@@ -856,12 +875,7 @@
   function restTime() {
     setMode('rest');
     stageToast('☕ 휴식 타임! 카페·사랑방·놀이공간으로');
-    var rooms = ['cafe', 'cafe', 'lounge', 'lounge', 'play', 'store'];
-    actors.forEach(function (a, i) {
-      if (i % 3 === 0) return; // 3분의 1은 자리 지킴
-      var r = pick(rooms);
-      goTo(a, r, Math.floor(i / 2));
-    });
+    placeByPlan(planRooms({ cafe: 10, lounge: 9, play: 7, store: 5, office: 9 }));
     setTimeout(function () {
       say(byId.hq, '대표님 지시! 잠깐 쉬었다 올게요. 자리는 반은 지키고 있습니다 ☕', { feed: true });
     }, 300);
@@ -880,12 +894,9 @@
       var on = (v === '1' && !isNight) || (v === '2' && isNight) || n.classList.contains('on');
       if (v === '1' || v === '2') n.classList.toggle('on', on);
     });
-    var targets = isNight ? ['lounge', 'lounge', 'cafe'] : ['cafe', 'cafe', 'store'];
-    actors.forEach(function (a, i) {
-      if (i % 4 === 3) return;
-      var r = pick(targets);
-      goTo(a, r, Math.floor(i / 2));
-    });
+    placeByPlan(isNight
+      ? planRooms({ lounge: 14, cafe: 10, store: 5, office: 11 })
+      : planRooms({ cafe: 10, store: 10, lounge: 8, office: 12 }));
     var hq = byId.hq;
     setTimeout(function () {
       say(hq, isNight
@@ -917,7 +928,7 @@
   function playTime() {
     setMode('rest');
     stageToast('🎮 놀이공간으로!');
-    actors.forEach(function (a, i) { if (i % 2 === 0) goTo(a, 'play', Math.floor(i / 2)); });
+    placeByPlan(planRooms({ play: 9, lounge: 8, cafe: 8, office: 15 }));
     setTimeout(function () { say(byId.instatoon, '한 판만 하고 올게요! 대표님도 오세요 🎲', { feed: true }); }, 400);
     setTimeout(function () { say(byId.leo, '놀이공간 경호 들어갑니다. 다트는 제가 이깁니다 🕶️🎯'); }, 1500);
     addFeed({ name: '놀이 타임', em: '🎮' }, '놀이공간에서 한 판 시작', '🎮');
