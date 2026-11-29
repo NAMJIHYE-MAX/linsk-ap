@@ -1,0 +1,377 @@
+{
+  "schema": "linsk-lab-archive/1",
+  "updatedAt": "2026-11-30",
+  "institute": {
+    "ko": "린스크 글로벌해양·AI융합연구소",
+    "en": "LINSK Institute for Global Maritime and AI Convergence",
+    "parent": {
+      "ko": "㈜린스크",
+      "en": "LINSK Co., Ltd."
+    },
+    "director": {
+      "ko": "남지혜 박사",
+      "en": "Jihye Nam, Ph.D."
+    },
+    "launchDate": "2026-12-14"
+  },
+  "fields": [
+    "title",
+    "authors",
+    "publisher",
+    "affiliation",
+    "track",
+    "publishedAt",
+    "abstract",
+    "doi",
+    "links",
+    "pdf",
+    "status",
+    "ownership",
+    "visibility"
+  ],
+  "statusValues": [
+    "기획",
+    "연구 중",
+    "투고",
+    "심사 중",
+    "게재 확정",
+    "발간 완료"
+  ],
+  "ownershipValues": [
+    "personal",
+    "corporate",
+    "director"
+  ],
+  "items": [
+    {
+      "id": "paper-2020-natr-16-4-10",
+      "category": "papers",
+      "visibility": "public",
+      "ownership": "personal",
+      "title": {
+        "ko": "《코로나19, 마이스 산업의 구조적 분석과 언택트 컨벤션의 활성화 방안》",
+        "en": "COVID-19 and the structural analysis of the MICE industry, with measures to activate untact conventions"
+      },
+      "authors": [
+        {
+          "ko": "남지혜",
+          "en": "Jihye Nam"
+        }
+      ],
+      "publisher": {
+        "ko": "《동북아관광연구》 16(4)",
+        "en": "Journal of Northeast Asia Tourism Research 16(4)"
+      },
+      "affiliation": {
+        "ko": "개인 연구 — 연구소 출범 전(2020) 발표",
+        "en": "Personal research — published in 2020, before the institute's launch"
+      },
+      "track": "track-03",
+      "publishedAt": "2020",
+      "abstract": {
+        "ko": "감염병 위기가 MICE 산업 구조에 남긴 변화와 비대면 컨벤션의 조건을 분석한 연구입니다. 이 논문은 연구소 출범 전에 발표된 남지혜 박사의 개인 학술논문으로, 연구소의 법인 연구 성과에 합산하지 않습니다.",
+        "en": "A study of the structural changes a pandemic left on the MICE industry and the conditions for untact conventions. It is a personal paper by Jihye Nam, published before the institute's launch, and is not counted as the institute's corporate research output."
+      },
+      "doi": "https://doi.org/10.35173/natr.16.4.10",
+      "links": [],
+      "pdf": null,
+      "status": "발간 완료"
+    },
+    {
+      "id": "project-student-settlement",
+      "category": "projects",
+      "visibility": "public",
+      "ownership": "corporate",
+      "title": {
+        "ko": "부산 외국인 유학생 정주·체류 실태 조사",
+        "en": "Settlement and stay of international students in Busan"
+      },
+      "authors": [
+        {
+          "ko": "린스크 글로벌해양·AI융합연구소",
+          "en": "LINSK Institute for Global Maritime and AI Convergence"
+        }
+      ],
+      "publisher": {
+        "ko": "㈜린스크",
+        "en": "LINSK Co., Ltd."
+      },
+      "affiliation": {
+        "ko": "㈜린스크 부설 연구소",
+        "en": "In-house institute, LINSK Co., Ltd."
+      },
+      "track": "track-01",
+      "publishedAt": null,
+      "abstract": {
+        "ko": "한국어·영어 문항으로 설문과 인터뷰를 모아 유학생의 정착과 이탈 요인을 기록하는 과제입니다. 결과는 연간 《부산 외국인 유학생 리포트》(2027년 첫 발간 목표)로 묶습니다. 외부 기관과의 협약·용역 없이 연구소 자체 기획으로 진행 중입니다.",
+        "en": "A project that gathers Korean- and English-language surveys and interviews to record what makes international students stay in or leave Busan. Findings will be compiled into the annual Busan International Student Report (first edition targeted for 2027). It runs on the institute's own initiative, without any external agreement or commissioned contract."
+      },
+      "doi": null,
+      "links": [],
+      "pdf": null,
+      "status": "연구 중"
+    },
+    {
+      "id": "project-ai-publishing-pipeline",
+      "category": "projects",
+      "visibility": "public",
+      "ownership": "corporate",
+      "title": {
+        "ko": "AI 기반 한·영 출판 파이프라인 설계와 검수 기준",
+        "en": "AI-assisted Korean–English publishing pipeline and review standards"
+      },
+      "authors": [
+        {
+          "ko": "린스크 글로벌해양·AI융합연구소",
+          "en": "LINSK Institute for Global Maritime and AI Convergence"
+        }
+      ],
+      "publisher": {
+        "ko": "㈜린스크",
+        "en": "LINSK Co., Ltd."
+      },
+      "affiliation": {
+        "ko": "㈜린스크 부설 연구소",
+        "en": "In-house institute, LINSK Co., Ltd."
+      },
+      "track": "track-02",
+      "publishedAt": null,
+      "abstract": {
+        "ko": "AI로 번역·생성한 콘텐츠를 사람이 검수해 국문판과 영문판을 함께 내는 과정을 정리하고, 검수 기준을 문서화하는 과제입니다. 린스크북스가 실제로 제작한 국문·영문판 기록을 사례로 씁니다.",
+        "en": "A project documenting how AI-generated and AI-translated content is reviewed by a person to produce Korean and English editions together, and turning those review standards into a written method. It uses the Korean and English editions actually produced by LINSK Books as its case material."
+      },
+      "doi": null,
+      "links": [],
+      "pdf": null,
+      "status": "연구 중"
+    },
+    {
+      "id": "project-marine-mice-wellness-stay",
+      "category": "projects",
+      "visibility": "public",
+      "ownership": "corporate",
+      "title": {
+        "ko": "해양관광·MICE·웰니스 체류 경험 설계",
+        "en": "Marine tourism, MICE and wellness stay design"
+      },
+      "authors": [
+        {
+          "ko": "린스크 글로벌해양·AI융합연구소",
+          "en": "LINSK Institute for Global Maritime and AI Convergence"
+        }
+      ],
+      "publisher": {
+        "ko": "㈜린스크",
+        "en": "LINSK Co., Ltd."
+      },
+      "affiliation": {
+        "ko": "㈜린스크 부설 연구소",
+        "en": "In-house institute, LINSK Co., Ltd."
+      },
+      "track": "track-03",
+      "publishedAt": null,
+      "abstract": {
+        "ko": "국제회의·전시와 해양관광, 의료·웰니스 관광을 하나의 체류 경험으로 잇는 설계 방법을 정리하는 기획 과제입니다. 행사·방문이 지역 인력과 업체에 남기는 것을 측정하는 지표를 함께 설계합니다. 아직 확정된 외부 협약은 없습니다.",
+        "en": "A planned project setting out how conferences and exhibitions, marine tourism and medical-wellness tourism can be designed as one continuous stay, with indicators for what an event or visit leaves with local staff and suppliers. No external agreement is confirmed yet."
+      },
+      "doi": null,
+      "links": [],
+      "pdf": null,
+      "status": "기획"
+    },
+    {
+      "id": "project-senior-knowledge-legacy",
+      "category": "projects",
+      "visibility": "public",
+      "ownership": "corporate",
+      "title": {
+        "ko": "시니어 기업가 지식유산 기록",
+        "en": "Recording senior entrepreneurs' knowledge legacy"
+      },
+      "authors": [
+        {
+          "ko": "린스크 글로벌해양·AI융합연구소",
+          "en": "LINSK Institute for Global Maritime and AI Convergence"
+        }
+      ],
+      "publisher": {
+        "ko": "㈜린스크",
+        "en": "LINSK Co., Ltd."
+      },
+      "affiliation": {
+        "ko": "㈜린스크 부설 연구소",
+        "en": "In-house institute, LINSK Co., Ltd."
+      },
+      "track": "track-02",
+      "publishedAt": null,
+      "abstract": {
+        "ko": "오래 사업을 해 온 사람의 판단과 경험이 사라지기 전에 인터뷰와 구술 기록으로 남기고, 그것을 한 권의 책으로 옮기는 방법을 정리하는 기획 과제입니다.",
+        "en": "A planned project to record the judgement and experience of long-standing entrepreneurs through interviews and oral history before it disappears, and to set out how that record becomes a book."
+      },
+      "doi": null,
+      "links": [],
+      "pdf": null,
+      "status": "기획"
+    },
+    {
+      "id": "report-busan-international-student",
+      "category": "reports",
+      "visibility": "public",
+      "ownership": "corporate",
+      "title": {
+        "ko": "《부산 외국인 유학생 리포트》 (연간)",
+        "en": "Busan International Student Report (annual)"
+      },
+      "authors": [
+        {
+          "ko": "린스크 글로벌해양·AI융합연구소",
+          "en": "LINSK Institute for Global Maritime and AI Convergence"
+        }
+      ],
+      "publisher": {
+        "ko": "㈜린스크 (발간 예정)",
+        "en": "LINSK Co., Ltd. (planned)"
+      },
+      "affiliation": {
+        "ko": "㈜린스크 부설 연구소",
+        "en": "In-house institute, LINSK Co., Ltd."
+      },
+      "track": "track-01",
+      "publishedAt": null,
+      "abstract": {
+        "ko": "부산의 외국인 유학생이 머물고 일하는 조건을 설문과 인터뷰, 공개 통계로 정리해 매년 한 권으로 내는 리포트입니다. 2027년 첫 발간을 목표로 연구 중이며, 아직 발간된 권은 없습니다.",
+        "en": "An annual report gathering survey data, interviews and public statistics on the conditions under which international students stay and work in Busan. The first edition is targeted for 2027; no edition has been published yet."
+      },
+      "doi": null,
+      "links": [],
+      "pdf": null,
+      "status": "연구 중",
+      "targetDate": "2027"
+    },
+    {
+      "id": "book-ai-event-planning",
+      "category": "publications",
+      "visibility": "public",
+      "ownership": "director",
+      "title": {
+        "ko": "《AI 시대의 이벤트 기획과 운영》",
+        "en": "Event Planning and Operations in the Age of AI"
+      },
+      "authors": [
+        {
+          "ko": "남지혜",
+          "en": "Jihye Nam"
+        }
+      ],
+      "publisher": {
+        "ko": "린스크북스",
+        "en": "LINSK Books"
+      },
+      "affiliation": {
+        "ko": "연구소장 개인 저술 — 연구소 출범 전 발간(2026)",
+        "en": "Director's own title — published in 2026, before the institute's launch"
+      },
+      "track": "track-03",
+      "publishedAt": "2026",
+      "abstract": {
+        "ko": "AI가 이벤트 기획과 운영, 마케팅의 방식을 바꾸는 시대에 국제행사·축제·컨벤션을 어떻게 설계하고 운영하는지를 다룬 실무서입니다. 14개 단원과 7장 실습 워크북, 리스크 등록부·큐시트·예산·결과보고 템플릿, AI로 초안을 쓰고 사람이 검수하는 방법을 담았습니다. 영문판은 아마존 KDP에서 판매 중이고, 국문판과 국내 POD판은 교보문고 POD 승인을 기다리는 출간 예정 상태입니다.",
+        "en": "A practitioner's textbook on designing and operating international events, festivals and conventions in an age when AI is changing event planning, operations and marketing. It contains 14 units, a seven-chapter practice workbook, risk register, cue sheet, budget and post-event report templates, and a method for drafting with AI and reviewing as a person. The English edition is on sale through Amazon KDP; the Korean edition and the Korean print edition are awaiting Kyobo Book Centre POD approval and are marked as forthcoming."
+      },
+      "doi": null,
+      "links": [
+        {
+          "label": {
+            "ko": "아마존 페이퍼백 (US$39.99)",
+            "en": "Amazon paperback (US$39.99)"
+          },
+          "url": "https://www.amazon.com/dp/B0HT2JT6T2"
+        },
+        {
+          "label": {
+            "ko": "아마존 킨들 (US$19.99)",
+            "en": "Amazon Kindle (US$19.99)"
+          },
+          "url": "https://www.amazon.com/dp/B0HBZT41QT"
+        }
+      ],
+      "pdf": null,
+      "status": "발간 완료",
+      "ownershipLabel": {
+        "ko": "연구소장 개인 전문저서",
+        "en": "Director's professional title"
+      }
+    },
+    {
+      "id": "newsletter-busan-global",
+      "category": "publications",
+      "visibility": "public",
+      "ownership": "director",
+      "title": {
+        "ko": "《Busan Global — 부산에 사는 세계》",
+        "en": "Busan Global"
+      },
+      "authors": [
+        {
+          "ko": "남지혜",
+          "en": "Jihye Nam"
+        }
+      ],
+      "publisher": {
+        "ko": "서브스택 연재",
+        "en": "Substack"
+      },
+      "affiliation": {
+        "ko": "연구소장 개인 저술 — 2026. 11 창간",
+        "en": "Director's own publication — launched November 2026"
+      },
+      "track": "track-01",
+      "publishedAt": "2026-11-25",
+      "abstract": {
+        "ko": "부산에 사는 외국인과 유학생의 이야기, 지역 비자와 정착 정보를 한·영으로 전하는 뉴스레터입니다. 2026년 11월 창간호를 냈고 연재 중이며, 연간 리포트의 초고이자 현장 기록으로 씁니다.",
+        "en": "A Korean–English newsletter on the lives of international residents and students in Busan, regional visas and settlement information. The first issue was published in November 2026 and the series continues; it serves as the field record and draft of the annual report."
+      },
+      "doi": null,
+      "links": [],
+      "pdf": null,
+      "status": "발간 완료",
+      "ownershipLabel": {
+        "ko": "연구소장 개인 저술",
+        "en": "Director's own publication"
+      }
+    },
+    {
+      "id": "project-kbeauty-wellness-mice",
+      "category": "projects",
+      "visibility": "public",
+      "ownership": "corporate",
+      "title": {
+        "ko": "K-뷰티·웰니스 MICE·관광 연계 모델 (기획 단계)",
+        "en": "K-beauty and wellness model linked to MICE and tourism (planning stage)"
+      },
+      "authors": [
+        {
+          "ko": "린스크 글로벌해양·AI융합연구소",
+          "en": "LINSK Institute for Global Maritime and AI Convergence"
+        }
+      ],
+      "publisher": {
+        "ko": "㈜린스크",
+        "en": "LINSK Co., Ltd."
+      },
+      "affiliation": {
+        "ko": "㈜린스크 부설 연구소",
+        "en": "In-house institute, LINSK Co., Ltd."
+      },
+      "track": "track-03",
+      "publishedAt": null,
+      "abstract": {
+        "ko": "MICE와 K-뷰티·웰니스를 잇는 국제회의·전시박람회, 외국인 체험관광, 글로벌 소비자 시장검증, AI 다국어 콘텐츠 개발을 묶은 기획 단계 모델입니다. 화장품 직접 제조·판매나 외국인환자 유치사업(환자 모집·의료기관 알선)이 아니라 MICE·관광·시장조사 중심으로 구성하며, 확인된 기존 실적(PCO 10년 실무 등)과 구분해 표기합니다.",
+        "en": "A planning-stage model combining conferences and trade exhibitions that link MICE with K-beauty and wellness, experience tourism for international visitors, global consumer market validation and AI-based multilingual content. It is not cosmetics manufacturing or sales and not the attraction or referral of international patients: it is organised around MICE, tourism and market research, and is marked separately from confirmed records such as a decade of PCO practice."
+      },
+      "doi": null,
+      "links": [],
+      "pdf": null,
+      "status": "기획"
+    }
+  ]
+}
