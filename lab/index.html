@@ -60,7 +60,7 @@
   "disambiguatingDescription": "This institute is an in-house research body affiliated with LINSK Co., Ltd. It is not a government-certified corporate research institute."
 }
 </script>
-<noscript><style>.rv{opacity:1!important;transform:none!important}</style></noscript>
+<noscript><style>.rv{opacity:1!important;transform:none!important}.arc-tabs{display:none}.arc-empty{display:none}</style></noscript>
 <style>
 /* ============ tokens ============ */
 *,*::before,*::after{box-sizing:border-box}
@@ -415,6 +415,30 @@ html[lang="en"] .hc-list li span{display:none}
 .out-card .sub{font-size:11.5px;color:var(--muted);line-height:1.6;margin-bottom:12px}
 .out-card p{font-size:13px;font-weight:300;line-height:1.8;color:var(--body);margin-top:auto}
 .out-card .meta{margin-top:16px;padding-top:12px;border-top:1px dashed var(--line-2);font-size:11.5px;color:var(--muted);letter-spacing:-.01em}
+.out-card[hidden],.arc-empty[hidden]{display:none!important}
+
+/* archive category tabs */
+.arc-tabs{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:-6px 0 26px}
+.arc-tab{
+  display:inline-flex;align-items:center;gap:7px;line-height:1;
+  font-size:12.5px;font-weight:600;letter-spacing:-.01em;color:var(--ink-soft);
+  background:#fff;border:1px solid var(--line-2);border-radius:999px;
+  padding:9px 15px;transition:background .18s,border-color .18s,color .18s,box-shadow .18s;
+}
+.arc-tab .cnt{font-size:10px;font-weight:700;letter-spacing:0;color:var(--muted);transition:color .18s}
+.arc-tab:hover{border-color:var(--ink);color:var(--ink)}
+.arc-tab.on{background:var(--pink);border-color:var(--pink);color:#fff;box-shadow:0 6px 16px rgba(255,30,138,.22)}
+.arc-tab.on .cnt{color:rgba(255,255,255,.82)}
+.arc-tab:focus-visible{outline:2px solid var(--sky);outline-offset:2px}
+
+/* empty state */
+.arc-empty{
+  grid-column:1/-1;text-align:center;background:#fff;border:1px dashed var(--line-2);
+  border-radius:var(--r);padding:54px 26px 50px;
+}
+.arc-empty .out-kind{display:inline-block;align-self:auto;margin-bottom:18px}
+.arc-empty-t{font-family:var(--serif);font-size:19px;font-weight:700;color:var(--ink);letter-spacing:-.02em;margin:0 0 10px}
+.arc-empty-d{font-size:13.5px;font-weight:300;line-height:1.8;color:var(--muted);margin:0 auto 24px;max-width:440px}
 
 /* ============ contact ============ */
 .contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:72px;align-items:start}
@@ -576,7 +600,7 @@ html[lang="en"] .hc-list li span{display:none}
       <a href="#impact" data-ko="소셜 임팩트" data-en="Impact">소셜 임팩트</a>
       <a href="#research" data-ko="연구영역" data-en="Research">연구영역</a>
       <a href="#director" data-ko="연구소장" data-en="Director">연구소장</a>
-      <a href="#outputs" data-ko="발간·활동" data-en="Output">발간·활동</a>
+      <a href="#outputs" data-ko="발간·아카이브" data-en="Archive">발간·아카이브</a>
       <a href="#contact" data-ko="협력 문의" data-en="Contact">협력 문의</a>
     </nav>
     <div class="hdr-right">
@@ -937,25 +961,49 @@ html[lang="en"] .hc-list li span{display:none}
   </div>
 </section>
 
-<!-- ================= OUTPUTS ================= -->
+<!-- ================= ARCHIVE ================= -->
 <section class="section soft" id="outputs" aria-labelledby="out-h">
   <div class="wrap">
     <div class="sec-head rv">
-      <p class="eyebrow" data-ko="Output" data-en="Output">Output</p>
-      <h2 id="out-h" data-ko="발간과 활동" data-en="Publications and activity">발간과 활동</h2>
-      <p data-ko="연구소의 연구는 모법인 (주)린스크와 린스크북스의 발간·운영 경험 위에 놓입니다. 아래는 실제로 발간·운영·등록된 것과, 진행 중인 연구입니다." data-en="The institute's work builds on the publishing and operating record of LINSK Co., Ltd. and LINSK Books. Below are what has actually been published, operated and registered — and what is in progress.">연구소의 연구는 모법인 (주)린스크와 린스크북스의 발간·운영 경험 위에 놓입니다. 아래는 실제로 발간·운영·등록된 것과, 진행 중인 연구입니다.</p>
+      <p class="eyebrow" data-ko="Archive" data-en="Archive">Archive</p>
+      <h2 id="out-h" data-ko="연구소 아카이브" data-en="Institute Archive">연구소 아카이브</h2>
+      <p data-ko="논문, 연구 리포트와 저서, 보도자료, 등록·자격을 한곳에 모았습니다. 카테고리를 눌러 걸러 볼 수 있습니다. 확인되지 않은 연구실적은 채우지 않습니다 — 실제로 발간·등록된 것만 올립니다." data-en="Papers, research reports and books, press releases and registrations, gathered in one place. Use the categories to filter. We do not pad the record: only what has actually been published or registered appears here.">논문, 연구 리포트와 저서, 보도자료, 등록·자격을 한곳에 모았습니다. 카테고리를 눌러 걸러 볼 수 있습니다. 확인되지 않은 연구실적은 채우지 않습니다 — 실제로 발간·등록된 것만 올립니다.</p>
     </div>
 
-    <div class="out-grid">
-      <article class="out-card rv">
+    <div class="arc-tabs rv" role="group" aria-label="아카이브 카테고리 · Archive categories">
+      <button type="button" class="arc-tab on" data-cat="all" aria-pressed="true"><span data-ko="전체" data-en="All">전체</span><b class="cnt">6</b></button>
+      <button type="button" class="arc-tab" data-cat="papers" aria-pressed="false"><span data-ko="논문" data-en="Papers">논문</span><b class="cnt">1</b></button>
+      <button type="button" class="arc-tab" data-cat="reports" aria-pressed="false"><span data-ko="리포트·저서" data-en="Reports &amp; books">리포트·저서</span><b class="cnt">4</b></button>
+      <button type="button" class="arc-tab" data-cat="press" aria-pressed="false"><span data-ko="보도자료·공지" data-en="Press &amp; notices">보도자료·공지</span><b class="cnt">0</b></button>
+      <button type="button" class="arc-tab" data-cat="credentials" aria-pressed="false"><span data-ko="등록·자격" data-en="Credentials">등록·자격</span><b class="cnt">1</b></button>
+    </div>
+
+    <div class="out-grid" id="arc-grid">
+      <article class="out-card rv" data-cat="papers">
+        <span class="out-kind plain" data-ko="논문 · KCI" data-en="Paper · KCI">논문 · KCI</span>
+        <h3 data-ko="《코로나19, 마이스 산업의 구조적 분석과 언택트 컨벤션의 활성화 방안》" data-en="COVID-19 and the structural analysis of the MICE industry">《코로나19, 마이스 산업의 구조적 분석과 언택트 컨벤션의 활성화 방안》</h3>
+        <p class="sub" data-ko="《동북아관광연구》 16(4), 2020 (KCI)" data-en="Journal of Northeast Asia Tourism Research 16(4), 2020 (KCI)">《동북아관광연구》 16(4), 2020 (KCI)</p>
+        <p data-ko="감염병 위기가 MICE 산업 구조에 남긴 변화와 비대면 컨벤션의 조건을 분석한 연구입니다." data-en="A study of the structural changes a pandemic left on the MICE industry and the conditions for untact conventions.">감염병 위기가 MICE 산업 구조에 남긴 변화와 비대면 컨벤션의 조건을 분석한 연구입니다.</p>
+        <p class="meta"><a href="https://doi.org/10.35173/natr.16.4.10" target="_blank" rel="noopener" style="color:var(--sky-deep)">doi.org/10.35173/natr.16.4.10</a></p>
+      </article>
+
+      <article class="out-card rv" data-cat="reports">
+        <span class="out-kind pink" data-ko="리포트 · 진행 중" data-en="Report · in progress">리포트 · 진행 중</span>
+        <h3 data-ko="《부산 외국인 유학생 리포트》" data-en="Busan International Student Report">《부산 외국인 유학생 리포트》</h3>
+        <p class="sub" data-ko="첫 발간 2027년 목표 · 연간 발간" data-en="First edition targeted for 2027 · annual">첫 발간 2027년 목표 · 연간 발간</p>
+        <p data-ko="유학생 실태 설문과 인터뷰를 모으는 중입니다. 응답이 쌓이는 대로 결과를 공개하고, 첫 권은 2027년 발간을 목표로 합니다." data-en="Surveys and interviews with international students are being collected. Findings will be published as they accumulate, with the first volume targeted for 2027.">유학생 실태 설문과 인터뷰를 모으는 중입니다. 응답이 쌓이는 대로 결과를 공개하고, 첫 권은 2027년 발간을 목표로 합니다.</p>
+        <p class="meta" data-ko="설문 참여 문의: info@linsk.co.kr" data-en="To take part: info@linsk.co.kr">설문 참여 문의: info@linsk.co.kr</p>
+      </article>
+
+      <article class="out-card rv" data-cat="reports">
         <span class="out-kind" data-ko="저서" data-en="Book">저서</span>
         <h3 data-ko="《AI 시대의 이벤트 기획과 운영》" data-en="Event Planning and Operations in the Age of AI">《AI 시대의 이벤트 기획과 운영》</h3>
         <p class="sub" data-ko="국문판 · 영문판" data-en="Korean and English editions">국문판 · 영문판</p>
-        <p data-ko="AI가 이벤트 기획과 운영의 방식을 바꾸는 시대에, 국제행사를 어떻게 설계하고 운영하는지를 다룬 실무서입니다. PCO 10년의 운영 기록을 방법론으로 정리했습니다." data-en="A practitioner's book on planning and operating international events in the age of AI, setting out a decade of PCO operations as method.">AI가 바뀌는 시대에 국제행사를 어떻게 기획하고 운영하는지를 다룬 실무서입니다. PCO 10년의 운영 기록을 방법론으로 정리했습니다.</p>
+        <p data-ko="AI가 이벤트 기획과 운영의 방식을 바꾸는 시대에, 국제행사를 어떻게 설계하고 운영하는지를 다룬 실무서입니다. PCO 10년의 운영 기록을 방법론으로 정리했습니다." data-en="A practitioner's book on planning and operating international events in the age of AI, setting out a decade of PCO operations as method.">AI가 이벤트 기획과 운영의 방식을 바꾸는 시대에, 국제행사를 어떻게 설계하고 운영하는지를 다룬 실무서입니다. PCO 10년의 운영 기록을 방법론으로 정리했습니다.</p>
         <p class="meta" data-ko="린스크북스 · 2026" data-en="LINSK Books · 2026">린스크북스 · 2026</p>
       </article>
 
-      <article class="out-card rv">
+      <article class="out-card rv" data-cat="reports">
         <span class="out-kind" data-ko="저서" data-en="Book">저서</span>
         <h3 data-ko="《내 안에 피어나는 꽃을 믿어》" data-en="Still Blooming: Believe in the Flower Blooming Inside Me">《내 안에 피어나는 꽃을 믿어》</h3>
         <p class="sub" data-ko="그림에세이 · Still Blooming" data-en="Illustrated essay · Still Blooming">그림에세이 · Still Blooming</p>
@@ -963,7 +1011,7 @@ html[lang="en"] .hc-list li span{display:none}
         <p class="meta" data-ko="린스크북스 · 2026" data-en="LINSK Books · 2026">린스크북스 · 2026</p>
       </article>
 
-      <article class="out-card rv">
+      <article class="out-card rv" data-cat="reports">
         <span class="out-kind pink" data-ko="뉴스레터" data-en="Newsletter">뉴스레터</span>
         <h3 data-ko="《Busan Global — 부산에 사는 세계》" data-en="Busan Global">《Busan Global — 부산에 사는 세계》</h3>
         <p class="sub" data-ko="창간 2026. 11 · 국문·영문" data-en="Launched November 2026 · Korean and English">창간 2026. 11 · 국문·영문</p>
@@ -971,15 +1019,7 @@ html[lang="en"] .hc-list li span{display:none}
         <p class="meta" data-ko="연재 중 · 서브스택" data-en="Ongoing · Substack">연재 중 · 서브스택</p>
       </article>
 
-      <article class="out-card rv">
-        <span class="out-kind plain" data-ko="논문" data-en="Paper">논문</span>
-        <h3 data-ko="《코로나19, 마이스 산업의 구조적 분석과 언택트 컨벤션의 활성화 방안》" data-en="COVID-19 and the structural analysis of the MICE industry">《코로나19, 마이스 산업의 구조적 분석과 언택트 컨벤션의 활성화 방안》</h3>
-        <p class="sub" data-ko="《동북아관광연구》 16(4), 2020 (KCI)" data-en="Journal of Northeast Asia Tourism Research 16(4), 2020 (KCI)">《동북아관광연구》 16(4), 2020 (KCI)</p>
-        <p data-ko="감염병 위기가 MICE 산업 구조에 남긴 변화와 비대면 컨벤션의 조건을 분석한 연구입니다." data-en="A study of the structural changes a pandemic left on the MICE industry and the conditions for untact conventions.">감염병 위기가 MICE 산업 구조에 남긴 변화와 비대면 컨벤션의 조건을 분석한 연구입니다.</p>
-        <p class="meta"><a href="https://doi.org/10.35173/natr.16.4.10" target="_blank" rel="noopener" style="color:var(--sky-deep)">doi.org/10.35173/natr.16.4.10</a></p>
-      </article>
-
-      <article class="out-card rv">
+      <article class="out-card rv" data-cat="credentials">
         <span class="out-kind plain" data-ko="등록·자격" data-en="Registration">등록·자격</span>
         <h3 data-ko="출판사 · 국내외여행업" data-en="Publisher and travel business">출판사 · 국내외여행업</h3>
         <p class="sub" data-ko="모법인 (주)린스크 보유" data-en="Held by the parent company, LINSK Co., Ltd.">모법인 (주)린스크 보유</p>
@@ -987,12 +1027,11 @@ html[lang="en"] .hc-list li span{display:none}
         <p class="meta" data-ko="(주)린스크" data-en="LINSK Co., Ltd.">(주)린스크</p>
       </article>
 
-      <article class="out-card rv">
-        <span class="out-kind pink" data-ko="진행 중" data-en="In progress">진행 중</span>
-        <h3 data-ko="《부산 외국인 유학생 리포트》" data-en="Busan International Student Report">《부산 외국인 유학생 리포트》</h3>
-        <p class="sub" data-ko="첫 발간 2027년 목표" data-en="First edition targeted for 2027">첫 발간 2027년 목표</p>
-        <p data-ko="유학생 실태 설문과 인터뷰를 모으는 중입니다. 응답이 쌓이는 대로 결과를 공개하고, 첫 권은 2027년 발간을 목표로 합니다." data-en="Surveys and interviews with international students are being collected. Findings will be published as they accumulate, with the first volume targeted for 2027.">유학생 실태 설문과 인터뷰를 모으는 중입니다. 응답이 쌓이는 대로 결과를 공개하고, 첫 권은 2027년 발간을 목표로 합니다.</p>
-        <p class="meta" data-ko="설문 참여 문의: info@linsk.co.kr" data-en="To take part: info@linsk.co.kr">설문 참여 문의: info@linsk.co.kr</p>
+      <article class="arc-empty" data-cat="press" data-empty="1" hidden>
+        <span class="out-kind plain" data-ko="보도자료·공지" data-en="Press &amp; notices">보도자료·공지</span>
+        <p class="arc-empty-t" data-ko="등록된 보도자료가 없습니다" data-en="No press releases to show yet">등록된 보도자료가 없습니다</p>
+        <p class="arc-empty-d" data-ko="향후 연구 결과물 및 주요 소식이 보도자료로 게시됩니다. 취재·인터뷰 요청은 아래 주소로 보내 주세요." data-en="Research results and major news will be published here as press releases. For interviews and media enquiries, write to the address below.">향후 연구 결과물 및 주요 소식이 보도자료로 게시됩니다. 취재·인터뷰 요청은 아래 주소로 보내 주세요.</p>
+        <a class="btn btn-ghost btn-sm" href="mailto:info@linsk.co.kr?subject=%5BLINSK%20Lab%5D%20%EB%AF%B8%EB%94%94%EC%96%B4%20%EB%AC%B8%EC%9D%98" data-ko="미디어 문의 · info@linsk.co.kr" data-en="Media enquiries · info@linsk.co.kr">미디어 문의 · info@linsk.co.kr</a>
       </article>
     </div>
   </div>
@@ -1063,7 +1102,7 @@ html[lang="en"] .hc-list li span{display:none}
         <a href="#impact" data-ko="소셜 임팩트" data-en="Social impact">소셜 임팩트</a>
         <a href="#research" data-ko="연구영역" data-en="Research">연구영역</a>
         <a href="#director" data-ko="연구소장" data-en="Director">연구소장</a>
-        <a href="#outputs" data-ko="발간·활동" data-en="Output">발간·활동</a>
+        <a href="#outputs" data-ko="발간·아카이브" data-en="Archive">발간·아카이브</a>
       </div>
       <div class="ftr-col">
         <h4 data-ko="모법인" data-en="Parent company">모법인</h4>
@@ -1179,6 +1218,49 @@ html[lang="en"] .hc-list li span{display:none}
     }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
     sections.forEach(function(x){ io.observe(x); });
   }
+
+  /* ---------- archive category filter ---------- */
+  (function(){
+    var tabs = document.querySelectorAll('.arc-tab');
+    var cards = document.querySelectorAll('#arc-grid [data-cat]');
+    if (!tabs.length || !cards.length) return;
+
+    function countIn(cat){
+      var n = 0;
+      for (var i = 0; i < cards.length; i++){
+        if (cards[i].hasAttribute('data-empty')) continue;
+        if (cat === 'all' || cards[i].getAttribute('data-cat') === cat) n++;
+      }
+      return n;
+    }
+    for (var i = 0; i < tabs.length; i++){
+      var cnt = tabs[i].querySelector('.cnt');
+      if (cnt) cnt.textContent = countIn(tabs[i].getAttribute('data-cat'));
+    }
+
+    function applyCat(cat){
+      for (var i = 0; i < tabs.length; i++){
+        var on = tabs[i].getAttribute('data-cat') === cat;
+        tabs[i].classList.toggle('on', on);
+        tabs[i].setAttribute('aria-pressed', on ? 'true' : 'false');
+      }
+      for (var j = 0; j < cards.length; j++){
+        var el = cards[j], cc = el.getAttribute('data-cat'), show;
+        if (el.hasAttribute('data-empty')) show = (cc === cat);
+        else show = (cat === 'all' || cc === cat);
+        el.hidden = !show;
+        if (show) el.classList.add('in');
+      }
+    }
+
+    for (var k = 0; k < tabs.length; k++){
+      tabs[k].addEventListener('click', function(){ applyCat(this.getAttribute('data-cat')); });
+    }
+    var start = location.hash.replace('#', '');
+    var known = false;
+    for (var m = 0; m < tabs.length; m++) if (tabs[m].getAttribute('data-cat') === start) known = true;
+    applyCat(known ? start : 'all');
+  })();
 
   /* ---------- reveal ---------- */
   var rvs = document.querySelectorAll('.rv');
