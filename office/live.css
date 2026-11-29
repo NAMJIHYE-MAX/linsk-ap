@@ -451,7 +451,7 @@
   padding:10px 10px 6px; display:flex; flex-direction:column; gap:8px;
   min-height:210px; max-height:330px;
 }
-@media (min-width:1024px){ .lv-log{max-height:none; height:calc(100% - 118px); min-height:260px;} }
+@media (min-width:1024px){ .lv-log{max-height:340px; min-height:250px;} .lv-chat{align-self:start;} }
 .lv-msg{display:flex; gap:6px; align-items:flex-start; animation:lvIn .22s ease both;}
 @keyframes lvIn{from{opacity:0; transform:translateY(4px);} to{opacity:1; transform:none;}}
 .lv-msg .pi{

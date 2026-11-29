@@ -588,7 +588,7 @@
 
   function showBubble(a, text, ms) {
     if (typeof text !== 'string' || !text) text = a.bubble || roomWord(a);
-    if (text.length > 15) text = text.slice(0, 14) + '…';
+    if (text.length > 13) text = text.slice(0, 12) + '…';
     a.bubble = text;
     a.bubUntil = Date.now() + (ms || 4200);
     a.bubEl.textContent = text;
@@ -603,7 +603,7 @@
     var now = Date.now();
     var cand = actors.filter(function (a) { return a.bubUntil < now; });
     if (!cand.length) return;
-    var n = (mode === 'meet') ? 2 : 4;
+    var n = (mode === 'meet') ? 2 : 3;
     for (var i = 0; i < n && cand.length; i++) {
       var a = cand.splice(Math.floor(Math.random() * cand.length), 1)[0];
       showBubble(a, roomWord(a), 3200);
@@ -1087,7 +1087,7 @@
         '<i class="cd" style="background:' + corpColor(k) + '"></i>' + esc(corpName(k)) + ' <span>' + n + '</span></button>';
     });
     h += '<button type="button" data-f="guest" class="gst ' + (filter === 'guest' ? 'on' : '') + '">' +
-      '<i class="cd" style="background:' + GUEST_CORP.color + '"></i>✨ 특별 손님 <span>4</span></button>';
+      '<i class="cd" style="background:' + GUEST_CORP.color + '"></i>✨ 특별 손님 <span>' + GUESTS.length + '</span></button>';
     filterEl.innerHTML = h;
   }
   function applyFilter() {
