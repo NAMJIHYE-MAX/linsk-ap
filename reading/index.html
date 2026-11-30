@@ -318,6 +318,7 @@ input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;bac
   function card(b, num){
     var r = rec(b.id), st = statusOf(b.id);
     var c = el("article", "card " + b.t);
+    c.dataset.id = b.id;
     var hd = el("div", "hd");
     if(num) hd.appendChild(el("div", "num", String(num)));
     var ti = el("div", "ti");
@@ -428,10 +429,9 @@ input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;bac
   }
   function findBookByField(node){
     var c = node.closest(".card"); if(!c) return null;
-    var h3 = c.querySelector("h3"); if(!h3) return null;
-    var name = h3.textContent;
+    var id = c.dataset.id; if(!id) return null;
     var all = allBooks();
-    for(var i=0;i<all.length;i++){ if(all[i].n === name) return all[i]; }
+    for(var i=0;i<all.length;i++){ if(all[i].id === id) return all[i]; }
     return null;
   }
 
