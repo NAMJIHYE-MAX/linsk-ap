@@ -1263,6 +1263,70 @@
   .ac-linkform input{flex:1 1 120px; min-width:0; font-family:inherit; font-size:11.5px; padding:9px 10px; border-radius:10px;
     border:1px solid var(--line); background:#FFFCFE; color:var(--ink);}
   @media (min-width:1024px){ .ac-roles{grid-template-columns:repeat(4,minmax(0,1fr));} }
+
+  /* ══════════ 🏆 일한 시간 순위 탭 ══════════ */
+  @media (min-width:1024px){
+    nav.tabs{grid-template-columns:repeat(13,1fr); gap:4px;}
+    .tab{font-size:10.5px; padding:8px 1px; letter-spacing:-.2px;}
+  }
+  .rk-grid{display:grid; grid-template-columns:1fr; gap:9px; margin:2px 0 10px;}
+  @media (min-width:760px){ .rk-grid{grid-template-columns:1fr 1fr;} }
+  .rk-card{position:relative; border-radius:20px; padding:12px 12px 13px; text-align:center;
+    overflow:hidden; border:1px solid var(--line);}
+  .rk-card::before{content:""; position:absolute; inset:0; pointer-events:none; opacity:.45;
+    background-image:radial-gradient(circle, rgba(255,255,255,.75) 1px, transparent 1.4px);
+    background-size:9px 9px;}
+  .rk-mvp{background:linear-gradient(160deg,#FF5FAE 0%, #FF1E8A 52%, #C2185B 100%);
+    border-color:#B01060; box-shadow:0 12px 24px rgba(255,30,138,.26); color:#FFF7FB;}
+  .rk-low{background:linear-gradient(160deg,#F4FCFF 0%, #E2F6FE 62%, #D2F0FC 100%);
+    border-color:var(--sky-line); box-shadow:0 10px 20px rgba(0,174,239,.14); color:#0A3B50;}
+  .rk-card > *{position:relative;}
+  .rk-card .rk-ico{font-size:17px; line-height:1;}
+  .rk-card .rk-face{width:60px; height:60px; margin:5px auto 5px; border-radius:50%; overflow:hidden;
+    display:flex; align-items:center; justify-content:center; font-size:28px;
+    background:rgba(255,255,255,.4); box-shadow:0 0 0 3px rgba(255,255,255,.66), 0 6px 14px rgba(0,0,0,.10);}
+  .rk-low .rk-face{background:#FFFFFF; box-shadow:0 0 0 3px #FFFFFF, 0 6px 14px rgba(0,174,239,.18);}
+  .rk-card .rk-face img{width:100%; height:100%; object-fit:cover; display:block;}
+  .rk-card .rk-k{font-size:9.5px; font-weight:900; letter-spacing:.3px; opacity:.9;}
+  .rk-card .rk-nm{font-size:13px; font-weight:900; margin-top:2px;}
+  .rk-card .rk-big{font-family:"Gowun Batang",serif; font-size:28px; font-weight:700;
+    line-height:1.12; margin:3px 0 2px; letter-spacing:-.5px;}
+  .rk-mvp .rk-big{color:#FFFFFF; text-shadow:0 2px 0 rgba(150,8,72,.30);}
+  .rk-low .rk-big{color:#0089BE;}
+  .rk-card .rk-sub{font-size:9.5px; font-weight:700; line-height:1.5; opacity:.94;}
+  .rk-low .rk-sub{color:#3D6C80;}
+  .rk-stats{display:grid; grid-template-columns:repeat(3,1fr); gap:6px; margin:0 0 10px;}
+  .rk-stat{background:var(--paper); border:1px solid var(--line); border-radius:13px;
+    padding:9px 5px; text-align:center; box-shadow:var(--shadow);}
+  .rk-stat b{display:block; font-size:13.5px; color:#C2185B; line-height:1.3;}
+  .rk-stat span{font-size:8.5px; font-weight:800; color:var(--muted);}
+  .rk-toggle{display:flex; gap:6px; margin:0 0 8px;}
+  .rk-chip{appearance:none; font-family:inherit; font-size:10.5px; font-weight:900;
+    padding:7px 12px; border-radius:999px; border:1px solid var(--line);
+    background:#FFFFFF; color:var(--muted); cursor:pointer;}
+  .rk-chip:active{transform:scale(.97);}
+  .rk-chip[aria-pressed="true"]{background:linear-gradient(135deg,#FF1E8A,#C2185B);
+    border-color:#B01060; color:#FFF7FB; box-shadow:0 5px 12px rgba(255,30,138,.24);}
+  .rk-list{display:flex; flex-direction:column; gap:6px;}
+  .rk-row{display:flex; align-items:center; gap:7px; background:var(--paper);
+    border:1px solid var(--line-soft); border-radius:14px; padding:8px 9px;}
+  .rk-row.top1{border-color:#FF1E8A; background:linear-gradient(180deg,#FFF5FA,#FFFFFF);
+    box-shadow:0 6px 14px rgba(255,30,138,.14);}
+  .rk-no{flex:0 0 17px; text-align:center; font-size:10.5px; font-weight:900; color:#B58FA2;}
+  .rk-row.top1 .rk-no{color:#FF1E8A; font-size:11.5px;}
+  .rk-face2{flex:0 0 26px; width:26px; height:26px; border-radius:50%; overflow:hidden;
+    display:flex; align-items:center; justify-content:center; font-size:14px; background:#FFF0F6;}
+  .rk-face2 img{width:100%; height:100%; object-fit:cover; display:block;}
+  .rk-body{flex:1 1 auto; min-width:0;}
+  .rk-line{display:flex; align-items:baseline; gap:6px; justify-content:space-between;}
+  .rk-name{font-size:10.8px; font-weight:900; color:var(--ink);
+    white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
+  .rk-time{font-size:10.3px; font-weight:900; color:#C2185B; white-space:nowrap;}
+  .rk-row.zero .rk-time{color:#A79EA5;}
+  .rk-track{height:8px; border-radius:999px; background:#FFEAF3; margin-top:4px; overflow:hidden;}
+  .rk-track i{display:block; height:100%; border-radius:999px;}
+  .rk-row.zero .rk-track{background:#F3EFF3;}
+  .rk-meta{font-size:8.5px; font-weight:700; color:#9C8492; margin-top:3px;}
 </style>
 <link rel="stylesheet" href="live.css?v=6">
 </head>
@@ -1287,6 +1351,7 @@
     <button class="tab" role="tab" id="tab-meet" aria-selected="false" data-view="meet"><span class="em">💬</span>회의실</button>
     <button class="tab" role="tab" id="tab-work" aria-selected="false" data-view="work"><span class="em">📋</span>작업실</button>
     <button class="tab" role="tab" id="tab-staff" aria-selected="false" data-view="staff"><span class="em">📊</span>비서현황</button>
+    <button class="tab" role="tab" id="tab-rank" aria-selected="false" data-view="rank"><span class="em">⏱️</span>일한 순위</button>
     <button class="tab" role="tab" id="tab-routine" aria-selected="false" data-view="routine"><span class="em">⚡</span>자동루틴</button>
     <button class="tab" role="tab" id="tab-budget" aria-selected="false" data-view="budget"><span class="em">📒</span>가계부</button>
     <button class="tab" role="tab" id="tab-collab" aria-selected="false" data-view="collab"><span class="em">🤖</span>AI 협업</button>
@@ -2009,6 +2074,36 @@
           <button type="button" class="mini-btn" id="acLinkAdd">추가</button>
         </div>
         <div class="note-card" style="margin-top:10px;">내부 문서(노션·드라이브) 주소는 <b>여기에 직접 추가</b>해 주세요. 이 화면은 공개 저장소에 올라가는 페이지라 기본값에 내부 문서 주소·키를 넣지 않았어요. 목록도 이 브라우저에만 저장돼요.</div>
+      </div>
+    </section>
+
+    <!-- ══════ 🏆 일한 시간 순위 ══════ -->
+    <section class="view" id="view-rank" role="tabpanel" aria-labelledby="tab-rank">
+      <div class="banner" style="padding-bottom:16px;">
+        <span class="tag">🏆 일한 시간 순위</span>
+        <h2>누가 제일 많이 일했나</h2>
+        <p>실제 작업 기록(<b>handoffs</b>·<b>자동루틴</b>)만 세었어요. 없는 숫자는 채우지 않았어요.</p>
+      </div>
+
+      <div class="rk-grid">
+        <div class="rk-card rk-mvp" id="rkMvp"></div>
+        <div class="rk-card rk-low" id="rkLow"></div>
+      </div>
+
+      <div class="rk-stats" id="rkStats"></div>
+
+      <div class="sec-head"><h3>⏱ 일한 시간 순위</h3><span class="note" id="rkPeriod">34인</span></div>
+      <div class="rk-toggle" role="group" aria-label="정렬 기준">
+        <button type="button" class="rk-chip" data-sort="time" aria-pressed="true">⏱ 시간순</button>
+        <button type="button" class="rk-chip" data-sort="count" aria-pressed="false">🧾 건수순</button>
+      </div>
+      <div class="rk-list" id="rkList" role="list"></div>
+
+      <div class="note-card" style="margin-top:10px;">
+        🧮 시간은 작업 기록의 실제 소요 시간을 그대로 더했어요.
+        손으로 끝낸 일 <b>440건</b>(취소 16건 제외) 중 시간이 남은 <b>438건</b>과,
+        자동루틴 <b>46회</b> 중 시간이 남은 <b>40회</b>를 합산했어요. 진행 중인 2건은 건수에만 들어갔어요.
+        <br>🦕 <b>0분</b>인 공주는 배치만 되고 아직 맡은 기록이 없는 상태예요. 숫자를 지어내지 않고 그대로 뒀어요.
       </div>
     </section>
 
@@ -5043,6 +5138,165 @@
     saveLinks(); renderLinks();
     toast('링크를 지웠어요');
   });
+})();
+</script>
+
+<script>
+/* ══════════ 🏆 일한 시간 순위 탭 (v1.0 · 추가 전용) ══════════
+   실제 기록 집계: /workspace/handoffs (440건, 취소 16건 제외) + scheduled-actions (46회)
+   기간: 2026-11-23 ~ 2026-11-30 · 개인정보 없음(과일 이름만) */
+(function(){
+  "use strict";
+  var RANK = [
+    {id:"promo", em:"🍒", fruit:"체리", label:"홍보", color:"#E8455F", min:1370.5, tasks:70, sched:16},
+    {id:"storemd", em:"🍓", fruit:"산딸기", label:"스토어MD", color:"#E8175D", min:759, tasks:42, sched:0},
+    {id:"books", em:"🍇", fruit:"포도", label:"출판", color:"#8B4FBF", min:603.5, tasks:34, sched:3},
+    {id:"doll", em:"🍑", fruit:"천도복숭아", label:"인형MD", color:"#FF7FAE", min:520.5, tasks:25, sched:0},
+    {id:"dev", em:"🫐", fruit:"블루베리", label:"개발", color:"#3A5BD9", min:495.2, tasks:30, sched:1},
+    {id:"global", em:"🥭", fruit:"망고", label:"글로벌", color:"#F5A623", min:485.7, tasks:40, sched:2},
+    {id:"interview", em:"🍉", fruit:"수박", label:"취재", color:"#E8446E", min:319.4, tasks:23, sched:10},
+    {id:"design", em:"🍑", fruit:"복숭아", label:"디자인 수정", color:"#FF8A5B", min:259.5, tasks:24, sched:2},
+    {id:"hq", em:"🍓", fruit:"딸기", label:"총괄 팀장", color:"#FF1E8A", min:258.9, tasks:24, sched:4},
+    {id:"docs", em:"🍐", fruit:"배", label:"서류", color:"#A5C23A", min:183.3, tasks:9, sched:0},
+    {id:"trip", em:"🥥", fruit:"코코넛", label:"여행", color:"#00AEEF", min:182.2, tasks:15, sched:1},
+    {id:"institute", em:"🍊", fruit:"감", label:"연구소", color:"#EF7B22", min:168, tasks:16, sched:0},
+    {id:"curator", em:"🍇", fruit:"샤인머스캣", label:"큐레이터", color:"#9B59B6", min:161, tasks:12, sched:0},
+    {id:"instatoon", em:"🍅", fruit:"토마토", label:"인스타툰", color:"#E23B2E", min:146, tasks:5, sched:0},
+    {id:"analytics", em:"🍊", fruit:"자몽", label:"데이터", color:"#F2734A", min:121.2, tasks:8, sched:2},
+    {id:"legal", em:"🫒", fruit:"올리브", label:"법무", color:"#6E8B23", min:105, tasks:9, sched:1},
+    {id:"academy", em:"🍋", fruit:"유자", label:"아카데미", color:"#E9B02A", min:82.8, tasks:7, sched:0},
+    {id:"estate", em:"🍊", fruit:"한라봉", label:"임대", color:"#F08A24", min:80, tasks:4, sched:0},
+    {id:"const", em:"🌰", fruit:"밤", label:"건설면허", color:"#8D6E4B", min:78.2, tasks:7, sched:2},
+    {id:"gov", em:"🍊", fruit:"귤", label:"정부지원", color:"#F26522", min:73, tasks:4, sched:0},
+    {id:"pd", em:"🍍", fruit:"파인애플", label:"영상", color:"#F5B700", min:65, tasks:2, sched:0},
+    {id:"b2b", em:"🍈", fruit:"멜론", label:"B2B", color:"#9CCC3C", min:62, tasks:4, sched:0},
+    {id:"fieldmgr", em:"🍌", fruit:"바나나", label:"현장매니저", color:"#F2D024", min:59, tasks:3, sched:0},
+    {id:"press", em:"🍒", fruit:"앵두", label:"언론", color:"#D42E5B", min:53, tasks:6, sched:0},
+    {id:"senior", em:"🍑", fruit:"자두", label:"시니어교육", color:"#C0395B", min:50, tasks:4, sched:0},
+    {id:"tax", em:"🥜", fruit:"땅콩", label:"세무", color:"#B4813B", min:36.2, tasks:2, sched:1},
+    {id:"collabo", em:"🥭", fruit:"애플망고", label:"협찬", color:"#F09030", min:22.9, tasks:5, sched:1},
+    {id:"money", em:"🍋", fruit:"레몬", label:"회계", color:"#F2C200", min:16, tasks:3, sched:0},
+    {id:"strategy", em:"🍏", fruit:"청사과", label:"전략", color:"#5FAF3C", min:16, tasks:1, sched:0},
+    {id:"thesis", em:"🥝", fruit:"키위", label:"논문", color:"#7CB342", min:7.2, tasks:2, sched:0},
+    {id:"sales", em:"🍎", fruit:"사과", label:"영업", color:"#D7263D", min:0, tasks:0, sched:0},
+    {id:"medical", em:"🥑", fruit:"아보카도", label:"의료·케어", color:"#4E9F3D", min:0, tasks:0, sched:0},
+    {id:"committee", em:"🍈", fruit:"참외", label:"위원회", color:"#C9C24A", min:0, tasks:0, sched:0},
+    {id:"audit", em:"🍋‍🟩", fruit:"라임", label:"구분회계", color:"#8CC63F", min:0, tasks:0, sched:0}
+  ];
+
+  var listEl = document.getElementById('rkList');
+  if(!listEl) return;
+
+  var MAXT = 0, MAXC = 0;
+  RANK.forEach(function(r){
+    if(r.min > MAXT) MAXT = r.min;
+    if((r.tasks + r.sched) > MAXC) MAXC = r.tasks + r.sched;
+  });
+
+  function $(id){ return document.getElementById(id); }
+  function esc(s){
+    return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;')
+      .replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+  }
+  function hm(m){
+    m = Math.floor(m + 1e-6);
+    if(m <= 0) return '0분';
+    var h = Math.floor(m/60), mm = m % 60;
+    return h > 0 ? (h + '시간' + (mm ? ' ' + mm + '분' : '')) : (mm + '분');
+  }
+  function face(id, em, cls){
+    var src = '';
+    try{
+      var D = window.LIVE_OFFICE_DATA;
+      if(D && typeof D.pimg === 'function') src = D.pimg(id) || '';
+    }catch(e){ src = ''; }
+    /* 파일이 없는 공주는 이모지로 (깨진 이미지 방지) */
+    if(src.indexOf('data:') !== 0) return '<span class="' + cls + '">' + em + '</span>';
+    return '<span class="' + cls + '"><img src="' + src + '" alt="" loading="lazy"></span>';
+  }
+
+  /* ── 1·2등 카드 ── */
+  var top = RANK[0];
+  var zero = RANK.filter(function(r){ return r.min <= 0; });
+  var least = RANK.filter(function(r){ return r.min > 0; }).slice(-1)[0];
+  var totalMin = 0, totalTasks = 0, totalSched = 0;
+  RANK.forEach(function(r){ totalMin += r.min; totalTasks += r.tasks; totalSched += r.sched; });
+
+  $('rkMvp').innerHTML =
+    '<div class="rk-ico">👑</div>' +
+    '<div class="rk-face">' + face(top.id, top.em, 'e') + '</div>' +
+    '<div class="rk-k">일한 시간 1등 · MVP</div>' +
+    '<div class="rk-nm">' + esc(top.em + ' ' + top.fruit + ' · ' + top.label) + '</div>' +
+    '<div class="rk-big">' + hm(top.min) + '</div>' +
+    '<div class="rk-sub">손으로 끝낸 일 ' + top.tasks + '건 · 자동루틴 ' + top.sched + '회<br>' +
+    '2026-11-23 ~ 11-30 · 8일 기록</div>';
+
+  var zeroNames = zero.map(function(r){ return r.em + ' ' + r.fruit; });
+  var lowName = zero.length
+    ? zeroNames.slice(0,2).join(', ') + (zero.length > 2 ? ' 외 ' + (zero.length - 2) + '명' : '')
+    : (least ? least.em + ' ' + least.fruit : '—');
+  var lowFace = zero.length ? zero[0] : least;
+  $('rkLow').innerHTML =
+    '<div class="rk-ico">🦕</div>' +
+    '<div class="rk-face">' + (lowFace ? face(lowFace.id, lowFace.em, 'e') : '🦕') + '</div>' +
+    '<div class="rk-k">일 제일 적게 한 공주</div>' +
+    '<div class="rk-nm">' + esc(lowName) + '</div>' +
+    '<div class="rk-big">' + (zero.length ? '0분' : hm(least ? least.min : 0)) + '</div>' +
+    '<div class="rk-sub">' + (zero.length
+      ? '배치는 됐지만 이 기간 맡은 기록이 0건<br>기록이 있는 공주 중 최소는 ' +
+        (least ? esc(least.em + ' ' + least.fruit + ' ' + hm(least.min)) : '—')
+      : '이 기간 기록이 가장 적어요') + '</div>';
+
+  $('rkStats').innerHTML =
+    '<div class="rk-stat"><b>' + hm(totalMin) + '</b><span>공주단 총 기록 시간</span></div>' +
+    '<div class="rk-stat"><b>' + totalTasks + '건</b><span>손으로 끝낸 일</span></div>' +
+    '<div class="rk-stat"><b>' + totalSched + '회</b><span>자동루틴 실행</span></div>';
+
+  $('rkPeriod').textContent = RANK.length + '인 · 2026-11-23 ~ 11-30';
+
+  /* ── 순위 리스트 ── */
+  var mode = 'time';
+  function render(){
+    var sorted = RANK.slice().sort(function(a,b){
+      if(mode === 'count'){
+        var d = (b.tasks + b.sched) - (a.tasks + a.sched);
+        return d !== 0 ? d : b.min - a.min;
+      }
+      return (b.min - a.min) || ((b.tasks + b.sched) - (a.tasks + a.sched));
+    });
+    var html = '';
+    sorted.forEach(function(r, i){
+      var n = r.tasks + r.sched;
+      var isZero = (mode === 'time' ? r.min <= 0 : n <= 0);
+      var pct = mode === 'count'
+        ? (MAXC ? Math.max(0, Math.min(100, n / MAXC * 100)) : 0)
+        : (MAXT ? Math.max(0, Math.min(100, r.min / MAXT * 100)) : 0);
+      var val = mode === 'count' ? (n ? n + '건' : '0건') : hm(r.min);
+      html += '<div class="rk-row' + (i === 0 ? ' top1' : '') + (isZero ? ' zero' : '') + '" role="listitem">' +
+        '<span class="rk-no">' + (i + 1) + '</span>' +
+        '<span class="rk-face2">' + face(r.id, r.em, 'e2') + '</span>' +
+        '<div class="rk-body">' +
+          '<div class="rk-line"><span class="rk-name">' + esc(r.em + ' ' + r.fruit + ' · ' + r.label) + '</span>' +
+          '<span class="rk-time">' + val + '</span></div>' +
+          '<div class="rk-track"><i style="width:' + (pct < 2 && pct > 0 ? 2 : pct) + '%;background:' +
+            (isZero ? 'transparent' : r.color) + '"></i></div>' +
+          '<div class="rk-meta">손 ' + r.tasks + '건 · 자동 ' + r.sched + '회</div>' +
+        '</div></div>';
+    });
+    listEl.innerHTML = html;
+  }
+
+  document.querySelectorAll('.rk-chip').forEach(function(b){
+    b.addEventListener('click', function(){
+      mode = b.getAttribute('data-sort');
+      document.querySelectorAll('.rk-chip').forEach(function(x){
+        x.setAttribute('aria-pressed', x === b ? 'true' : 'false');
+      });
+      render();
+    });
+  });
+
+  render();
 })();
 </script>
 <script src="live.js?v=6"></script>
