@@ -8,6 +8,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
 <meta name="apple-mobile-web-app-title" content="러브블러썸">
+<meta name="robots" content="index,follow,noai,noimageai">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="description" content="LOVE BLOSSUM GALLERY 러브블러썸 갤러리 — Busan Local Artists & Global Collectors. 부산 작가의 원화·디지털 일러스트·아트 굿즈를 AI 큐레이터와 함께 고르고, 내 공간에 걸어보고, 전시장 QR 도슨트로 만나는 온라인 갤러리." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -76,6 +77,8 @@
   .link-u:hover { border-color: #16150F; }
   .dropcap::first-letter { float: left; font-family: 'Cormorant Garamond', 'Noto Serif KR', serif; font-size: 3.5em; line-height: .88; padding: .05em .12em 0 0; }
 </style>
+<link rel="stylesheet" href="/assets/ip-protect.css">
+<script src="/assets/ip-protect.js" defer></script>
 </head>
 <body class="bg-paper text-ink antialiased">
 <div id="root"></div>
@@ -2148,7 +2151,7 @@ function Footer() {
           ))}
         </div>
         <div className="mt-14 pt-6 border-t border-line flex flex-col sm:flex-row gap-3 justify-between text-[10px] uppercase track-sm text-muted">
-          <span>© 2026 LOVE BLOSSUM GALLERY — Prototype</span>
+          <span>© 2026 LOVE BLOSSUM GALLERY · Jihye Nam. All rights reserved. {K('무단 전재·재배포·AI 학습 및 상업적 무단 도용 금지', 'No unauthorised reproduction, redistribution or AI training.')} · <a href="/rights/">Copyright &amp; IP Policy</a></span>
           <span>{K('부산 로컬 아티스트 6인 · 15점', 'Six Busan artists · 15 works')}</span>
         </div>
       </div>

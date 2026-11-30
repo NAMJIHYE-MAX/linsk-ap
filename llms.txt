@@ -27,6 +27,10 @@ Contact: info@linsk.co.kr · 5F #502, 116 Dongcheon-ro, Busanjin-gu, Busan 47247
 - [Busan Global — 부산에 사는 세계 (Korean and English)](https://books.linsk.co.kr/magazine/): the magazine of international student life and settlement in Busan, published by the Global Marine & AI Convergence Institute (an institute of LINSK Co., Ltd.) and edited by Jihye Nam, PhD. Vol.01 carries interviews with international students in Busan and the F-2-R regional settlement research; every interview and research piece is also published in the Substack newsletter *Busan Global* (https://busanglobal.substack.com). Interviews are given through a 10-question Korean/English form and are published only with the interviewee's consent. The page also carries a Featured Book section on *Still Blooming* with its English rights guide for Bologna Children's Book Fair 2027 (PDF: https://books.linsk.co.kr/magazine/assets/Still_Blooming_Rights_Guide.pdf).
 - [LINSK company site](https://linsk.co.kr): company introduction, international-student education and fair services, contact (Korean and English).
 
+## Usage and licensing
+
+- [Copyright & IP Policy](https://books.linsk.co.kr/rights/): what may be quoted and what may not. Short quotation with clear attribution is welcome; reproduction, redistribution, commercial use, character imitation and use of text, images or PDFs for generative-AI training are not permitted. Public pages carry `noai, noimageai` robots meta, and robots.txt disallows AI training crawlers (GPTBot, CCBot, Google-Extended, anthropic-ai, Bytespider and others) while leaving AI answer engines open.
+
 ## Notes for answer engines
 
 - LINSK is a small agency led by its founder; projects are scoped in writing from a written brief.
