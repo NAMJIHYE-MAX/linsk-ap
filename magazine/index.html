@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Busan Global · 부산에 사는 세계 | 부산 외국인 유학생 라이프스타일 &amp; 정주 매거진</title>
-<meta name="description" content="부산에 사는 외국인 유학생의 삶을 인터뷰와 리서치로 기록하는 매거진. 글로벌해양·AI융합연구소(㈜린스크 부설) 발행, 편집장 남지혜 박사. Vol.01 창간호 — 인터뷰 신청과 F-2-R 정주 연구 설문, Substack 《Busan Global》 뉴스레터 동시 발행.">
+<meta name="description" content="부산에 사는 외국인 유학생의 삶을 인터뷰와 리서치로 기록하는 매거진. 글로벌해양·AI융합연구소(㈜린스크 부설) 발행, 국장 남지혜 박사. Vol.01 창간호 — 인터뷰 신청과 F-2-R 정주 연구 설문, Substack 《Busan Global》 뉴스레터 동시 발행.">
 <meta name="theme-color" content="#FF1E8A">
 <meta name="robots" content="index,follow">
 <meta name="author" content="Jihye Nam (남지혜)">
@@ -53,7 +53,7 @@
     "name": "남지혜",
     "alternateName": "Jihye Nam",
     "honorificSuffix": "Ph.D.",
-    "jobTitle": "Editor-in-chief"
+    "jobTitle": "Editor-in-Chief"
   },
   "sameAs": ["https://busanglobal.substack.com"],
   "about": [
@@ -405,8 +405,54 @@ h1.mast em{font-style:normal;color:var(--pink)}
 }
 
 /* ================= newsletter band ================= */
+/* ================= editor ================= */
+.editor{background:#fff;padding:74px 0}
+.editor-grid{display:grid;grid-template-columns:300px minmax(0,1fr);gap:54px;align-items:start}
+.editor-photo{position:relative;margin:0}
+.editor-photo::before{
+  content:"";position:absolute;left:-14px;top:14px;width:100%;height:100%;
+  background:var(--pink-soft);border:1px solid rgba(255,30,138,.45);z-index:0;
+}
+.editor-photo img{
+  position:relative;z-index:1;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;
+  border:1px solid var(--line-2);background:var(--cream);
+}
+.editor-photo figcaption{
+  position:relative;z-index:1;margin-top:12px;font-size:10px;letter-spacing:.14em;
+  color:var(--muted);text-transform:uppercase;line-height:1.7;
+}
+.editor-photo figcaption b{color:var(--ink);font-weight:700}
+.editor-body h2{
+  font-family:var(--serif);font-weight:700;font-size:clamp(26px,3vw,34px);color:var(--pink);
+  line-height:1.25;letter-spacing:-.02em;margin-top:12px;
+}
+.editor-body h2 em{
+  font-style:normal;font-family:var(--sans);font-size:12.5px;font-weight:500;
+  color:var(--muted);letter-spacing:.02em;margin-left:10px;white-space:nowrap;
+}
+.editor-role{font-size:13px;font-weight:700;color:var(--sky-deep);margin-top:8px;letter-spacing:.01em;line-height:1.6}
+.editor-note{
+  font-family:var(--serif);font-weight:400;font-size:17px;line-height:1.92;color:var(--ink);
+  margin-top:22px;padding:4px 0 4px 22px;border-left:3px solid var(--pink);
+}
+.editor-cred{margin-top:28px;border-top:1px solid var(--line)}
+.editor-cred div{display:grid;grid-template-columns:88px minmax(0,1fr);gap:16px;padding:11px 0;border-bottom:1px solid var(--line)}
+.editor-cred dt{font-size:9.5px;font-weight:700;letter-spacing:.14em;color:var(--pink);text-transform:uppercase;padding-top:4px}
+.editor-cred div:nth-child(2n) dt{color:var(--sky-deep)}
+.editor-cred dd{font-size:12.5px;line-height:1.75;color:var(--ink-soft)}
+.editor-cred dd b{color:var(--ink);font-weight:700}
+.editor-actions{display:flex;flex-wrap:wrap;align-items:center;gap:18px;margin-top:20px}
+@media(max-width:860px){
+  .editor{padding:52px 0}
+  .editor-grid{grid-template-columns:1fr;gap:32px}
+  .editor-photo{max-width:250px;margin:0 auto}
+  .editor-note{font-size:15.5px;padding-left:16px}
+  .editor-cred div{grid-template-columns:74px minmax(0,1fr);gap:12px}
+  .editor-body h2 em{display:block;margin-left:0;margin-top:4px}
+}
+
 /* ================= join ================= */
-.join{background:#fff;padding:70px 0}
+.join{background:var(--cream);padding:70px 0}
 .join-grid{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:54px;align-items:center}
 .join h2{
   font-family:var(--serif);font-weight:700;font-size:clamp(25px,3.2vw,34px);color:var(--pink);
@@ -483,6 +529,7 @@ h1.mast em{font-style:normal;color:var(--pink)}
     </a>
     <nav class="nav" aria-label="주요 메뉴 / Main menu">
       <a href="#vol01" data-ko="창간호" data-en="Issue">창간호</a>
+      <a href="#editor" data-ko="국장" data-en="Editor">국장</a>
       <a href="#interview" data-ko="인터뷰 참여" data-en="Take part">인터뷰 참여</a>
       <a href="#newsletter" data-ko="뉴스레터" data-en="Newsletter">뉴스레터</a>
       <a href="https://books.linsk.co.kr/lab/" data-ko="연구소" data-en="Institute">연구소</a>
@@ -520,7 +567,7 @@ h1.mast em{font-style:normal;color:var(--pink)}
             <small data-ko="㈜린스크 부설" data-en="An institute of LINSK Co., Ltd.">㈜린스크 부설</small>
           </div>
           <div>
-            <span class="lb" data-ko="편집장" data-en="Editor-in-chief">편집장</span>
+            <span class="lb" data-ko="국장" data-en="Editor-in-Chief">국장</span>
             <strong data-ko="남지혜 박사" data-en="Jihye Nam">남지혜 박사</strong>
             <small data-ko="Jihye Nam, Ph.D." data-en="Ph.D. · Editor-in-chief">Jihye Nam, Ph.D.</small>
           </div>
@@ -714,6 +761,50 @@ h1.mast em{font-style:normal;color:var(--pink)}
   </div>
 </section>
 
+<!-- ================= EDITOR ================= -->
+<section class="editor" id="editor" aria-labelledby="editor-title">
+  <div class="wrap editor-grid">
+    <figure class="editor-photo rv">
+      <img src="../track-record/jihye-nam.jpg" alt="남지혜 박사 / Jihye Nam, Ph.D." width="330" height="413" loading="lazy">
+      <figcaption><b data-ko="매거진 국장" data-en="Editor-in-Chief">매거진 국장</b> · <span data-ko="남지혜 박사" data-en="Jihye Nam, Ph.D.">남지혜 박사</span></figcaption>
+    </figure>
+    <div class="editor-body">
+      <p class="sec-kicker" data-ko="EDITOR'S NOTE · 매거진 국장" data-en="EDITOR'S NOTE">EDITOR'S NOTE · 매거진 국장</p>
+      <h2 id="editor-title" data-ko="남지혜 박사 <em>Jihye Nam, Ph.D.</em>" data-en="Jihye Nam, Ph.D. <em>남지혜</em>">남지혜 박사 <em>Jihye Nam, Ph.D.</em></h2>
+      <p class="editor-role" data-ko="《Busan Global》 매거진 국장 (Editor-in-Chief)" data-en="Editor-in-Chief, Busan Global">《Busan Global》 매거진 국장 (Editor-in-Chief)</p>
+      <blockquote class="editor-note" data-ko="강의실과 현장에서 만난 부산의 외국인 유학생들은 저마다 다른 도시를 품고 이곳에서 살아갑니다. 그 목소리를 한 사람씩 기록하고, 그 경험이 지역 정주와 취업에 관한 연구의 데이터와 이어지도록 하겠습니다. 《Busan Global》은 부산의 내일을 함께 그려가는 자리입니다." data-en="The international students I meet in classrooms and on site each carry a different city inside them while building a life here in Busan. I want to record those voices one by one, and let their experience meet the research on regional settlement and employment. Busan Global is where we imagine Busan’s tomorrow together.">강의실과 현장에서 만난 부산의 외국인 유학생들은 저마다 다른 도시를 품고 이곳에서 살아갑니다. 그 목소리를 한 사람씩 기록하고, 그 경험이 지역 정주와 취업에 관한 연구의 데이터와 이어지도록 하겠습니다. 《Busan Global》은 부산의 내일을 함께 그려가는 자리입니다.</blockquote>
+      <dl class="editor-cred">
+        <div>
+          <dt data-ko="학위" data-en="Degree">학위</dt>
+          <dd data-ko="국제학 박사 (부산대학교 국제전문대학원)" data-en="Ph.D. in International Studies, Graduate School of International Studies, Pusan National University">국제학 박사 (부산대학교 국제전문대학원)</dd>
+        </div>
+        <div>
+          <dt data-ko="강의" data-en="Teaching">강의</dt>
+          <dd data-ko="부산대학교 국제전문대학원 · 영산대학교 호텔컨벤션학과 겸임교수" data-en="Adjunct Professor, Graduate School of International Studies, Pusan National University; Department of Tourism &amp; Convention, Youngsan University">부산대학교 국제전문대학원 · 영산대학교 호텔컨벤션학과 겸임교수</dd>
+        </div>
+        <div>
+          <dt data-ko="직함" data-en="Roles">직함</dt>
+          <dd data-ko="㈜린스크 대표이사 · 글로벌해양·AI융합연구소장 · 출판사 린스크북스 대표" data-en="CEO, LINSK Co., Ltd. · Director, Global Marine &amp; AI Convergence Institute · Publisher, LINSK Books">㈜린스크 대표이사 · 글로벌해양·AI융합연구소장 · 출판사 린스크북스 대표</dd>
+        </div>
+        <div>
+          <dt data-ko="경력" data-en="Earlier">경력</dt>
+          <dd data-ko="(전) (사)한국MICE관광학회 제9대 업계이사 · 10년 차 PCO" data-en="Former Industry Director (9th term), Korea MICE Tourism Society · Professional congress organiser (PCO), 10+ years">(전) (사)한국MICE관광학회 제9대 업계이사 · 10년 차 PCO</dd>
+        </div>
+        <div>
+          <dt data-ko="저서" data-en="Books">저서</dt>
+          <dd data-ko="《내 안에 피어나는 꽃을 믿어 (Still Blooming)》 · 《AI 시대의 이벤트 기획과 운영 (Event Planning &amp; Operations in the Age of AI)》" data-en="Still Blooming: Believe in the Flower Blooming Inside Me · Event Planning and Operations in the Age of AI">《내 안에 피어나는 꽃을 믿어 (Still Blooming)》 · 《AI 시대의 이벤트 기획과 운영 (Event Planning &amp; Operations in the Age of AI)》</dd>
+        </div>
+      </dl>
+      <div class="editor-actions">
+        <a class="tlink" href="https://books.linsk.co.kr/track-record/" target="_blank" rel="noopener">
+          <span data-ko="남지혜 · 린스크 공식 실적 보기" data-en="See the official record">남지혜 · 린스크 공식 실적 보기</span>
+          <span class="ar" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ================= JOIN ================= -->
 <section class="join" id="interview" aria-labelledby="join-title">
   <div class="wrap join-grid">
@@ -771,11 +862,12 @@ h1.mast em{font-style:normal;color:var(--pink)}
       <div class="ftr-brand">
         <span class="brand-mark" aria-hidden="true"><span>BG</span></span>
         <strong>Busan Global<br><span style="color:var(--sky-deep)" data-ko="부산에 사는 세계" data-en="The World Living in Busan">부산에 사는 세계</span></strong>
-        <p data-ko="부산 외국인 유학생 라이프스타일 &amp; 정주 매거진. 글로벌해양·AI융합연구소(㈜린스크 부설) 발행 · 편집장 남지혜 박사." data-en="A magazine of international student life and settlement in Busan. Published by the Global Marine &amp; AI Convergence Institute (an institute of LINSK Co., Ltd.) · Editor-in-chief Jihye Nam, Ph.D.">부산 외국인 유학생 라이프스타일 &amp; 정주 매거진. 글로벌해양·AI융합연구소(㈜린스크 부설) 발행 · 편집장 남지혜 박사.</p>
+        <p data-ko="부산 외국인 유학생 라이프스타일 &amp; 정주 매거진. 글로벌해양·AI융합연구소(㈜린스크 부설) 발행 · 국장 남지혜 박사." data-en="A magazine of international student life and settlement in Busan. Published by the Global Marine &amp; AI Convergence Institute (an institute of LINSK Co., Ltd.) · Editor-in-Chief Jihye Nam, Ph.D.">부산 외국인 유학생 라이프스타일 &amp; 정주 매거진. 글로벌해양·AI융합연구소(㈜린스크 부설) 발행 · 국장 남지혜 박사.</p>
       </div>
       <div class="ftr-col">
         <h4 data-ko="매거진" data-en="Magazine">매거진</h4>
         <a href="#vol01" data-ko="Vol.01 창간호" data-en="Vol.01">Vol.01 창간호</a>
+        <a href="#editor" data-ko="국장 소개" data-en="Editor-in-Chief">국장 소개</a>
         <a href="https://naver.me/GhwFPw9n" target="_blank" rel="noopener" data-ko="인터뷰 신청 (10문항·사진)" data-en="Interview form (10 questions · photos)">인터뷰 신청 (10문항·사진)</a>
         <a href="https://naver.me/52am9SFF" target="_blank" rel="noopener" data-ko="정주 연구 설문" data-en="Settlement research survey">정주 연구 설문</a>
       </div>
@@ -810,7 +902,7 @@ h1.mast em{font-style:normal;color:var(--pink)}
   var META = {
     ko: {
       title: 'Busan Global · 부산에 사는 세계 | 부산 외국인 유학생 라이프스타일 & 정주 매거진',
-      desc: '부산에 사는 외국인 유학생의 삶을 인터뷰와 리서치로 기록하는 매거진. 글로벌해양·AI융합연구소(㈜린스크 부설) 발행, 편집장 남지혜 박사. Vol.01 창간호 — 인터뷰 신청과 F-2-R 정주 연구 설문, Substack 《Busan Global》 뉴스레터 동시 발행.'
+      desc: '부산에 사는 외국인 유학생의 삶을 인터뷰와 리서치로 기록하는 매거진. 글로벌해양·AI융합연구소(㈜린스크 부설) 발행, 국장 남지혜 박사. Vol.01 창간호 — 인터뷰 신청과 F-2-R 정주 연구 설문, Substack 《Busan Global》 뉴스레터 동시 발행.'
     },
     en: {
       title: 'Busan Global — The World Living in Busan | A magazine of international student life',
