@@ -53,7 +53,7 @@
 
   var STAFF = (D.team || []).map(function (m) {
     return {
-      id: m.id, kind: 'staff', name: m.name, short: m.short, em: m.em || '🎀',
+      id: m.id, kind: 'staff', name: m.name, short: m.short, fruit: m.fruit, em: m.em || '🎀',
       corp: m.corp, role: m.role, state: m.state || '업무 중',
       bubble: m.bubble || m.state || '업무 중',
       tasks: m.tasks || [], tab: m.tab, tabLabel: m.tabLabel,
@@ -140,6 +140,13 @@
   var CAST = STAFF.concat(GUESTS);
   var byId = {};
   CAST.forEach(function (a) { byId[a.id] = a; });
+
+  /* 과일 이름이 있으면 「🍓 딸기 · 총괄」처럼, 없으면(소장·보디가드) 기존 표기 그대로 */
+  function whoLine(d) {
+    d = dd(d);
+    if (d.fruit) return d.em + ' ' + d.fruit + ' · ' + d.short;
+    return d.em + ' ' + d.short;
+  }
 
   /* ─────────── 2. 무대 좌표 · 방 배치 ─────────── */
   var LAYOUTS = {
@@ -451,7 +458,11 @@
     b.innerHTML =
       '<span class="bub"></span>' +
       '<span class="av"><img src="' + a.img + '" alt="" loading="lazy" decoding="async"><i class="dotb"></i></span>' +
-      '<span class="nm">' + esc(a.em + ' ' + a.short) + '</span>';
+      '<span class="nm">' + esc(a.em + ' ' + (a.fruit || a.short)) + '</span>';
+    b.addEventListener('mouseenter', function () {
+      var act = byId[a.id] || a;
+      showBubble(act, whoLine(act.d), 2200);
+    });
     b.addEventListener('click', function () { onActorClick(byId[a.id] || a); });
     return b;
   }
@@ -643,7 +654,7 @@
     var ck = corpKey(d);
     var badge = '<span class="cb ' + ck + '">' + esc(corpName(ck)) + '</span>';
     return '<div class="lv-msg"><span class="pi"><img src="' + d.img + '" alt=""></span>' +
-      '<div class="bd"><div class="who">' + esc(d.em + ' ' + d.short) + badge +
+      '<div class="bd"><div class="who">' + esc(whoLine(d)) + badge +
       '<span class="when">' + hm() + '</span></div>' +
       '<div class="tx">' + esc(text) + '</div></div></div>';
   }
@@ -693,7 +704,7 @@
     var d = document.createElement('div');
     d.className = 'lv-msg typing';
     d.innerHTML = '<span class="pi"><img src="' + dd(a).img + '" alt=""></span>' +
-      '<div class="bd"><div class="who">' + esc(dd(a).em + ' ' + dd(a).short) + ' 님이 입력 중…</div>' +
+      '<div class="bd"><div class="who">' + esc(whoLine(dd(a))) + ' 님이 입력 중…</div>' +
       '<div class="tx"><i></i><i></i><i></i></div></div>';
     logEl.appendChild(d);
     typingEl = d;
@@ -956,7 +967,7 @@
     { re: /(영업|수주|행사|PCO|제안)/, ids: ['sales', 'b2b'] },
     { re: /(매출|전략|사업|수익|결산)/, ids: ['strategy', 'money', 'audit'] },
     { re: /(소장|김동욱|남편|연구)/, ids: ['sojang', 'institute'] },
-    { re: /(라라|공주)/, ids: ['hq'] },
+    { re: /(라라|공주|딸기)/, ids: ['hq'] },
     { re: /(보디가드|경호|레오|제이|카이|루카|도진)/, ids: ['leo', 'jay', 'kai', 'luka', 'dojin'] },
     { re: /(편의점|바리스타|아이스라떼|라떼)/, ids: ['jay'] },
     { re: /(보디가드|경호|레오|제이)/, ids: ['leo', 'jay'] },
@@ -1003,7 +1014,7 @@
     });
     if (!hitIds.length) hitIds = ['hq'];
 
-    var names = hitIds.map(function (id) { return byId[id].d.short; }).join('·');
+    var names = hitIds.map(function (id) { var d = byId[id].d; return d.fruit || d.short; }).join('·');
     var hq = byId.hq;
     showTyping(hq);
     replyLater(hq, '대표님, 말씀하신 건 ' + names + '에게 붙였어요. 바로 답 올게요 🎀', 700, { bubble: '오더 접수!', feed: true, feedText: '대표님 지시 접수 → ' + names });
@@ -1021,7 +1032,7 @@
       }[id] || '지시 접수했습니다. 제가 바로 움직이겠습니다 🕶️';
       var txt = a.d.kind === 'guest' ? guestLine : pick(REPLY_TPL).replace('{t}', t);
       setTimeout(function () { showTyping(a); }, 900 + i * 500);
-      replyLater(a, txt, 1500 + i * 700, { feed: i === 0, feedText: a.d.short + ' — ' + t });
+      replyLater(a, txt, 1500 + i * 700, { feed: i === 0, feedText: (a.d.fruit || a.d.short) + ' — ' + t });
     });
 
     /* 3) 관련 담당자가 대표님 자리로 총총 */
