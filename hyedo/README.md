@@ -31,7 +31,7 @@ Institute for Future Urban Strategy (IFUS) — 국문·영문 홈페이지
 
 ㈜혜도씨앤씨 공식 정보를 페이지에 반영했습니다.
 
-- 주소 **부산광역시 해운대구 센텀1로 9** / `9, Centum 1-ro, Haeundae-gu, Busan, Republic of Korea`
+- 주소 **부산광역시 부산진구 서면로68번길 13, 3층(부전동)** / `3F, 13, Seomyeon-ro 68beon-gil, Busanjin-gu, Busan, Republic of Korea` — 2026-11-30 사업자등록증·법인등기부등본(본점) 기준으로 정정(옛 표기 `센텀1로 9`)
 - 대표전화 **051-816-7189**
 - 사업자등록번호 **605-86-24233**
 
