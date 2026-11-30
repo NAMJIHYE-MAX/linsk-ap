@@ -220,7 +220,7 @@ h1.mast em{font-style:normal;color:var(--pink)}
 @media(max-width:980px){
   .hero{padding-top:30px}
   .hero-grid{grid-template-columns:1fr;gap:26px}
-  .cover-wrap{max-width:320px;order:-1}
+  .cover-wrap{max-width:320px}
   .mast-rule{font-size:9px;letter-spacing:.12em;gap:8px}
   .mast-rule .push{margin-left:0}
   h1.mast{margin-top:18px}
@@ -323,9 +323,11 @@ h1.mast em{font-style:normal;color:var(--pink)}
 .bk .buy a.series:hover{border-color:var(--sky);color:var(--sky-deep)}
 @media(max-width:960px){.grid{grid-template-columns:1fr}}
 @media(max-width:560px){
-  .bk{grid-template-columns:116px minmax(0,1fr);gap:14px;padding:14px}
-  .bk h3{font-size:16.5px}
-  .bk p.d{font-size:12.2px}
+  .bk{grid-template-columns:1fr;gap:14px;padding:14px}
+  .bk-cover{max-width:168px}
+  .bk h3{font-size:17px}
+  .bk p.d{font-size:12.6px}
+  .bk .buy a{padding:9px 12px}
 }
 
 /* ================= series rail ================= */
