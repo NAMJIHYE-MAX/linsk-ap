@@ -180,12 +180,14 @@ ul,ol{margin:0;padding:0;list-style:none}
 .btn-ink:hover{background:#000;transform:translateY(-2px);box-shadow:0 12px 26px rgba(20,22,26,.22)}
 .btn-line{border:1px solid var(--line-2);color:var(--ink);background:#fff}
 .btn-line:hover{border-color:var(--ink);transform:translateY(-2px)}
+.hdr-cta .short{display:none}
 .btn-sm{padding:10px 16px;font-size:12.5px}
 @media(max-width:900px){
   .nav{display:none}
   .hdr-in{height:66px;gap:12px}
   .brand-txt small{display:none}
   .hdr-cta .long{display:none}
+  .hdr-cta .short{display:inline}
 }
 
 /* ================= campaign band ================= */
@@ -196,7 +198,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 .campaign .c-slogan{font-family:var(--serif);font-weight:700;color:#fff;font-size:clamp(19px,3vw,29px);line-height:1.16;letter-spacing:-.02em}
 .campaign .c-slogan em{font-style:normal;color:var(--ink)}
 .campaign .c-ko{font-family:var(--serif);font-weight:700;color:rgba(255,255,255,.94);font-size:clamp(12px,1.5vw,14.5px);letter-spacing:.02em;margin-left:auto}
-@media(max-width:760px){.campaign-in{gap:6px 12px;padding:13px 24px 14px}.campaign .c-ko{margin-left:0;width:100%}}
+@media(max-width:760px){.campaign-in{gap:6px 12px;padding:13px 24px 14px}.campaign .c-ko{margin-left:0;width:100%;font-size:11px;line-height:1.5;color:rgba(255,255,255,.9)}}
 
 /* ================= hero ================= */
 .hero{padding:46px 0 0;position:relative;
@@ -515,7 +517,7 @@ h1.mast em{font-style:normal;color:var(--pink)}
         <button class="lang-btn" data-lang="en" type="button">EN</button>
       </div>
       <a class="btn btn-pink btn-sm hdr-cta" href="#books">
-        <span class="long" data-en="Browse books">도서 보기</span><span class="arw" aria-hidden="true">→</span>
+        <span class="long" data-en="Browse books">도서 보기</span><span class="short" data-en="Books">도서</span><span class="arw" aria-hidden="true">→</span>
       </a>
     </div>
   </div>
