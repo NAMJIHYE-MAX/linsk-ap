@@ -94,7 +94,7 @@ def card(item):
     }
     own_cls = {"personal": "badge-own", "corporate": "badge-corp", "director": "badge-dir"}[item["ownership"]]
     status = item["status"]
-    track_ko, track_en = TRACK[item["track"]]
+    track_ko, track_en = TRACK[item["track"]] if item.get("track") else (None, None)
 
     pub_date = ko(item["publisher"]) + " · " + (item["publishedAt"] or "")
     if not item["publishedAt"] and item.get("targetDate"):
@@ -120,7 +120,10 @@ def card(item):
         ("저자", "Author", authors_ko, authors_en),
         ("발행기관", "Publisher", ko(item["publisher"]), en(item["publisher"])),
         ("연구소 소속", "Affiliation", ko(item["affiliation"]), en(item["affiliation"])),
-        ("연구영역", "Track", track_ko, track_en),
+    ]
+    if track_ko:
+        facts.append(("연구영역", "Track", track_ko, track_en))
+    facts += [
         ("발행일", "Published", item["publishedAt"] or "—", item["publishedAt"] or "—"),
         ("상태", "Status", status, STATUS[status]),
         ("구분", "Ownership", ko(own_label), en(own_label)),
@@ -178,12 +181,24 @@ EMPTY = {
 }
 
 
+PRESS_CONTACT = """      <article class="out-card arc-card rv" data-cat="press">
+        <div class="oc-tags">
+          <span class="out-kind plain" data-ko="미디어 문의" data-en="Media">미디어 문의</span>
+        </div>
+        <h3 data-ko="취재·인터뷰 요청" data-en="Interviews and media enquiries">취재·인터뷰 요청</h3>
+        <p data-ko="취재·인터뷰 요청은 아래 주소로 보내 주세요. 공식 배포한 보도자료와 연구소 공지만 이 영역에 게재하며, 배포하지 않은 내용은 기사화하지 않습니다." data-en="Send interviews and media enquiries to the address below. Only officially distributed releases and the institute's own notices appear here; material that has not been released is not turned into an article.">취재·인터뷰 요청은 아래 주소로 보내 주세요. 공식 배포한 보도자료와 연구소 공지만 이 영역에 게재하며, 배포하지 않은 내용은 기사화하지 않습니다.</p>
+        <a class="btn btn-ghost btn-sm" href="mailto:info@linsk.co.kr?subject=%5BLINSK%20Lab%5D%20%EB%AF%B8%EB%94%94%EC%96%B4%20%EB%AC%B8%EC%9D%98" data-ko="미디어 문의 · info@linsk.co.kr" data-en="Media enquiries · info@linsk.co.kr">미디어 문의 · info@linsk.co.kr</a>
+      </article>"""
+
+
 def render(data):
     errors = []
-    if data.get("institute", {}).get("launchDate") != "2026-12-14":
-        errors.append("launchDate 가 2026-12-14 가 아닙니다.")
+    if data.get("institute", {}).get("launchDate") != "2026-11-30":
+        errors.append("launchDate 가 2026-11-30 이 아닙니다.")
     for item in data.get("items", []):
         for f in REQUIRED:
+            if f == "track" and item.get("category") == "press":
+                continue  # 보도자료·공지는 연구영역(track)에 속하지 않습니다.
             if f not in item:
                 errors.append("%s: 필드 %s 누락" % (item.get("id", "?"), f))
         if item.get("visibility") != "public":
@@ -192,7 +207,7 @@ def render(data):
             errors.append("%s: 알 수 없는 상태 %r" % (item.get("id"), item.get("status")))
         if item.get("ownership") not in OWNERSHIP:
             errors.append("%s: 알 수 없는 구분 %r" % (item.get("id"), item.get("ownership")))
-        if item.get("track") not in TRACK:
+        if item.get("track") not in TRACK and not (item.get("category") == "press" and item.get("track") in (None, "")):
             errors.append("%s: 알 수 없는 연구영역 %r" % (item.get("id"), item.get("track")))
         errors.extend(scan_pii(item, item.get("id", "?")))
     if errors:
@@ -209,6 +224,8 @@ def render(data):
         body = "\n".join(card(i) for i in items)
         if not items:
             body = EMPTY[key]
+        elif key == "PRESS":
+            body = body + "\n" + PRESS_CONTACT
         elif EMPTY[key].strip():
             body = body + "\n" + EMPTY[key]
         blocks[key] = body
