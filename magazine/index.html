@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Busan Global · 부산에 사는 세계 | 부산 외국인 유학생 라이프스타일 &amp; 정주 매거진</title>
-<meta name="description" content="부산에 사는 외국인 유학생의 삶을 인터뷰와 리서치로 기록하는 매거진. 글로벌해양·AI융합연구소(㈜린스크 부설) 발행, 국장 남지혜 박사. Vol.01 창간호 — 인터뷰 신청과 F-2-R 정주 연구 설문, Substack 《Busan Global》 뉴스레터 동시 발행.">
+<meta name="description" content="부산에 사는 외국인 유학생의 삶을 인터뷰와 리서치로 기록하는 매거진. 글로벌해양·AI융합연구소(㈜린스크 부설) 발행, 국장 남지혜 박사. Vol.01 창간호 — 인터뷰 신청과 F-2-R 정주 연구 설문, Substack 《Busan Global》 뉴스레터 동시 발행. 《Still Blooming》 볼로냐아동도서전 2027 영문 라이츠 가이드 수록.">
 <meta name="theme-color" content="#FF1E8A">
 <meta name="robots" content="index,follow">
 <meta name="author" content="Jihye Nam (남지혜)">
@@ -563,6 +563,106 @@ h1.mast em{font-style:normal;color:var(--pink)}
 .ftr-bottom .si{color:var(--pink);font-weight:700;letter-spacing:.14em}
 @media(max-width:860px){.ftr-grid{grid-template-columns:1fr 1fr;gap:26px}.ftr-brand{grid-column:span 2}}
 @media(max-width:460px){.ftr-grid{grid-template-columns:1fr}.ftr-brand{grid-column:span 1}}
+
+/* ================= featured book · rights guide ================= */
+.book{background:#fff;border-top:2px solid var(--ink);padding:64px 0 76px}
+.book-top{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;padding-bottom:16px;border-bottom:1px solid var(--line-2)}
+.book-badge{
+  margin-left:auto;display:inline-flex;align-items:center;gap:8px;
+  font-size:9px;font-weight:700;letter-spacing:.16em;color:#fff;background:var(--pink);
+  padding:6px 10px;border-radius:2px;line-height:1;text-transform:uppercase;
+  transition:background .15s;
+}
+.book-badge:hover{background:var(--pink-deep)}
+.book-grid{display:grid;grid-template-columns:318px minmax(0,1fr);gap:50px;margin-top:34px;align-items:start}
+.book-cover{position:relative;margin:0}
+.book-cover::before{
+  content:"";position:absolute;left:14px;top:14px;width:100%;height:100%;
+  background:var(--sky-soft);border:1px solid rgba(0,174,239,.35);z-index:0;
+}
+.book-cover img{position:relative;z-index:1;width:100%;height:auto;border:1px solid var(--line-2);box-shadow:0 22px 44px rgba(20,22,26,.18)}
+.book-cover figcaption{position:relative;z-index:1;margin-top:14px;font-size:10px;letter-spacing:.12em;color:var(--muted);text-transform:uppercase;line-height:1.7}
+.book-body h2{
+  font-family:var(--serif);font-weight:700;color:var(--ink);
+  font-size:clamp(38px,5.4vw,58px);line-height:.98;letter-spacing:-.03em;
+}
+.book-body h2 em{font-style:normal;color:var(--pink)}
+.book-sub{font-family:var(--serif);font-weight:700;font-size:16px;line-height:1.6;color:var(--sky-deep);margin-top:12px;letter-spacing:.01em}
+.book-lead{
+  font-family:var(--serif);font-weight:700;font-size:19px;line-height:1.74;color:var(--ink);
+  margin-top:18px;padding-left:18px;border-left:3px solid var(--pink);
+}
+.book-copy{font-size:13.5px;line-height:1.88;margin-top:14px;color:var(--body)}
+.book-quote{
+  font-family:var(--serif);font-weight:700;font-size:16.5px;line-height:1.8;color:var(--ink);
+  margin-top:20px;padding:16px 20px 15px 18px;background:var(--cream);border-left:3px solid var(--sky);
+}
+.book-quote cite{
+  display:block;margin-top:9px;font-family:var(--sans);font-style:normal;font-weight:700;
+  font-size:9.5px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase;
+}
+.book-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 30px;margin-top:24px;border-top:1px solid var(--line-2)}
+.book-facts div{display:grid;grid-template-columns:88px minmax(0,1fr);gap:10px;padding:9px 0;border-bottom:1px solid var(--line)}
+.book-facts dt{font-size:9.5px;font-weight:700;letter-spacing:.12em;color:var(--sky-deep);text-transform:uppercase;padding-top:3px}
+.book-facts dd{font-size:12.5px;line-height:1.65;color:var(--ink-soft)}
+.book-artist{font-size:12px;line-height:1.75;color:var(--muted);margin-top:18px}
+.book-artist b{color:var(--ink)}
+.book-artist a{color:var(--pink);font-weight:700;border-bottom:1px solid var(--pink-soft);white-space:nowrap}
+.book-actions{display:flex;flex-wrap:wrap;align-items:center;gap:11px;margin-top:20px}
+.book-actions .btn{padding:13px 20px;font-size:13px}
+
+.book-gallery{margin-top:50px;padding-top:24px;border-top:2px solid var(--ink)}
+.gal-head{display:flex;flex-wrap:wrap;align-items:flex-end;gap:10px 28px}
+.gal-head h3{font-family:var(--serif);font-weight:700;font-size:22px;color:var(--pink);letter-spacing:-.02em;line-height:1.3}
+.gal-head p{font-size:12px;color:var(--muted);margin-left:auto;max-width:46ch;line-height:1.7}
+.gal-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:24px;align-items:start}
+.art{margin:0}
+.art-frame{
+  aspect-ratio:4/5;background:var(--cream);border:1px solid var(--line-2);
+  display:flex;align-items:center;justify-content:center;overflow:hidden;
+}
+.art-frame img{width:100%;height:100%;object-fit:contain}
+.art h4{font-family:var(--serif);font-weight:700;font-size:15.5px;line-height:1.45;color:var(--pink);margin-top:12px;letter-spacing:-.01em}
+.art .art-meta{font-size:10px;letter-spacing:.03em;color:var(--muted);margin-top:4px}
+.art blockquote{font-family:var(--serif);font-size:12.5px;line-height:1.82;color:var(--ink-soft);margin-top:10px;padding-left:13px;border-left:2px solid var(--sky)}
+.art blockquote cite{display:block;margin-top:7px;font-family:var(--sans);font-style:normal;font-size:9px;letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
+
+.rights{margin-top:52px;background:var(--ink);display:grid;grid-template-columns:280px minmax(0,1fr)}
+.rights-art{position:relative;overflow:hidden}
+.rights-art img{width:100%;height:100%;object-fit:cover;display:block}
+.rights-body{padding:34px 38px 36px;color:rgba(255,255,255,.78)}
+.rights-body .sec-kicker{color:var(--sky)}
+.rights-body .sec-kicker::before{background:var(--pink)}
+.rights-body h3{font-family:var(--serif);font-weight:700;font-size:clamp(21px,2.5vw,27px);color:#fff;margin-top:12px;line-height:1.36;letter-spacing:-.02em}
+.rights-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.rights-chips span{
+  display:block;font-size:11.5px;font-weight:700;letter-spacing:.01em;color:#fff;
+  border:1px solid rgba(255,30,138,.7);background:rgba(255,30,138,.16);border-radius:999px;padding:7px 13px;line-height:1.35;
+}
+.rights-chips span small{display:block;font-weight:500;font-size:9.5px;color:rgba(255,255,255,.62);letter-spacing:.02em}
+.rights-contact{display:flex;flex-wrap:wrap;gap:14px 34px;margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255,255,.16)}
+.rights-contact div{display:flex;flex-direction:column;gap:3px}
+.rights-contact .lb{font-size:9px;font-weight:700;letter-spacing:.16em;color:var(--sky);text-transform:uppercase}
+.rights-contact a{font-size:13px;font-weight:700;color:#fff;border-bottom:1px solid rgba(255,255,255,.32);padding-bottom:1px;transition:color .15s,border-color .15s}
+.rights-contact a:hover{color:var(--pink);border-bottom-color:var(--pink)}
+.rights-note{font-size:11px;line-height:1.75;color:rgba(255,255,255,.55);margin-top:18px;max-width:62ch}
+@media(max-width:980px){
+  .book{padding:50px 0 58px}
+  .book-grid{grid-template-columns:1fr;gap:32px}
+  .book-cover{max-width:290px;margin:0 auto 0 0}
+  .rights{grid-template-columns:1fr}
+  .rights-art{height:230px}
+  .rights-art img{height:230px;object-position:50% 32%}
+}
+@media(max-width:860px){
+  .gal-grid{grid-template-columns:1fr;gap:26px}
+  .gal-head p{margin-left:0}
+  .book-facts{grid-template-columns:1fr}
+  .book-cover{margin:0 auto}
+  .book-body h2{font-size:clamp(34px,9vw,44px)}
+  .rights-body{padding:26px 22px 28px}
+  .rights-contact{gap:12px 22px}
+}
 </style>
 <noscript><style>.rv{opacity:1;transform:none}</style></noscript>
 </head>
@@ -580,6 +680,7 @@ h1.mast em{font-style:normal;color:var(--pink)}
     </a>
     <nav class="nav" aria-label="주요 메뉴 / Main menu">
       <a href="#vol01" data-ko="창간호" data-en="Issue">창간호</a>
+      <a href="#book" data-ko="책 · 라이츠" data-en="Book · Rights">책 · 라이츠</a>
       <a href="#editor" data-ko="국장" data-en="Editor">국장</a>
       <a href="#interview" data-ko="인터뷰 참여" data-en="Take part">인터뷰 참여</a>
       <a href="#newsletter" data-ko="뉴스레터" data-en="Newsletter">뉴스레터</a>
@@ -821,6 +922,99 @@ h1.mast em{font-style:normal;color:var(--pink)}
   </div>
 </section>
 
+<!-- ================= FEATURED BOOK · RIGHTS GUIDE 2027 ================= -->
+<section class="book" id="book" aria-labelledby="book-title">
+  <div class="wrap">
+    <div class="book-top">
+      <p class="sec-kicker" data-ko="FEATURED BOOK · RIGHTS GUIDE 2027" data-en="FEATURED BOOK · RIGHTS GUIDE 2027">FEATURED BOOK · RIGHTS GUIDE 2027</p>
+      <a class="book-badge" href="assets/Still_Blooming_Rights_Guide.pdf" target="_blank" rel="noopener" data-ko="BOLOGNA CHILDREN’S BOOK FAIR 2027 · RIGHTS GUIDE" data-en="BOLOGNA CHILDREN’S BOOK FAIR 2027 · RIGHTS GUIDE">BOLOGNA CHILDREN’S BOOK FAIR 2027 · RIGHTS GUIDE</a>
+    </div>
+
+    <div class="book-grid">
+      <figure class="book-cover rv">
+        <img src="assets/still-blooming-cover.jpg" alt="《Still Blooming — 내 안에 피어나는 꽃을 믿어》 표지" width="705" height="1000" loading="lazy">
+        <figcaption data-ko="《Still Blooming》 표지 · 린스크북스 (LINSK BOOKS)" data-en="Cover · LINSK BOOKS, Busan">《Still Blooming》 표지 · 린스크북스 (LINSK BOOKS)</figcaption>
+      </figure>
+      <div class="book-body">
+        <h2 id="book-title">Still <em>Blooming</em></h2>
+        <p class="book-sub" data-ko="내 안에 피어나는 꽃을 믿어 — Believe in the Flower Blooming Inside Me" data-en="Believe in the Flower Blooming Inside Me — 내 안에 피어나는 꽃을 믿어">내 안에 피어나는 꽃을 믿어 — Believe in the Flower Blooming Inside Me</p>
+        <p class="book-lead" data-ko="서른두 편의 짧은 글과 서른다섯 점의 그림. 나를 꽃처럼 다정하게 돌보는 조용한 매일의 기록." data-en="Thirty-two short essays and thirty-five paintings on the quiet, daily work of being kind to yourself.">서른두 편의 짧은 글과 서른다섯 점의 그림. 나를 꽃처럼 다정하게 돌보는 조용한 매일의 기록.</p>
+        <p class="book-copy" data-ko="《Still Blooming》은 작은 그림 몇 점과 그 옆에 써 내려간 짧은 글에서 시작되었습니다. 소재는 평범합니다. 마음은 앞서가는데 힘이 따라오지 않는 날, 쉬는 것조차 미안한 날, 비교 때문에 스스로가 작아지는 날. 여섯 부에 걸쳐 책은 자기 마음의 색을 찾는 일에서, 슬픔과 잠 못 드는 밤을 지나, 어린 시절의 나를 안아 주는 일로 나아가고, 끝내 한 가지 동작으로 돌아옵니다 — 나에게 꽃에게 하듯 다정하게." data-en="Still Blooming began as a stack of small paintings and the short essays written beside them. Its subject is ordinary: the days when ambition outruns strength, when rest feels undeserved, when comparison makes a person smaller than she is. In six parts the book moves from finding the colors of one’s own heart, through sadness and sleepless nights, to embracing the younger self — and keeps returning to one gesture: turning toward yourself with the care you would give a flower.">《Still Blooming》은 작은 그림 몇 점과 그 옆에 써 내려간 짧은 글에서 시작되었습니다. 소재는 평범합니다. 마음은 앞서가는데 힘이 따라오지 않는 날, 쉬는 것조차 미안한 날, 비교 때문에 스스로가 작아지는 날. 여섯 부에 걸쳐 책은 자기 마음의 색을 찾는 일에서, 슬픔과 잠 못 드는 밤을 지나, 어린 시절의 나를 안아 주는 일로 나아가고, 끝내 한 가지 동작으로 돌아옵니다 — 나에게 꽃에게 하듯 다정하게.</p>
+        <p class="book-copy" data-ko="서른두 편의 글마다 영한 대역 ‘A moment to reflect and write’ 기록면이 한 장씩 붙고, 여섯 부 사이사이에 전면 그림이 들어갑니다. 영문과 국문이 마주 보도록 짜여 있어, 어느 한 언어로만 읽어도 좋고 둘을 함께 읽어도 좋습니다." data-en="Each of the thirty-two essays is followed by a bilingual reflection page, “A moment to reflect and write,” and full-page paintings punctuate the six parts. The English text faces the Korean throughout, so the book can be read in either language alone, or in both at once.">서른두 편의 글마다 영한 대역 ‘A moment to reflect and write’ 기록면이 한 장씩 붙고, 여섯 부 사이사이에 전면 그림이 들어갑니다. 영문과 국문이 마주 보도록 짜여 있어, 어느 한 언어로만 읽어도 좋고 둘을 함께 읽어도 좋습니다.</p>
+        <blockquote class="book-quote">“Whatever kind of day you’ve had, there is a place for you beside me.”<cite>FROM THE ARTIST’S NOTE</cite></blockquote>
+        <dl class="book-facts">
+          <div><dt data-ko="판형" data-en="Format">판형</dt><dd>148 × 210 mm</dd></div>
+          <div><dt data-ko="분량" data-en="Extent">분량</dt><dd data-ko="174쪽 · 전면 컬러" data-en="174 pages, full colour">174쪽 · 전면 컬러</dd></div>
+          <div><dt data-ko="제본" data-en="Binding">제본</dt><dd data-ko="페이퍼백" data-en="Paperback">페이퍼백</dd></div>
+          <div><dt data-ko="판본" data-en="Edition">판본</dt><dd data-ko="한영 대역" data-en="Korean–English bilingual">한영 대역</dd></div>
+          <div><dt>ISBN</dt><dd>979-11-220005-0-4</dd></div>
+          <div><dt data-ko="초판" data-en="First published">초판</dt><dd data-ko="2026년 10월 31일" data-en="31 October 2026">2026년 10월 31일</dd></div>
+        </dl>
+        <p class="book-artist">
+          <span data-ko="지은이 <b>남지혜 (라라 남)</b> · 국제학 박사 · 작가·출판인" data-en="By <b>Jihye Nam (LaLa Nam)</b> · Ph.D. in International Studies · Artist, author and publisher">지은이 <b>남지혜 (라라 남)</b> · 국제학 박사 · 작가·출판인</span>
+          <a href="#editor" data-ko="국장 소개 →" data-en="About the author →">국장 소개 →</a>
+        </p>
+        <div class="book-actions">
+          <a class="btn btn-pink" href="assets/Still_Blooming_Rights_Guide.pdf" target="_blank" rel="noopener">
+            <span data-ko="Rights Guide PDF 내려받기 (A4 4쪽)" data-en="Download the Rights Guide (PDF · A4, 4 pp)">Rights Guide PDF 내려받기 (A4 4쪽)</span>
+            <span aria-hidden="true">↓</span>
+          </a>
+          <a class="btn-line" href="https://www.amazon.com/dp/B0HT3PSRZB" target="_blank" rel="noopener">Paperback · US$24.99</a>
+          <a class="btn-line" href="https://www.amazon.com/dp/B0HSLQRNBP" target="_blank" rel="noopener">Kindle · US$9.99</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="book-gallery">
+      <div class="gal-head">
+        <h3 data-ko="그림과 글 맛보기" data-en="Sample artworks &amp; excerpts">그림과 글 맛보기</h3>
+        <p data-ko="책에 실린 원화 세 점과, 그 그림 옆에 놓인 글을 그대로 옮겼습니다. 모든 그림은 작가가 직접 그린 아크릴 원화입니다." data-en="Three of the paintings in the book, with the essays that sit beside them. Every painting is an original acrylic by the author; the excerpts are quoted from the book itself.">책에 실린 원화 세 점과, 그 그림 옆에 놓인 글을 그대로 옮겼습니다. 모든 그림은 작가가 직접 그린 아크릴 원화입니다.</p>
+      </div>
+      <div class="gal-grid">
+        <figure class="art rv">
+          <div class="art-frame"><img src="assets/art-p161-single-flower.jpg" alt="꽃이 하루를 바꾸기도 해 · 아크릴 원화" width="751" height="1000" loading="lazy"></div>
+          <h4 data-ko="꽃이 하루를 바꾸기도 해" data-en="A Single Flower Can Change Your Day">꽃이 하루를 바꾸기도 해</h4>
+          <p class="art-meta">Acrylic · 36 × 51 cm · p. 161 · Essay 31</p>
+          <blockquote>“When I paint a flower, I notice what surrounds it, too: the space beside a petal, the way a leaf leans, the color behind it. One small thing can change how the whole painting looks. … What small joy was beside you today?”<cite>Essay 31 · p. 162</cite></blockquote>
+        </figure>
+        <figure class="art rv">
+          <div class="art-frame"><img src="assets/art-p050-summer-sea.jpg" alt="여름날의 바닷가 · 아크릴 원화" width="1000" height="838" loading="lazy"></div>
+          <h4 data-ko="여름날의 바닷가" data-en="Summer by the Sea">여름날의 바닷가</h4>
+          <p class="art-meta">Acrylic · 51 × 36 cm · p. 50 · Essay 07</p>
+          <blockquote>“Do you ever feel pressure to have a productive day? When someone asks what I did and I say, ‘I just went to see the sea,’ I sometimes feel a little embarrassed, as though I did nothing. But did I really do nothing? … couldn’t that be a good day in itself?”<cite>Essay 07 · p. 52</cite></blockquote>
+        </figure>
+        <figure class="art rv">
+          <div class="art-frame"><img src="assets/art-p067-warm-bear.jpg" alt="핑크 곰의 따뜻한 품속에서 · 아크릴 원화" width="751" height="1000" loading="lazy"></div>
+          <h4 data-ko="핑크 곰의 따뜻한 품속에서" data-en="A Bear Full of Warmth">핑크 곰의 따뜻한 품속에서</h4>
+          <p class="art-meta">Acrylic · 36 × 51 cm · p. 67 · Essay 10</p>
+          <blockquote>“Some days pass quietly; others end in tears. Even when our days look similar from the outside, the effort they take can be very different. … You can sit and rest now. Tell yourself you have worked hard today.”<cite>Essay 10 · p. 68</cite></blockquote>
+        </figure>
+      </div>
+    </div>
+
+    <div class="rights">
+      <div class="rights-art">
+        <img src="assets/art-p107-original.jpg" alt="내 이야기의 주인공 · 아크릴 원화 p.107" width="900" height="876" loading="lazy">
+      </div>
+      <div class="rights-body">
+        <p class="sec-kicker" data-ko="RIGHTS AVAILABLE · 판권 문의" data-en="RIGHTS AVAILABLE">RIGHTS AVAILABLE · 판권 문의</p>
+        <h3 data-ko="번역·공동출판·캐릭터 IP — 모든 언어, 모든 지역" data-en="Translation, co-edition and IP — all languages, all territories">번역·공동출판·캐릭터 IP — 모든 언어, 모든 지역</h3>
+        <div class="rights-chips">
+          <span data-ko="번역권<small>모든 언어 · 모든 지역</small>" data-en="Translation rights<small>all languages · all territories</small>">번역권<small>모든 언어 · 모든 지역</small></span>
+          <span data-ko="공동출판<small>영어 및 기타 언어</small>" data-en="Co-edition<small>English and other languages</small>">공동출판<small>영어 및 기타 언어</small></span>
+          <span data-ko="캐릭터·아트 IP<small>라라 캐릭터와 원화</small>" data-en="Character &amp; art IP<small>LaLa character and paintings</small>">캐릭터·아트 IP<small>라라 캐릭터와 원화</small></span>
+        </div>
+        <div class="rights-contact">
+          <div><span class="lb">Email</span><a href="mailto:njh1211@gmail.com">njh1211@gmail.com</a></div>
+          <div><span class="lb">Web</span><a href="https://books.linsk.co.kr" target="_blank" rel="noopener">books.linsk.co.kr</a></div>
+          <div><span class="lb">Channel Talk</span><a href="https://linsk.channel.io" target="_blank" rel="noopener">linsk.channel.io</a></div>
+        </div>
+        <p class="rights-note" data-ko="볼로냐아동도서전 2027 라이츠 가이드(A4 4쪽)에 시놉시스·발췌문·작가 소개·판권 조건이 정리되어 있습니다. 견본 지면과 책 전체 PDF는 요청하시면 보내드립니다." data-en="The Bologna Children’s Book Fair 2027 rights guide (4 pages, A4) carries the synopsis, excerpts, the author profile and rights terms. Sample spreads and the complete PDF of the book are available on request.">볼로냐아동도서전 2027 라이츠 가이드(A4 4쪽)에 시놉시스·발췌문·작가 소개·판권 조건이 정리되어 있습니다. 견본 지면과 책 전체 PDF는 요청하시면 보내드립니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ================= EDITOR ================= -->
 <section class="editor" id="editor" aria-labelledby="editor-title">
   <div class="wrap editor-grid">
@@ -940,6 +1134,7 @@ h1.mast em{font-style:normal;color:var(--pink)}
       <div class="ftr-col">
         <h4 data-ko="매거진" data-en="Magazine">매거진</h4>
         <a href="#vol01" data-ko="Vol.01 창간호" data-en="Vol.01">Vol.01 창간호</a>
+        <a href="#book" data-ko="《Still Blooming》 Rights Guide 2027" data-en="Still Blooming — Rights Guide 2027">《Still Blooming》 Rights Guide 2027</a>
         <a href="#editor" data-ko="국장 소개" data-en="Editor-in-Chief">국장 소개</a>
         <a href="https://naver.me/GhwFPw9n" target="_blank" rel="noopener" data-ko="인터뷰 신청 (10문항·사진)" data-en="Interview form (10 questions · photos)">인터뷰 신청 (10문항·사진)</a>
         <a href="https://naver.me/52am9SFF" target="_blank" rel="noopener" data-ko="정주 연구 설문" data-en="Settlement research survey">정주 연구 설문</a>
@@ -976,11 +1171,11 @@ h1.mast em{font-style:normal;color:var(--pink)}
   var META = {
     ko: {
       title: 'Busan Global · 부산에 사는 세계 | 부산 외국인 유학생 라이프스타일 & 정주 매거진',
-      desc: '부산에 사는 외국인 유학생의 삶을 인터뷰와 리서치로 기록하는 매거진. 글로벌해양·AI융합연구소(㈜린스크 부설) 발행, 국장 남지혜 박사. Vol.01 창간호 — 인터뷰 신청과 F-2-R 정주 연구 설문, Substack 《Busan Global》 뉴스레터 동시 발행.'
+      desc: '부산에 사는 외국인 유학생의 삶을 인터뷰와 리서치로 기록하는 매거진. 글로벌해양·AI융합연구소(㈜린스크 부설) 발행, 국장 남지혜 박사. Vol.01 창간호 — 인터뷰 신청과 F-2-R 정주 연구 설문, Substack 《Busan Global》 뉴스레터 동시 발행. 《Still Blooming》 볼로냐아동도서전 2027 영문 라이츠 가이드 수록.'
     },
     en: {
       title: 'Busan Global — The World Living in Busan | A magazine of international student life',
-      desc: 'A magazine recording the lives of international students in Busan through interviews and research. Published by the Global Marine & AI Convergence Institute (an institute of LINSK Co., Ltd.), edited by Jihye Nam, Ph.D. Vol.01 — interview call, F-2-R settlement survey, and the Substack newsletter Busan Global.'
+      desc: 'A magazine recording the lives of international students in Busan through interviews and research. Published by the Global Marine & AI Convergence Institute (an institute of LINSK Co., Ltd.), edited by Jihye Nam, Ph.D. Vol.01 — interview call, F-2-R settlement survey, and the Substack newsletter Busan Global. Includes the English rights guide to Still Blooming for Bologna Children’s Book Fair 2027.'
     }
   };
   function applyLang(lang){
