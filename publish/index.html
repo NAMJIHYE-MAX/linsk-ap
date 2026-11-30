@@ -6,7 +6,7 @@
 <title>린스크북스 — AI 인터뷰 &amp; 편지 북 메이커 | 목소리 QR · 부모님 선물권 · 부산에서의 추억</title>
 <meta name="description" content="서로의 소중한 경험을 묻고, 마지막에 편지 한 통을 남기는 인터뷰 출판. 폰에서 5문항 인터뷰로 내 책의 표지와 초안을 만들고, 목소리를 녹음하면 가족 목소리 팟캐스트와 육성 QR로 남습니다. 부산에서의 추억(K-트래블 북 투어) · 부모님·자녀 자서전 · 외국인 유학생 한·영 · 4주 클래스 · 부모님 선물권(149,000원~) · ISBN·교보POD·Amazon KDP. (주)린스크 · 출판사 린스크북스.">
 <meta name="keywords" content="AI 인터뷰 책, 편지 북, 목소리 QR, 가족 목소리 팟캐스트, 부모님 선물권, 자서전 출간, 부산에서의 추억, K-트래블 북 투어, 유학생 책 출간, 책 쓰기 클래스, 교보 POD, Amazon KDP, 린스크북스, 부산 출판사">
-<meta name="theme-color" content="#FAF7F1">
+<meta name="theme-color" content="#FF1E8A">
 <meta name="color-scheme" content="light">
 <link rel="canonical" href="https://books.linsk.co.kr/publish/">
 <meta property="og:type" content="website">
@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
-<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
 <style>
 :root{
   --paper:#FAF7F1; --paper2:#F3EDE3; --paper3:#EAE1D2;
@@ -447,20 +447,66 @@ input,textarea,select{font:inherit;color:inherit}
   padding:11px 18px;border-radius:99px;font-size:12.5px;opacity:0;pointer-events:none;transition:.25s;z-index:99}
 .toast.on{opacity:1;transform:translate(-50%,0)}
 </style>
+<link rel="stylesheet" href="../assets/linsk-editorial.css">
+<style>
+/* ---------- LINSK editorial 통일 레이어 (books · magazine 기준) ---------- */
+:root{
+  --paper:#FAF7F1; --paper2:#F1ECE2; --paper3:#EAE1D2;
+  --ink:#14161A; --body:#454C55; --muted:#7C838C;
+  --line:#E7E3DB; --line2:#EFE8DB;
+  --terra:#FF1E8A; --terra-d:#D6006E; --terra-soft:#FFE9F4;
+  --pine:#14161A; --pine2:#0E1013;
+  --serif:'Gowun Batang','Apple SD Gothic Neo','Nanum Myeongjo',Georgia,serif;
+  --sans:'Noto Sans KR','Pretendard',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+}
+html{scroll-padding-top:88px}
+body{font-size:16px;letter-spacing:-.004em}
+.hero::before{background:radial-gradient(circle,rgba(255,30,138,.10),rgba(255,30,138,0) 68%)}
+.contact{border-radius:4px}
+.contact::before{background:radial-gradient(circle,rgba(255,30,138,.34),rgba(255,30,138,0) 68%)}
+.contact .eyebrow{color:#FF7ABA}
+.contact .eyebrow::before{background:#FF7ABA}
+.contact p{color:#C4C8CE}
+.contact .fine{color:#8A8F97}
+.sig{border-radius:4px}
+.sig::after{background:radial-gradient(circle,rgba(255,30,138,.30),rgba(255,30,138,0) 70%)}
+.sig .badge{color:#FF7ABA}
+.sig .badge::before{background:#FF7ABA}
+.cov.b1{background:#FFC9E2}
+.cov.b2{background:#F1ECE2}
+.front .cmk{color:rgba(255,255,255,.45)}
+.front .s{color:#7FD3F2}
+.front .bot{color:rgba(255,255,255,.55)}
+.letter .who span{border-color:var(--line2);color:var(--body)}
+/* 남지혜 소개 섹션 — magazine 에디터 섹션과 같은 흰 바탕 */
+#author{background:#fff;border-top:1px solid var(--line);padding-bottom:4px}
+#author .sec-hd{border-bottom:0}
+</style>
 </head>
 <body>
 
-<header class="hd">
-  <div class="hd-in">
-    <a class="brand" href="./"><b>린스크북스</b><span>LINSK BOOKS</span></a>
-    <nav>
-      <a class="nv" href="#maker" data-i18n="nav.maker">책 만들기</a>
-      <a class="nv" href="#tracks" data-i18n="nav.tracks">트랙</a>
-      <a class="nv" href="#pricing" data-i18n="nav.price">가격</a>
-      <a class="nv" href="/trip/" data-i18n="nav.trip">LINSK TRIP</a>
-      <div class="lang"><button id="btnKr" class="on" onclick="setLang('kr')">KR</button><button id="btnEn" onclick="setLang('en')">EN</button></div>
-      <a class="cta" href="https://linsk.channel.io" target="_blank" rel="noopener" data-i18n="nav.cta">상담하기</a>
+<header class="lx-hdr">
+  <div class="lx-wrap lx-hdr-in">
+    <a class="lx-brand" href="https://books.linsk.co.kr/" aria-label="린스크북스 LINSK Books 홈">
+      <span class="lx-brand-mark" aria-hidden="true"><span>LB</span></span>
+      <span class="lx-brand-txt">
+        <strong>LINSK BOOKS</strong>
+        <small data-i18n="hd.sub">㈜린스크의 출판 브랜드 · 린스크북스</small>
+      </span>
+    </a>
+    <nav class="lx-nav" aria-label="주요 메뉴">
+      <a href="#maker" data-i18n="nav.maker">책 만들기</a>
+      <a href="#tracks" data-i18n="nav.tracks">트랙</a>
+      <a href="#pricing" data-i18n="nav.price">가격</a>
+      <a href="/trip/" data-i18n="nav.trip">LINSK TRIP</a>
     </nav>
+    <div class="lx-hdr-right">
+      <div class="lx-lang" role="group" aria-label="Language">
+        <button id="btnKr" class="on" type="button" onclick="setLang('kr')">KR</button>
+        <button id="btnEn" type="button" onclick="setLang('en')">EN</button>
+      </div>
+      <a class="lx-cta" href="https://linsk.channel.io" target="_blank" rel="noopener" data-i18n="nav.cta">상담하기</a>
+    </div>
   </div>
 </header>
 
@@ -1017,23 +1063,27 @@ input,textarea,select{font:inherit;color:inherit}
       </div>
       <p data-i18n="au.lede">국제회의 기획자(PCO)로 10년, 대학에서 강의해 온 사람이 인터뷰를 설계하고 윤문합니다.</p>
     </div>
-    <div class="auth">
-      <div>
-        <p class="name">남지혜</p>
-        <p class="role" data-i18n="au.role">(주)린스크 대표 · 출판사 린스크북스 · 작가</p>
-        <p data-i18n="au.p">사람의 이야기를 끌어내는 일을 오래 했습니다. 국제회의와 학술대회를 기획하며 수많은 발표자와 인터뷰하고 진행 대본을 썼고, 대학에서 학생들을 만나며 “무엇을 말하고 싶은가”를 먼저 묻는 법을 배웠습니다. 지금은 그 방식을 책에 씁니다.</p>
-        <div class="books">
-          <span>《내 안에 피어나는 꽃을 믿어》</span>
-          <span>《AI 시대의 이벤트 기획과 운영》</span>
-          <span>《Event Planning and Operations in the Age of AI》</span>
+    <div class="lx-who">
+      <figure class="lx-who-photo">
+        <img src="../track-record/jihye-nam.jpg" width="760" height="950" alt="남지혜 박사 / Jihye Nam, Ph.D.">
+        <figcaption><b data-i18n="who.cap">남지혜 · Jihye Nam</b> · 부산, 2026</figcaption>
+      </figure>
+      <div class="lx-who-body">
+        <p class="lx-kicker" data-i18n="who.kicker">PROFILE · 남지혜</p>
+        <h2>남지혜 <em>Jihye Nam, Ph.D.</em></h2>
+        <p class="lx-who-role" data-i18n="who.role">(주)린스크 대표 · 출판사 린스크북스 발행인 · 10년 차 PCO</p>
+        <p class="lx-who-note" data-i18n="who.note">사람의 이야기를 끌어내는 일을 오래 했습니다. 국제회의와 학술대회를 기획하며 수많은 발표자와 인터뷰하고 진행 대본을 썼고, 대학에서 학생들을 만나며 “무엇을 말하고 싶은가”를 먼저 묻는 법을 배웠습니다. 지금은 그 방식을 책에 씁니다.</p>
+        <dl class="lx-who-cred">
+          <div><dt data-i18n="who.d1k">학위</dt><dd data-i18n="who.d1v">국제학 박사 (부산대학교 국제전문대학원)</dd></div>
+          <div><dt data-i18n="who.d2k">강의</dt><dd data-i18n="who.d2v">부산대학교 국제전문대학원 · 영산대학교 호텔컨벤션학과 겸임교수</dd></div>
+          <div><dt data-i18n="who.d3k">직함</dt><dd data-i18n="who.d3v">(주)린스크 대표 · 출판사 린스크북스 대표 · (주)혜도씨앤씨 대표이사</dd></div>
+          <div><dt data-i18n="who.d4k">경력</dt><dd data-i18n="who.d4v">10년 차 PCO · 평생교육사</dd></div>
+          <div><dt data-i18n="who.d5k">저서</dt><dd data-i18n="who.d5v">그림에세이 《내 안에 피어나는 꽃을 믿어 (Still Blooming)》 저자·화가 · 《AI 시대의 이벤트 기획과 운영》</dd></div>
+        </dl>
+        <div class="lx-who-links">
+          <a class="lx-tlink" href="https://books.linsk.co.kr/track-record/" target="_blank" rel="noopener"><span data-i18n="who.link">남지혜 · 린스크 공식 실적 보기</span> <span class="ar">→</span></a>
+          <a class="lx-tlink sky" href="https://linsk.channel.io" target="_blank" rel="noopener" data-i18n="who.talk">채널톡으로 상담</a>
         </div>
-      </div>
-      <div class="facts">
-        <div><span class="k" data-i18n="au.f1k">학위</span><span class="v" data-i18n="au.f1v">국제학 박사 · 이화여대 대학원 석사</span></div>
-        <div><span class="k" data-i18n="au.f2k">강의</span><span class="v" data-i18n="au.f2v">부산대학교 국제해양전문대학원 · 영산대학교 관광컨벤션학과 겸임교수</span></div>
-        <div><span class="k" data-i18n="au.f3k">경력</span><span class="v" data-i18n="au.f3v">10년 차 PCO · 나무컨벤션 대표 · 평생교육사</span></div>
-        <div><span class="k" data-i18n="au.f4k">출판</span><span class="v" data-i18n="au.f4v">출판사 린스크북스 운영 (신고번호 제2026-000017호)</span></div>
-        <div><span class="k" data-i18n="au.f5k">여행</span><span class="v" data-i18n="au.f5v">(주)린스크 국내외여행업 등록(2026-10-30) — 《부산에서의 추억》 운영</span></div>
       </div>
     </div>
   </div>
@@ -1054,15 +1104,29 @@ input,textarea,select{font:inherit;color:inherit}
       <p class="fine" data-i18n="ct.fine">부산에서 대면 인터뷰가 가능합니다. 비대면(화상·전화) 인터뷰도 함께 진행합니다. · 외국인 유학생·기관 문의는 영어로 답변드립니다.</p>
     </div>
   </div>
-  <footer class="ft">
-    <div class="ft-in">
-      <span><b>린스크북스</b> LINSK BOOKS</span>
-      <span data-i18n="ft.biz">(주)린스크 · 대표 남지혜 · 사업자등록번호 195-88-03676 · 출판사 신고번호 제2026-000017호</span>
-      <span data-i18n="ft.addr">부산광역시 부산진구 동천로 116, 5층 502호 · info@linsk.co.kr</span>
-      <span>© 2026 LINSK</span>
+</section>
+
+  <footer class="lx-ft">
+    <div class="lx-wrap">
+      <div class="lx-ft-top">
+        <div>
+          <p class="lx-ft-word">LINSK <em>Books</em></p>
+          <p class="lx-ft-sub" data-i18n="ft.sub">인터뷰 출판 · 린스크북스 · (주)린스크 · 부산</p>
+        </div>
+        <nav class="lx-ft-links" aria-label="바닥글 메뉴">
+          <a href="https://books.linsk.co.kr/" data-i18n="ft.l1">책</a>
+          <a href="https://books.linsk.co.kr/magazine/" data-i18n="ft.l2">매거진</a>
+          <a href="/track-record/" data-i18n="ft.l3">실적</a>
+          <a href="/trip/" data-i18n="ft.l4">LINSK TRIP</a>
+          <a href="https://linsk.co.kr" target="_blank" rel="noopener">linsk.co.kr</a>
+        </nav>
+      </div>
+      <div class="lx-ft-bot">
+        <span data-i18n="ft.biz">(주)린스크 · 대표 남지혜 · 사업자등록번호 195-88-03676 · 출판사 신고번호 제2026-000017호</span>
+        <span><span data-i18n="ft.addr">부산광역시 부산진구 동천로 116, 5층 502호</span> <span class="pink">·</span> <a href="mailto:info@linsk.co.kr">info@linsk.co.kr</a></span>
+      </div>
     </div>
   </footer>
-</section>
 
 <div class="toast" id="toast"></div>
 
@@ -1281,16 +1345,27 @@ kr:{
  'au.role':'(주)린스크 대표 · 출판사 린스크북스 · 작가',
  'au.p':'사람의 이야기를 끌어내는 일을 오래 했습니다. 국제회의와 학술대회를 기획하며 수많은 발표자와 인터뷰하고 진행 대본을 썼고, 대학에서 학생들을 만나며 “무엇을 말하고 싶은가”를 먼저 묻는 법을 배웠습니다. 지금은 그 방식을 책에 씁니다.',
  'au.f1k':'학위','au.f1v':'국제학 박사 · 이화여대 대학원 석사',
- 'au.f2k':'강의','au.f2v':'부산대학교 국제해양전문대학원 · 영산대학교 관광컨벤션학과 겸임교수',
+ 'au.f2k':'강의','au.f2v':'부산대학교 국제전문대학원 · 영산대학교 관광컨벤션학과 겸임교수',
  'au.f3k':'경력','au.f3v':'10년 차 PCO · 나무컨벤션 대표 · 평생교육사',
  'au.f4k':'출판','au.f4v':'출판사 린스크북스 운영 (신고번호 제2026-000017호)',
  'au.f5k':'여행','au.f5v':'(주)린스크 국내외여행업 등록(2026-10-30) — 《부산에서의 추억》 운영',
+ 'who.kicker':'PROFILE · 남지혜','who.cap':'남지혜 · Jihye Nam',
+ 'who.role':'(주)린스크 대표 · 출판사 린스크북스 발행인 · 10년 차 PCO',
+ 'who.note':'사람의 이야기를 끌어내는 일을 오래 했습니다. 국제회의와 학술대회를 기획하며 수많은 발표자와 인터뷰하고 진행 대본을 썼고, 대학에서 학생들을 만나며 “무엇을 말하고 싶은가”를 먼저 묻는 법을 배웠습니다. 지금은 그 방식을 책에 씁니다.',
+ 'who.d1k':'학위','who.d1v':'국제학 박사 (부산대학교 국제전문대학원)',
+ 'who.d2k':'강의','who.d2v':'부산대학교 국제전문대학원 · 영산대학교 호텔컨벤션학과 겸임교수',
+ 'who.d3k':'직함','who.d3v':'(주)린스크 대표 · 출판사 린스크북스 대표 · (주)혜도씨앤씨 대표이사',
+ 'who.d4k':'경력','who.d4v':'10년 차 PCO · 평생교육사',
+ 'who.d5k':'저서','who.d5v':'그림에세이 《내 안에 피어나는 꽃을 믿어 (Still Blooming)》 저자·화가 · 《AI 시대의 이벤트 기획과 운영》',
+ 'who.link':'남지혜 · 린스크 공식 실적 보기','who.talk':'채널톡으로 상담',
+ 'hd.sub':'㈜린스크의 출판 브랜드 · 린스크북스',
+ 'ft.sub':'인터뷰 출판 · 린스크북스 · (주)린스크 · 부산','ft.l1':'책','ft.l2':'매거진','ft.l3':'실적','ft.l4':'LINSK TRIP',
  'ct.eyebrow':'Start with one question','ct.h2':'책을 낼지 말지는,<br>인터뷰 한 번 하고 정하셔도 됩니다.',
  'ct.p':'어떤 트랙이 맞는지, 얼마나 걸리는지, 비용은 어디까지인지 — 상담에서 정확히 말씀드립니다. 위에서 만든 초안을 그대로 보내 주시면 상담이 훨씬 빨라집니다.',
  'ct.c1':'채널톡 상담','ct.c2':'info@linsk.co.kr','ct.c3':'여행 프로그램 (LINSK TRIP)',
  'ct.fine':'부산에서 대면 인터뷰가 가능합니다. 비대면(화상·전화) 인터뷰도 함께 진행합니다. · 외국인 유학생·기관 문의는 영어로 답변드립니다.',
  'ft.biz':'(주)린스크 · 대표 남지혜 · 사업자등록번호 195-88-03676 · 출판사 신고번호 제2026-000017호',
- 'ft.addr':'부산광역시 부산진구 동천로 116, 5층 502호 · info@linsk.co.kr',
+ 'ft.addr':'부산광역시 부산진구 동천로 116, 5층 502호',
  'r.self.title':'Track 03 — AI 내 책 쓰기 4주 클래스 · 49만 원~',
  'r.self.why':'쓰는 법을 배우기 전에, 무슨 말을 하고 싶은지부터 정리하는 게 빠릅니다. 4주 동안 질문지 하나와 원고 한 꼭지씩 가져오는 방식이라 글쓰기 경험이 없어도 초고까지 갑니다.',
  'r.self.s1':'상담에서 쓰고 싶은 시기·주제를 한 줄로 정리','r.self.s2':'1주차 전에 인터뷰할 사람 한 명을 정해 오기 (나 자신도 가능)','r.self.s3':'4주 뒤 초고 1부를 받아 출간 여부 결정',
@@ -1413,16 +1488,27 @@ en:{
  'au.role':'CEO, LINSK Co., Ltd. · Publisher, LINSK BOOKS · Author',
  'au.p':'Drawing out other people’s stories has been the work. Planning international conferences meant interviewing hundreds of speakers and writing their scripts; teaching taught me to ask “what do you want to say?” first. That method now goes into books.',
  'au.f1k':'Degrees','au.f1v':'PhD in International Studies · MA, Ewha Womans University',
- 'au.f2k':'Teaching','au.f2v':'Adjunct professor, Pusan National University, Graduate School of International &amp; Maritime Studies · Youngsan University, Department of Tourism &amp; Convention',
+ 'au.f2k':'Teaching','au.f2v':'Adjunct professor, Pusan National University, Graduate School of International Studies · Youngsan University, Department of Tourism &amp; Convention',
  'au.f3k':'Career','au.f3v':'10 years as a PCO · CEO, Namu Convention · lifelong education professional',
  'au.f4k':'Publishing','au.f4v':'Runs LINSK BOOKS (publisher No. 2026-000017)',
  'au.f5k':'Travel','au.f5v':'LINSK holds an inbound/outbound travel business registration (30 Oct 2026) — operator of “Memories in Busan”',
+ 'who.kicker':'PROFILE · JIHYE NAM','who.cap':'Jihye Nam',
+ 'who.role':'CEO, LINSK Co., Ltd. · Publisher, LINSK BOOKS · PCO, ten years',
+ 'who.note':'Drawing out other people’s stories has been the work. Planning international conferences meant interviewing hundreds of speakers and writing their scripts; teaching taught me to ask “what do you want to say?” first. That method now goes into books.',
+ 'who.d1k':'Degree','who.d1v':'PhD in International Studies (Pusan National University)',
+ 'who.d2k':'Teaching','who.d2v':'Adjunct Professor, Pusan National University · Department of Hotel &amp; Convention, Youngsan University',
+ 'who.d3k':'Roles','who.d3v':'CEO, LINSK Co., Ltd. · Publisher, LINSK BOOKS · CEO, HYEDO C&amp;C Co., Ltd.',
+ 'who.d4k':'Experience','who.d4v':'Professional congress organiser, ten years · Certified lifelong educator',
+ 'who.d5k':'Books','who.d5v':'Author and artist of the illustrated essay Still Blooming · Event Planning and Operations in the Age of AI',
+ 'who.link':'See the official record','who.talk':'Talk on Channel Talk',
+ 'hd.sub':'The publishing imprint of LINSK Co., Ltd.',
+ 'ft.sub':'Interview publishing · LINSK BOOKS · LINSK Co., Ltd. · Busan','ft.l1':'Books','ft.l2':'Magazine','ft.l3':'Record','ft.l4':'LINSK TRIP',
  'ct.eyebrow':'Start with one question','ct.h2':'You can decide about the book<br>after a single interview.',
  'ct.p':'Which track fits, how long it takes, how far the cost goes — we answer precisely in consultation. Send the draft you made above and the conversation gets much faster.',
  'ct.c1':'Channel Talk','ct.c2':'info@linsk.co.kr','ct.c3':'Travel programmes (LINSK TRIP)',
  'ct.fine':'Interviews can be held in person in Busan, or online and by phone. · Enquiries from international students and institutions are answered in English.',
  'ft.biz':'LINSK Co., Ltd. · CEO Jihye Nam · Business No. 195-88-03676 · Publisher No. 2026-000017',
- 'ft.addr':'5F 502, 116 Dongcheon-ro, Busanjin-gu, Busan, Korea · info@linsk.co.kr',
+ 'ft.addr':'5F 502, 116 Dongcheon-ro, Busanjin-gu, Busan, Korea',
  'r.self.title':'Track 03 — 4-Week Book Writing Class · from KRW 490,000',
  'r.self.why':'Before learning how to write, settle what you want to say. One question sheet and one chapter a week, so a first-time writer still reaches a full draft.',
  'r.self.s1':'In consultation, put your subject and timing into one line','r.self.s2':'Before week 1, choose one person to interview (yourself is allowed)','r.self.s3':'After four weeks, decide about publication with the draft in hand',
