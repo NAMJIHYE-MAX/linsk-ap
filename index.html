@@ -217,6 +217,16 @@ h1.mast em{font-style:normal;color:var(--pink)}
 .byline strong{font-size:13.5px;font-weight:700;color:var(--ink)}
 .byline small{font-size:11px;color:var(--muted)}
 .hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+@media(max-width:980px){
+  .hero{padding-top:30px}
+  .hero-grid{grid-template-columns:1fr;gap:26px}
+  .cover-wrap{max-width:320px;order:-1}
+  .mast-rule{font-size:9px;letter-spacing:.12em;gap:8px}
+  .mast-rule .push{margin-left:0}
+  h1.mast{margin-top:18px}
+  .deck{font-size:15.5px;margin-top:16px}
+  .byline{gap:18px;margin-top:20px}
+}
 
 /* --- hero cover --- */
 .cover-wrap{display:flex;flex-direction:column;gap:12px}
@@ -293,7 +303,7 @@ h1.mast em{font-style:normal;color:var(--pink)}
 @media(max-width:900px){.feat{grid-template-columns:1fr;gap:28px}.feat-cover{position:static;max-width:300px}}
 
 /* ================= catalog ================= */
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;margin-top:40px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;margin-top:40px;align-items:start}
 .bk{display:grid;grid-template-columns:170px minmax(0,1fr);gap:22px;background:#fff;border:1px solid var(--line);
   border-radius:3px;padding:20px;transition:box-shadow .2s,transform .2s,border-color .2s}
 .bk:hover{box-shadow:0 18px 40px rgba(20,22,26,.09);transform:translateY(-2px);border-color:var(--line-2)}
@@ -306,6 +316,7 @@ h1.mast em{font-style:normal;color:var(--pink)}
 .bk p.d{font-size:12.8px;line-height:1.72;color:var(--body);margin-top:10px}
 .bk .spec{font-size:11.5px;color:var(--muted);margin-top:10px;line-height:1.7}
 .bk .spec b{color:var(--ink-soft);font-weight:700}
+.bk .spec .isbn{white-space:nowrap}
 .bk .buy{margin-top:14px;gap:7px}
 .bk .buy a{padding:8px 11px;font-size:11.5px}
 .bk .buy a.series{background:var(--cream);border-color:var(--line);color:var(--ink-soft)}
@@ -398,8 +409,8 @@ h1.mast em{font-style:normal;color:var(--pink)}
 .sign{display:flex;align-items:center;gap:12px;margin-top:24px;padding-top:18px;border-top:1px solid var(--line-2)}
 .sign .av{width:44px;height:44px;border-radius:50%;background:var(--ink);color:#fff;display:flex;
   align-items:center;justify-content:center;font-family:var(--serif);font-weight:700;font-size:15px;flex:none}
-.sign .nm{font-family:var(--serif);font-weight:700;font-size:14px;color:var(--ink)}
-.sign .rl{font-size:11.5px;color:var(--muted)}
+.sign .nm{display:block;font-family:var(--serif);font-weight:700;font-size:14px;color:var(--ink)}
+.sign .rl{display:block;font-size:11.5px;color:var(--muted);margin-top:1px}
 .cbox{background:#fff;border:1px solid var(--line);border-radius:3px;padding:26px 24px}
 .cbox dl{display:grid;grid-template-columns:auto 1fr;gap:12px 16px;font-size:13px}
 .cbox dt{font-size:9.5px;font-weight:700;letter-spacing:.12em;color:var(--muted);text-transform:uppercase;padding-top:3px}
@@ -606,7 +617,7 @@ h1.mast em{font-style:normal;color:var(--pink)}
           <h3 data-en="Event Planning and Operations in the Age of AI">AI 시대의 이벤트 기획과 운영</h3>
           <p class="sub" data-en="Field Practice through a Planner's Eye — Lessons from Korea and Asia">Event Planning and Operations in the Age of AI</p>
           <p class="d" data-en="A working handbook written by a planner with ten years in the field and a doctorate in international studies. 14 units of planning and operations, a risk register, cue sheet, budget, post-event report templates, and how to draft reports with AI and check them as a person. For students of events and tourism, public-sector staff, and practitioners.">10년 차 PCO이자 국제학 박사가 쓴 현장 실무서. 기획·운영 14개 유닛과 리스크 등록부, 큐시트, 예산, 사후보고서 템플릿, AI로 초안을 쓰고 사람이 검수하는 방법까지 담았습니다. 이벤트·관광 전공 학생, 공공기관 담당자, 실무자용.</p>
-          <p class="spec" data-en="Korean 152×225mm · 185p · 28,000 KRW · ISBN 979-11-220005-1-1<br>English 6×9in · 232p · $39.99 · ISBN 979-11-220005-2-8">국문 152×225mm · 185쪽 · 28,000원 · ISBN 979-11-220005-1-1<br>영문 6×9in · 232쪽 · $39.99 · ISBN 979-11-220005-2-8</p>
+          <p class="spec" data-en="Korean 152×225mm · 185p · 28,000 KRW · <span class='isbn'>ISBN 979-11-220005-1-1</span><br>English 6×9in · 232p · $39.99 · <span class='isbn'>ISBN 979-11-220005-2-8</span>">국문 152×225mm · 185쪽 · 28,000원 · <span class="isbn">ISBN 979-11-220005-1-1</span><br>영문 6×9in · 232쪽 · $39.99 · <span class="isbn">ISBN 979-11-220005-2-8</span></p>
           <div class="buy">
             <a class="p" href="https://www.amazon.com/dp/B0HT2JT6T2" target="_blank" rel="noopener" data-en="Paperback ↗">영문 페이퍼백 <span class="arw" aria-hidden="true">↗</span></a>
             <a href="https://www.amazon.com/dp/B0HBZT41QT" target="_blank" rel="noopener" data-en="Kindle $19.99 ↗">킨들 $19.99 <span class="arw" aria-hidden="true">↗</span></a>
@@ -644,7 +655,7 @@ h1.mast em{font-style:normal;color:var(--pink)}
           <h3 data-en="Still Blooming">내 안에 피어나는 꽃을 믿어</h3>
           <p class="sub" data-en="Believe in the Flower Blooming Inside Me">Still Blooming</p>
           <p class="d" data-en="Thirty-two short texts and thirty-two paintings on the slow work of becoming yourself. Published as a paperback and an eBook, and carried in English on Amazon Kindle.">자기 자신이 되어 가는 느린 시간에 대한 서른두 편의 글과 그림. 종이책과 전자책으로 나왔고, 영문판은 Amazon 킨들로 유통됩니다.</p>
-          <p class="spec" data-en="A5 · 174p · 32,000 KRW · ISBN 979-11-220005-0-4<br>eBook 11,000 KRW · ISBN 979-11-220005-5-9">A5 · 174쪽 · 32,000원 · ISBN 979-11-220005-0-4<br>전자책 11,000원 · ISBN 979-11-220005-5-9</p>
+          <p class="spec" data-en="A5 · 174p · 32,000 KRW · <span class='isbn'>ISBN 979-11-220005-0-4</span><br>eBook 11,000 KRW · <span class='isbn'>ISBN 979-11-220005-5-9</span>">A5 · 174쪽 · 32,000원 · <span class="isbn">ISBN 979-11-220005-0-4</span><br>전자책 11,000원 · <span class="isbn">ISBN 979-11-220005-5-9</span></p>
           <div class="buy">
             <a class="p" href="https://www.amazon.com/dp/B0HSLQRNBP" target="_blank" rel="noopener" data-en="Amazon Kindle ↗">Amazon 킨들 <span class="arw" aria-hidden="true">↗</span></a>
             <a class="s" href="https://smartstore.naver.com/loveblossum/products/13902101969" target="_blank" rel="noopener" data-en="eBook 9,900 KRW ↗">전자책 9,900원 <span class="arw" aria-hidden="true">↗</span></a>
