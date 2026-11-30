@@ -1032,7 +1032,7 @@
       }[id] || '지시 접수했습니다. 제가 바로 움직이겠습니다 🕶️';
       var txt = a.d.kind === 'guest' ? guestLine : pick(REPLY_TPL).replace('{t}', t);
       setTimeout(function () { showTyping(a); }, 900 + i * 500);
-      replyLater(a, txt, 1500 + i * 700, { feed: i === 0, feedText: (a.d.fruit || a.d.short) + ' — ' + t });
+      replyLater(a, txt, 1500 + i * 700, { feed: i === 0, feedText: t });
     });
 
     /* 3) 관련 담당자가 대표님 자리로 총총 */
