@@ -27,6 +27,7 @@
   "@type": "WebPage",
   "name": "Busan Global · 부산에 사는 세계",
   "alternateName": "Busan Global — The World Living in Busan",
+  "slogan": "Let's live in South Korea.",
   "url": "https://books.linsk.co.kr/magazine/",
   "description": "A magazine of international student life and settlement in Busan, published by the Global Marine & AI Convergence Institute (an institute of LINSK Co., Ltd.), edited by Jihye Nam, Ph.D. Interviews and research are published both on this web magazine and in the Substack newsletter Busan Global.",
   "inLanguage": ["ko", "en"],
@@ -44,6 +45,7 @@
       "@type": "Organization",
       "name": "LINSK Co., Ltd.",
       "alternateName": "㈜린스크",
+      "slogan": "LINSK — Deepening South Korea's Trading & Global Market",
       "url": "https://linsk.co.kr"
     },
     "email": "njh1211@gmail.com"
@@ -174,6 +176,29 @@ ul{margin:0;padding:0;list-style:none}
   .hdr-in{height:66px;gap:12px}
   .brand-txt small{display:none}
   .hdr-cta span.long{display:none}
+}
+
+/* ================= campaign band ================= */
+.campaign{background:var(--ink);color:#fff;border-bottom:2px solid var(--pink)}
+.campaign-in{display:flex;align-items:center;flex-wrap:wrap;gap:8px 20px;padding:16px 24px 17px}
+.campaign .c-tag{
+  flex:none;font-size:9px;font-weight:700;letter-spacing:.18em;color:#fff;
+  background:var(--pink);padding:4px 8px;border-radius:2px;line-height:1;text-transform:uppercase;
+}
+.campaign .c-slogan{
+  font-family:var(--serif);font-weight:700;color:#fff;
+  font-size:clamp(20px,3.1vw,31px);line-height:1.14;letter-spacing:-.02em;
+}
+.campaign .c-slogan em{font-style:normal;color:var(--pink)}
+.campaign .c-ko{
+  font-family:var(--serif);font-weight:700;color:var(--sky);
+  font-size:clamp(12.5px,1.6vw,15.5px);letter-spacing:.02em;line-height:1.5;
+}
+.campaign .c-ko::before{content:"·";margin-right:8px;color:rgba(255,255,255,.5)}
+@media(max-width:760px){
+  .campaign-in{gap:6px 12px;padding:14px 24px 15px}
+  .campaign .c-ko{width:100%}
+  .campaign .c-ko::before{display:none}
 }
 
 /* ================= hero ================= */
@@ -493,6 +518,31 @@ h1.mast em{font-style:normal;color:var(--pink)}
 .news .alt a:hover{color:var(--pink);border-bottom-color:var(--pink)}
 @media(max-width:860px){.news-grid{grid-template-columns:1fr;gap:30px}}
 
+/* ================= linsk vision ================= */
+.vision{background:var(--cream-2);border-top:1px solid var(--line-2);padding:32px 0 34px}
+.vision-in{display:flex;flex-wrap:wrap;align-items:center;gap:6px 26px}
+.vision .lb{
+  flex:none;font-size:9px;font-weight:700;letter-spacing:.2em;color:#fff;background:var(--ink);
+  padding:4px 8px;border-radius:2px;line-height:1.5;text-transform:uppercase;
+}
+.vision .line{
+  font-family:var(--serif);font-weight:700;color:var(--ink);
+  font-size:clamp(15.5px,2.1vw,21px);line-height:1.45;letter-spacing:-.015em;
+}
+.vision .sub{font-size:12px;color:var(--muted);line-height:1.7}
+.vision .links{margin-left:auto;display:flex;gap:16px;flex:none}
+.vision .links a{
+  font-size:11.5px;font-weight:700;color:var(--ink-soft);border-bottom:1px solid var(--line-2);
+  padding-bottom:2px;transition:color .15s,border-color .15s;
+}
+.vision .links a:hover{color:var(--pink);border-bottom-color:var(--pink)}
+@media(max-width:760px){
+  .vision{padding:26px 0 28px}
+  .vision-in{gap:8px 12px}
+  .vision .sub{width:100%}
+  .vision .links{margin-left:0;width:100%;margin-top:6px}
+}
+
 /* ================= footer ================= */
 .ftr{background:var(--cream);border-top:1px solid var(--line-2);padding:52px 0 26px}
 .ftr-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:34px}
@@ -547,6 +597,15 @@ h1.mast em{font-style:normal;color:var(--pink)}
 </header>
 
 <main id="main">
+
+<!-- ================= CAMPAIGN SLOGAN ================= -->
+<div class="campaign" aria-label="캠페인 슬로건 / Campaign slogan">
+  <div class="wrap campaign-in">
+    <span class="c-tag" data-ko="캠페인" data-en="Campaign">캠페인</span>
+    <p class="c-slogan">Let's live in <em>South Korea.</em></p>
+    <p class="c-ko" data-ko="부산에서, 한국에서 함께 살아요" data-en="Busan, Korea — study, work and live here with us.">부산에서, 한국에서 함께 살아요</p>
+  </div>
+</div>
 
 <!-- ================= HERO ================= -->
 <section class="hero" id="top" aria-labelledby="mast-title">
@@ -605,10 +664,10 @@ h1.mast em{font-style:normal;color:var(--pink)}
         <small data-ko="3~5분 · 익명" data-en="3–5 min · anonymous">3~5분 · 익명</small>
         <span class="arrow" aria-hidden="true">→</span>
       </a>
-      <a class="cta cta-line" href="https://busanglobal.substack.com" target="_blank" rel="noopener">
+      <a class="cta cta-line" href="https://busanglobal.substack.com/subscribe" target="_blank" rel="noopener">
         <span class="cta-icon" aria-hidden="true">✉️</span>
-        <strong data-ko="Substack 뉴스레터 구독" data-en="Subscribe on Substack">Substack 뉴스레터 구독</strong>
-        <small data-ko="Busan Global · 매 호 메일로" data-en="Busan Global · by email">Busan Global · 매 호 메일로</small>
+        <strong data-ko="뉴스레터 바로 받아보기" data-en="Subscribe to Newsletter (Free)">뉴스레터 바로 받아보기</strong>
+        <small data-ko="Substack · 무료 · 매 호 메일로" data-en="Substack · free · by email">Substack · 무료 · 매 호 메일로</small>
         <span class="arrow" aria-hidden="true">→</span>
       </a>
     </div>
@@ -844,14 +903,27 @@ h1.mast em{font-style:normal;color:var(--pink)}
       <span class="lb" data-ko="무료 구독" data-en="Free subscription">무료 구독</span>
       <strong data-ko="Busan Global — 부산에 사는 세계" data-en="Busan Global — The World Living in Busan">Busan Global — 부산에 사는 세계</strong>
       <small data-ko="busanglobal.substack.com" data-en="busanglobal.substack.com">busanglobal.substack.com</small>
-      <a class="btn btn-pink" href="https://busanglobal.substack.com" target="_blank" rel="noopener">
-        <span data-ko="Substack에서 구독하기" data-en="Subscribe on Substack">Substack에서 구독하기</span>
+      <a class="btn btn-pink" href="https://busanglobal.substack.com/subscribe" target="_blank" rel="noopener">
+        <span data-ko="✉️ 뉴스레터 바로 받아보기 (Substack)" data-en="✉️ Subscribe to Newsletter (Free)">✉️ 뉴스레터 바로 받아보기 (Substack)</span>
         <span aria-hidden="true">→</span>
       </a>
       <p class="alt"><a href="https://busanglobal.substack.com/p/busan-story-kitty-from-hong-kong" target="_blank" rel="noopener" data-ko="Vol.01 키티 인터뷰 먼저 읽기" data-en="Start with the Kitty interview">Vol.01 키티 인터뷰 먼저 읽기</a></p>
     </div>
   </div>
 </section>
+
+<!-- ================= LINSK VISION ================= -->
+<div class="vision" aria-label="발행사 ㈜린스크 슬로건 / Publisher LINSK slogan">
+  <div class="wrap vision-in">
+    <span class="lb">LINSK · GLOBAL VISION</span>
+    <p class="line" data-ko="㈜린스크 — 한국의 무역·글로벌 시장을 더 깊게 연결합니다" data-en="LINSK — Deepening South Korea's Trading &amp; Global Market">㈜린스크 — 한국의 무역·글로벌 시장을 더 깊게 연결합니다</p>
+    <p class="sub" data-ko="LINSK — Deepening South Korea's Trading &amp; Global Market" data-en="㈜린스크 — 한국의 무역·글로벌 시장을 더 깊게 연결합니다">LINSK — Deepening South Korea's Trading &amp; Global Market</p>
+    <span class="links">
+      <a href="https://linsk.co.kr" target="_blank" rel="noopener">linsk.co.kr</a>
+      <a href="https://books.linsk.co.kr/lab/" target="_blank" rel="noopener" data-ko="연구소 (/lab/)" data-en="Institute (/lab/)">연구소 (/lab/)</a>
+    </span>
+  </div>
+</div>
 
 </main>
 
@@ -873,6 +945,7 @@ h1.mast em{font-style:normal;color:var(--pink)}
       </div>
       <div class="ftr-col">
         <h4 data-ko="채널" data-en="Channels">채널</h4>
+        <a href="https://busanglobal.substack.com/subscribe" target="_blank" rel="noopener" data-ko="✉️ 뉴스레터 바로 받아보기" data-en="✉️ Subscribe to the newsletter">✉️ 뉴스레터 바로 받아보기</a>
         <a href="https://busanglobal.substack.com" target="_blank" rel="noopener">Substack · Busan Global</a>
         <a href="https://books.linsk.co.kr/lab/" target="_blank" rel="noopener" data-ko="글로벌해양·AI융합연구소 (/lab/)" data-en="Global Marine &amp; AI Convergence Institute (/lab/)">글로벌해양·AI융합연구소 (/lab/)</a>
         <a href="https://linsk.co.kr" target="_blank" rel="noopener">linsk.co.kr</a>
