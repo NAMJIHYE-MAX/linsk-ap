@@ -577,7 +577,7 @@ h1.mast em{font-style:normal;color:var(--pink)}
 .book-grid{display:grid;grid-template-columns:318px minmax(0,1fr);gap:50px;margin-top:34px;align-items:start}
 .book-cover{position:relative;margin:0}
 .book-cover::before{
-  content:"";position:absolute;left:14px;top:14px;width:100%;height:100%;
+  content:"";position:absolute;left:14px;top:14px;width:100%;height:calc(100% - 46px);
   background:var(--sky-soft);border:1px solid rgba(0,174,239,.35);z-index:0;
 }
 .book-cover img{position:relative;z-index:1;width:100%;height:auto;border:1px solid var(--line-2);box-shadow:0 22px 44px rgba(20,22,26,.18)}
@@ -607,7 +607,7 @@ h1.mast em{font-style:normal;color:var(--pink)}
 .book-facts dd{font-size:12.5px;line-height:1.65;color:var(--ink-soft)}
 .book-artist{font-size:12px;line-height:1.75;color:var(--muted);margin-top:18px}
 .book-artist b{color:var(--ink)}
-.book-artist a{color:var(--pink);font-weight:700;border-bottom:1px solid var(--pink-soft);white-space:nowrap}
+.book-artist a{color:var(--pink);font-weight:700;border-bottom:1px solid var(--pink-soft);white-space:nowrap;margin-left:8px}
 .book-actions{display:flex;flex-wrap:wrap;align-items:center;gap:11px;margin-top:20px}
 .book-actions .btn{padding:13px 20px;font-size:13px}
 
@@ -645,7 +645,7 @@ h1.mast em{font-style:normal;color:var(--pink)}
 .rights-contact .lb{font-size:9px;font-weight:700;letter-spacing:.16em;color:var(--sky);text-transform:uppercase}
 .rights-contact a{font-size:13px;font-weight:700;color:#fff;border-bottom:1px solid rgba(255,255,255,.32);padding-bottom:1px;transition:color .15s,border-color .15s}
 .rights-contact a:hover{color:var(--pink);border-bottom-color:var(--pink)}
-.rights-note{font-size:11px;line-height:1.75;color:rgba(255,255,255,.55);margin-top:18px;max-width:62ch}
+.rights-note{font-size:11.5px;line-height:1.78;color:rgba(255,255,255,.64);margin-top:18px;max-width:62ch}
 @media(max-width:980px){
   .book{padding:50px 0 58px}
   .book-grid{grid-template-columns:1fr;gap:32px}
@@ -931,7 +931,7 @@ h1.mast em{font-style:normal;color:var(--pink)}
     </div>
 
     <div class="book-grid">
-      <figure class="book-cover rv">
+      <figure class="book-cover">
         <img src="assets/still-blooming-cover.jpg" alt="《Still Blooming — 내 안에 피어나는 꽃을 믿어》 표지" width="705" height="1000" loading="lazy">
         <figcaption data-ko="《Still Blooming》 표지 · 린스크북스 (LINSK BOOKS)" data-en="Cover · LINSK BOOKS, Busan">《Still Blooming》 표지 · 린스크북스 (LINSK BOOKS)</figcaption>
       </figure>
@@ -948,7 +948,7 @@ h1.mast em{font-style:normal;color:var(--pink)}
           <div><dt data-ko="제본" data-en="Binding">제본</dt><dd data-ko="페이퍼백" data-en="Paperback">페이퍼백</dd></div>
           <div><dt data-ko="판본" data-en="Edition">판본</dt><dd data-ko="한영 대역" data-en="Korean–English bilingual">한영 대역</dd></div>
           <div><dt>ISBN</dt><dd>979-11-220005-0-4</dd></div>
-          <div><dt data-ko="초판" data-en="First published">초판</dt><dd data-ko="2026년 10월 31일" data-en="31 October 2026">2026년 10월 31일</dd></div>
+          <div><dt data-ko="초판" data-en="Published">초판</dt><dd data-ko="2026년 10월 31일" data-en="31 October 2026">2026년 10월 31일</dd></div>
         </dl>
         <p class="book-artist">
           <span data-ko="지은이 <b>남지혜 (라라 남)</b> · 국제학 박사 · 작가·출판인" data-en="By <b>Jihye Nam (LaLa Nam)</b> · Ph.D. in International Studies · Artist, author and publisher">지은이 <b>남지혜 (라라 남)</b> · 국제학 박사 · 작가·출판인</span>
@@ -971,19 +971,19 @@ h1.mast em{font-style:normal;color:var(--pink)}
         <p data-ko="책에 실린 원화 세 점과, 그 그림 옆에 놓인 글을 그대로 옮겼습니다. 모든 그림은 작가가 직접 그린 아크릴 원화입니다." data-en="Three of the paintings in the book, with the essays that sit beside them. Every painting is an original acrylic by the author; the excerpts are quoted from the book itself.">책에 실린 원화 세 점과, 그 그림 옆에 놓인 글을 그대로 옮겼습니다. 모든 그림은 작가가 직접 그린 아크릴 원화입니다.</p>
       </div>
       <div class="gal-grid">
-        <figure class="art rv">
+        <figure class="art">
           <div class="art-frame"><img src="assets/art-p161-single-flower.jpg" alt="꽃이 하루를 바꾸기도 해 · 아크릴 원화" width="751" height="1000" loading="lazy"></div>
           <h4 data-ko="꽃이 하루를 바꾸기도 해" data-en="A Single Flower Can Change Your Day">꽃이 하루를 바꾸기도 해</h4>
           <p class="art-meta">Acrylic · 36 × 51 cm · p. 161 · Essay 31</p>
           <blockquote>“When I paint a flower, I notice what surrounds it, too: the space beside a petal, the way a leaf leans, the color behind it. One small thing can change how the whole painting looks. … What small joy was beside you today?”<cite>Essay 31 · p. 162</cite></blockquote>
         </figure>
-        <figure class="art rv">
+        <figure class="art">
           <div class="art-frame"><img src="assets/art-p050-summer-sea.jpg" alt="여름날의 바닷가 · 아크릴 원화" width="1000" height="838" loading="lazy"></div>
           <h4 data-ko="여름날의 바닷가" data-en="Summer by the Sea">여름날의 바닷가</h4>
           <p class="art-meta">Acrylic · 51 × 36 cm · p. 50 · Essay 07</p>
           <blockquote>“Do you ever feel pressure to have a productive day? When someone asks what I did and I say, ‘I just went to see the sea,’ I sometimes feel a little embarrassed, as though I did nothing. But did I really do nothing? … couldn’t that be a good day in itself?”<cite>Essay 07 · p. 52</cite></blockquote>
         </figure>
-        <figure class="art rv">
+        <figure class="art">
           <div class="art-frame"><img src="assets/art-p067-warm-bear.jpg" alt="핑크 곰의 따뜻한 품속에서 · 아크릴 원화" width="751" height="1000" loading="lazy"></div>
           <h4 data-ko="핑크 곰의 따뜻한 품속에서" data-en="A Bear Full of Warmth">핑크 곰의 따뜻한 품속에서</h4>
           <p class="art-meta">Acrylic · 36 × 51 cm · p. 67 · Essay 10</p>
