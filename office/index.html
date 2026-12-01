@@ -1333,6 +1333,7 @@
   .rk-meta{font-size:8.5px; font-weight:700; color:#9C8492; margin-top:3px;}
 </style>
 <link rel="stylesheet" href="live.css?v=6">
+<link rel="stylesheet" href="lab.css?v=1">
 </head>
 <body>
 
@@ -1359,13 +1360,19 @@
     <button class="tab" role="tab" id="tab-routine" aria-selected="false" data-view="routine"><span class="em">⚡</span>자동루틴</button>
     <button class="tab" role="tab" id="tab-budget" aria-selected="false" data-view="budget"><span class="em">📒</span>가계부</button>
     <button class="tab" role="tab" id="tab-collab" aria-selected="false" data-view="collab"><span class="em">🤖</span>AI 협업</button>
+    <button class="tab" role="tab" id="tab-lab" aria-selected="false" data-view="lab"><span class="em">🔬</span>연구소</button>
     <button class="tab" role="tab" id="tab-memo" aria-selected="false" data-view="memo"><span class="em">📝</span>메모</button>
   </nav>
 
   <div class="desk-body">
   <main id="main">
 
-    <!-- ══════ 오피스 맵 ══════ -->
+        <!-- ══════ 연구소 관리 ══════ -->
+    <section class="view" id="view-lab" role="tabpanel" aria-labelledby="tab-lab">
+      <div id="labRoot"></div>
+    </section>
+
+<!-- ══════ 오피스 맵 ══════ -->
     <section class="view" id="view-map" role="tabpanel" aria-labelledby="tab-map">
       <div class="banner">
         <span class="tag">🌸 남지혜 비서실 본부</span>
@@ -5304,5 +5311,6 @@
 })();
 </script>
 <script src="live.js?v=6"></script>
+<script src="lab.js?v=1"></script>
 </body>
 </html>
