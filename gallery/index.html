@@ -975,6 +975,7 @@ button{font:inherit;color:inherit}
   .stage-meta{margin:18px -18px 0;padding:12px 18px;flex-direction:column;align-items:flex-start;gap:4px}
   .stage-art{min-height:240px}
   .stage-art img{max-height:300px}
+  .hero-cta .btn{width:100%}
   .facts{grid-template-columns:1fr 1fr;margin-top:34px}
   .facts div{border-bottom:1px solid var(--line)}
   .facts div:nth-child(2n){border-right:0}
@@ -1082,6 +1083,19 @@ input.err,select.err,textarea.err{border-color:var(--pink);background:var(--pink
 .card-buy{border:0;background:transparent;color:var(--pink);font-size:12.5px;font-weight:700;text-align:left;padding:6px 0 0;cursor:pointer;display:inline-flex;gap:5px;align-items:center}
 .card-buy:hover{text-decoration:underline}
 .card[hidden]{display:none!important}
+@media (max-width:760px){
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .card-body{padding:10px 11px 12px;gap:3px}
+  .card-body h3{font-size:13.5px;line-height:1.35}
+  .card-en{font-size:10px}
+  .card-tags{gap:4px;margin-top:3px}
+  .tag{font-size:9.5px;padding:1px 4px}
+  .card-price{font-size:12px;padding-top:7px}
+  .card-price small{font-size:10px}
+  .card-buy{font-size:11px;padding-top:4px}
+  .filters{gap:6px}
+  .chip{padding:7px 12px;font-size:12.5px}
+}
 .grid-note{margin-top:22px;font-size:12.5px;color:var(--muted);line-height:1.7}
 
 /* ── 굿즈 · 책 ────────────────────────── */
@@ -1305,38 +1319,38 @@ input.err,select.err,textarea.err{border-color:var(--pink);background:var(--pink
               <label for="oWork">1 · 작품</label>
               <div class="work-row">
                 <div>
-                  <select id="oWork">                    <option value="1">p.11 · 기쁨의 해바라기 (Sunflowers of Joy)</option>
-                    <option value="2">p.21 · 꽃처럼 피어난 공주 (A Princess in Bloom)</option>
-                    <option value="3">p.27 · 나를 위한 작은 선물 (A Little Treat for Me)</option>
-                    <option value="4">p.31 · 꽃 속에서 (Among the Flowers)</option>
-                    <option value="5">p.35 · 안아 주는 게 최고야 (Hugs Heal Everything)</option>
-                    <option value="6">p.39 · 조용한 시간 (A Quiet Moment)</option>
-                    <option value="7">p.45 · 같은 것, 다른 시선 (The Same Thing, Different Perspectives)</option>
-                    <option value="8">p.50 · 여름날의 바닷가 (Summer by the Sea)</option>
-                    <option value="9">p.51 · 바닷가에서 클로즈업 (Summer, Closer)</option>
-                    <option value="10">p.56 · 달에게 소원을 빌며 (Making a Wish Upon the Moon)</option>
-                    <option value="11">p.57 · 바다를 바라보며 (Gazing at the Sea)</option>
-                    <option value="12">p.61 · 슬픔도 잠깐 피었다 지는 꽃이야 (Sadness, Too, Is a Flower That Blooms and Fades)</option>
-                    <option value="13">p.67 · 핑크 곰의 따뜻한 품속에서 (A Bear Full of Warmth)</option>
-                    <option value="14">p.71 · 잠 못 드는 밤엔 작은 위로가 필요해 (On Sleepless Nights, I Need a Little Comfort)</option>
-                    <option value="16">p.79 · 마음속의 다정한 목소리에 귀 기울여 봐 (Listen to the Kind Voice Within You)</option>
-                    <option value="17">p.83 · 나의 어둠을 안아 주며 (Holding My Shadow)</option>
-                    <option value="18">p.87 · 어린 나를 안아 주기 (Embracing My Younger Self)</option>
-                    <option value="19">p.91 · 하트 (A Heart)</option>
-                    <option value="20">p.95 · 나의 어둠을 안아 (Embracing My Shadow)</option>
-                    <option value="21">p.99 · 스마일 초록색 화병 (The Smiling Green Vase)</option>
-                    <option value="22">p.103 · 나를 보며 웃어 주는 꽃들 (Flowers That Smile Back)</option>
-                    <option value="23">p.107 · 내 이야기의 주인공 (The Star of My Story)</option>
-                    <option value="24">p.115 · 나란히 (Side by Side)</option>
-                    <option value="25">p.123 · 희망을 품은 곰 (A Bear of Hope)</option>
-                    <option value="26">p.127 · 사랑이 가득한 시간 (A Time Filled with Love)</option>
-                    <option value="27">p.131 · 용기 내어 꿈꾸세요 (Dare to Dream)</option>
-                    <option value="28">p.135 · 이어폰 꽂고 나만의 세계로 (Earphones In, Into My Own World)</option>
-                    <option value="29">p.139 · 오늘의 균형은 완벽하지 않아도 돼 (Today’s Balance Doesn’t Have to Be Perfect)</option>
-                    <option value="30">p.143 · 숨을 고르는 시간 (Catching My Breath)</option>
-                    <option value="32">p.153 · 응원할게, 몇 번이라도 (I’ll Cheer You On, Every Time)</option>
-                    <option value="33">p.161 · 꽃이 하루를 바꾸기도 해 (A Single Flower Can Change Your Day)</option>
-                    <option value="34">p.169 · 나는 지금 피어나는 중 (I Am Still Blooming)</option></select>
+                  <select id="oWork">                    <option value="1">p.11 · 기쁨의 해바라기</option>
+                    <option value="2">p.21 · 꽃처럼 피어난 공주</option>
+                    <option value="3">p.27 · 나를 위한 작은 선물</option>
+                    <option value="4">p.31 · 꽃 속에서</option>
+                    <option value="5">p.35 · 안아 주는 게 최고야</option>
+                    <option value="6">p.39 · 조용한 시간</option>
+                    <option value="7">p.45 · 같은 것, 다른 시선</option>
+                    <option value="8">p.50 · 여름날의 바닷가</option>
+                    <option value="9">p.51 · 바닷가에서 클로즈업</option>
+                    <option value="10">p.56 · 달에게 소원을 빌며</option>
+                    <option value="11">p.57 · 바다를 바라보며</option>
+                    <option value="12">p.61 · 슬픔도 잠깐 피었다 지는 꽃이야</option>
+                    <option value="13">p.67 · 핑크 곰의 따뜻한 품속에서</option>
+                    <option value="14">p.71 · 잠 못 드는 밤엔 작은 위로가 필요해</option>
+                    <option value="16">p.79 · 마음속의 다정한 목소리에 귀 기울여 봐</option>
+                    <option value="17">p.83 · 나의 어둠을 안아 주며</option>
+                    <option value="18">p.87 · 어린 나를 안아 주기</option>
+                    <option value="19">p.91 · 하트</option>
+                    <option value="20">p.95 · 나의 어둠을 안아</option>
+                    <option value="21">p.99 · 스마일 초록색 화병</option>
+                    <option value="22">p.103 · 나를 보며 웃어 주는 꽃들</option>
+                    <option value="23">p.107 · 내 이야기의 주인공</option>
+                    <option value="24">p.115 · 나란히</option>
+                    <option value="25">p.123 · 희망을 품은 곰</option>
+                    <option value="26">p.127 · 사랑이 가득한 시간</option>
+                    <option value="27">p.131 · 용기 내어 꿈꾸세요</option>
+                    <option value="28">p.135 · 이어폰 꽂고 나만의 세계로</option>
+                    <option value="29">p.139 · 오늘의 균형은 완벽하지 않아도 돼</option>
+                    <option value="30">p.143 · 숨을 고르는 시간</option>
+                    <option value="32">p.153 · 응원할게, 몇 번이라도</option>
+                    <option value="33">p.161 · 꽃이 하루를 바꾸기도 해</option>
+                    <option value="34">p.169 · 나는 지금 피어나는 중</option></select>
                   <p class="hint" id="oWorkHint">《내 안에 피어나는 꽃을 믿어》 수록 작품 32점 중에서 고르세요.</p>
                 </div>
                 <div class="work-thumb"><img id="oThumb" alt="" src="art/p107-520.webp"></div>
