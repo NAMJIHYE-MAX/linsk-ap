@@ -1,0 +1,30 @@
+/* ───────────────────────────────────────────────────────────────
+   LINSK · 작품 이미지 보호 (LINSK artwork image protection)
+   텍스트 복사·선택은 막지 않습니다(검색·인용 편의 유지).
+   이미지의 끌어다 놓기·길게 눌러 저장·우클릭 메뉴를 막습니다.
+   Text selection and copy are NOT blocked; only images are protected.
+   ─────────────────────────────────────────────────────────────── */
+img,
+picture,
+canvas,
+[data-protect] {
+  -webkit-user-drag: none;
+  -khtml-user-drag: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+a img {
+  -webkit-user-drag: none;
+}
+
+/* 보호 안내 툴팁이 페이지 레이아웃에 영향을 주지 않도록 */
+.ip-artwork-note {
+  font-size: 11.5px;
+  line-height: 1.6;
+  opacity: .72;
+}

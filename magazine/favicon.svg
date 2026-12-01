@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Busan Global">
+  <rect width="48" height="48" rx="6" fill="#14161A"/>
+  <text x="23" y="32" font-family="Georgia,'Times New Roman',serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="-0.5">BG</text>
+  <circle cx="38.5" cy="10" r="3.4" fill="#FF1E8A"/>
+  <rect x="8" y="38" width="14" height="2" fill="#00AEEF"/>
+</svg>

@@ -1,0 +1,152 @@
+/* ============================================================
+   LINSK 공통 메뉴 바 (모든 사업부 공통)
+   - linsk.co.kr 통합 메인 복귀 로고
+   - 공통 메뉴: 회사소개 · 전문가 소개 · 공식 실적 · 사업 문의
+   - 사업부 상호 연결: 국제행사·출판사·평생교육원·글로벌 매거진·연구소·글로벌 포럼
+   - 기존 페이지 스타일과 충돌하지 않도록 .lgb 네임스페이스만 사용합니다.
+   ============================================================ */
+:root{
+  --lgb-pink:#FF1E8A;
+  --lgb-sky:#00AEEF;
+  --lgb-ink:#15171C;
+  --lgb-mut:#6E7278;
+  --lgb-line:#EAE5DD;
+  --lgb-off:50px;           /* 상단 고정 헤더 페이지에서 내려 줄 높이 */
+}
+
+.lgb{
+  position:relative;
+  z-index:90;
+  background:#fff;
+  border-bottom:1px solid var(--lgb-line);
+  color:var(--lgb-ink);
+  font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic','Segoe UI',sans-serif;
+  font-size:12px;
+  line-height:1.2;
+  letter-spacing:-0.01em;
+  -webkit-font-smoothing:antialiased;
+  text-align:left;
+}
+.lgb *,.lgb *::before,.lgb *::after{box-sizing:border-box}
+.lgb:before{
+  content:"";
+  position:absolute;
+  left:0;right:0;top:0;
+  height:2px;
+  background:linear-gradient(90deg,#FF1E8A 0%,#FF6FB5 32%,#7FD8F7 68%,#00AEEF 100%);
+}
+.lgb a{text-decoration:none;color:inherit}
+.lgb ul{margin:0;padding:0;list-style:none}
+
+.lgb-in{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  height:49px;
+  max-width:1400px;
+  margin:0 auto;
+  padding:2px 20px 0;
+}
+
+/* ── LINSK 메인으로 ── */
+.lgb-home{display:flex;align-items:center;gap:8px;flex:none;padding:3px 0}
+.lgb-mark{
+  width:23px;height:23px;border-radius:6px;flex:none;
+  background:linear-gradient(145deg,#FF1E8A 0%,#C13CFF 58%,#00AEEF 100%);
+  color:#fff;font-family:'Gowun Batang',Georgia,serif;font-size:12.5px;font-weight:700;
+  display:flex;align-items:center;justify-content:center;line-height:1;
+  padding-bottom:1px;
+}
+.lgb-word{display:flex;align-items:baseline;gap:6px;white-space:nowrap}
+.lgb-word b{font-size:12.5px;font-weight:700;letter-spacing:.2em}
+.lgb-word small{font-size:10.5px;color:var(--lgb-mut);letter-spacing:0}
+.lgb-word i{font-style:normal;font-size:10px;color:var(--lgb-pink)}
+.lgb-home:hover .lgb-word b{color:var(--lgb-pink)}
+.lgb-home:hover .lgb-word small{color:var(--lgb-pink)}
+
+/* ── 공통 메뉴 ── */
+.lgb-util{display:flex;align-items:center;gap:1px;flex:none}
+.lgb-util li{display:flex}
+.lgb-util a{
+  display:flex;align-items:center;
+  padding:6px 9px;border-radius:5px;
+  font-size:11.5px;color:#3C4046;white-space:nowrap;
+  transition:color .16s,background .16s;
+}
+.lgb-util a:hover{color:var(--lgb-pink);background:#FFF2F8}
+.lgb-util a.lgb-inq{color:#fff;background:var(--lgb-pink);font-weight:600;padding:6px 12px}
+.lgb-util a.lgb-inq:hover{background:#E4006F;color:#fff}
+
+/* ── 사업부 상호 연결 ── */
+.lgb-divs{
+  display:flex;align-items:center;gap:5px;
+  margin-left:auto;min-width:0;
+  overflow-x:auto;overflow-y:hidden;
+  scrollbar-width:none;-ms-overflow-style:none;
+}
+.lgb-divs::-webkit-scrollbar{display:none}
+.lgb-divs li{flex:none;display:flex}
+.lgb-divs a,.lgb-divs .lgb-soon{
+  display:inline-flex;align-items:center;gap:5px;
+  padding:5px 10px;border-radius:999px;
+  border:1px solid var(--lgb-line);background:#FAF8F5;
+  font-size:11.5px;color:#3C4046;white-space:nowrap;
+  transition:border-color .16s,color .16s,background .16s;
+}
+.lgb-divs a:hover{border-color:var(--lgb-pink);color:var(--lgb-pink);background:#fff}
+.lgb-divs .lgb-soon{
+  border-style:dashed;border-color:#BFE7F8;background:#F3FBFE;color:#0A7FA8;
+}
+.lgb-divs .lgb-soon em{font-style:normal;font-size:10.5px;font-weight:600;letter-spacing:0}
+.lgb-divs .lgb-soon span.lgb-ko,
+.lgb-divs .lgb-soon span.lgb-en{display:inline-flex;align-items:center;gap:5px}
+
+/* ── 언어 표기 (html[lang] 또는 html[data-lang] 기준) ── */
+.lgb .lgb-en{display:none}
+html[lang="en"] .lgb .lgb-ko,
+html[data-lang="en"] .lgb .lgb-ko{display:none}
+html[lang="en"] .lgb .lgb-en,
+html[data-lang="en"] .lgb .lgb-en{display:inline-flex}
+.lgb.lgb-enf .lgb-ko{display:none}
+.lgb.lgb-enf .lgb-en{display:inline-flex}
+
+/* ── 다크 헤더 페이지(pco·trip)용 ── */
+.lgb.lgb-dark{background:#0C1A2C;border-bottom-color:rgba(255,255,255,.10)}
+.lgb-dark .lgb-word b{color:#fff}
+.lgb-dark .lgb-word small{color:#A9B7C9}
+.lgb-dark .lgb-util a{color:#C9D5E4}
+.lgb-dark .lgb-util a:hover{color:#fff;background:rgba(255,255,255,.09)}
+.lgb-dark .lgb-util a.lgb-inq{color:#fff;background:var(--lgb-pink)}
+.lgb-dark .lgb-util a.lgb-inq:hover{background:#E4006F}
+.lgb-dark .lgb-divs a{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.16);color:#DCE5F0}
+.lgb-dark .lgb-divs a:hover{background:rgba(255,30,138,.16);border-color:var(--lgb-pink);color:#fff}
+.lgb-dark .lgb-divs .lgb-soon{background:rgba(0,174,239,.12);border-color:rgba(0,174,239,.42);color:#8DE0FF}
+
+/* ── 모바일 ── */
+@media (max-width:900px){
+  :root{--lgb-off:67px}
+  .lgb-in{
+    flex-wrap:wrap;
+    height:auto;
+    gap:0;
+    padding:3px 14px 0;
+  }
+  .lgb-word small{display:none}
+  .lgb-mark{width:21px;height:21px;font-size:11.5px}
+  .lgb-util{margin-left:auto;gap:0}
+  .lgb-util a{padding:6px 6px;font-size:10.5px}
+  .lgb-util a.lgb-inq{padding:5px 9px}
+  .lgb-divs{
+    order:3;flex:1 0 100%;
+    margin:3px 0 0;
+    padding:0 0 7px;
+    gap:5px;
+    height:36px;
+  }
+  .lgb-divs a,.lgb-divs .lgb-soon{font-size:11px;padding:4px 9px}
+  .lgb-divs .lgb-soon em{font-size:10px}
+}
+@media (max-width:420px){
+  .lgb-util a{padding:6px 5px;font-size:10px}
+  .lgb-word b{letter-spacing:.14em}
+}

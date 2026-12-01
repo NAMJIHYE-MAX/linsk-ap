@@ -1,0 +1,180 @@
+/* ============================================================
+   LINSK editorial layer — 공개 페이지 공통 디자인 시스템
+   기준: books.linsk.co.kr(index.html) · /magazine/
+   적용: /publish/ · /pco/ · /track-record/ · /hyedo/
+   구성: 공통 토큰 · 상단 내비게이션 · 남지혜 소개 카드 · 푸터
+   ============================================================ */
+
+:root{
+  --lx-ink:#14161A;
+  --lx-ink-soft:#2E333B;
+  --lx-body:#454C55;
+  --lx-muted:#7C838C;
+  --lx-line:#E7E3DB;
+  --lx-line-2:#D7D1C6;
+  --lx-paper:#FFFFFF;
+  --lx-cream:#FAF7F1;
+  --lx-cream-2:#F1ECE2;
+  --lx-pink:#FF1E8A;
+  --lx-pink-deep:#D6006E;
+  --lx-pink-soft:#FFE9F4;
+  --lx-sky:#00AEEF;
+  --lx-sky-deep:#0086BC;
+  --lx-sky-soft:#E4F6FD;
+  --lx-serif:'Gowun Batang','Apple SD Gothic Neo','Nanum Myeongjo',Georgia,serif;
+  --lx-sans:'Noto Sans KR','Inter',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+  --lx-wrap:1160px;
+  --lx-r:3px;
+}
+
+.lx-wrap{max-width:var(--lx-wrap);margin:0 auto;padding:0 24px}
+
+/* ================= header ================= */
+.lx-hdr{
+  position:sticky;top:0;z-index:200;
+  background:rgba(255,255,255,.95);
+  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--lx-line);
+}
+.lx-hdr-in{display:flex;align-items:center;gap:24px;height:74px}
+.lx-brand{display:flex;align-items:center;gap:11px;min-width:0}
+.lx-brand-mark{
+  width:38px;height:38px;flex:none;background:var(--lx-ink);border-radius:2px;
+  display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;
+}
+.lx-brand-mark span{
+  font-family:var(--lx-serif);font-weight:700;font-size:15px;color:#fff;line-height:1;letter-spacing:-.02em;
+}
+.lx-brand-mark::after{content:"";position:absolute;right:5px;top:5px;width:5px;height:5px;border-radius:50%;background:var(--lx-pink)}
+.lx-brand-mark::before{content:"";position:absolute;left:8px;bottom:8px;width:9px;height:2px;background:var(--lx-sky)}
+.lx-brand-txt{display:flex;flex-direction:column;line-height:1.2;min-width:0}
+.lx-brand-txt strong{
+  font-family:var(--lx-serif);font-weight:700;font-size:15px;color:var(--lx-ink);
+  letter-spacing:.02em;white-space:nowrap;
+}
+.lx-brand-txt small{font-size:10.5px;font-weight:500;color:var(--lx-muted);letter-spacing:.03em;white-space:nowrap;margin-top:2px}
+.lx-nav{display:flex;align-items:center;gap:22px;margin-left:auto}
+.lx-nav a{position:relative;font-size:13px;font-weight:500;color:var(--lx-ink-soft);padding:6px 0;transition:color .15s;white-space:nowrap}
+.lx-nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--lx-pink);
+  transform:scaleX(0);transform-origin:left;transition:transform .22s}
+.lx-nav a:hover{color:var(--lx-ink)}
+.lx-nav a:hover::after{transform:scaleX(1)}
+.lx-hdr-right{display:flex;align-items:center;gap:9px;flex:none;margin-left:auto}
+.lx-nav + .lx-hdr-right{margin-left:0}
+.lx-lang{display:flex;align-items:center;border:1px solid var(--lx-line-2);border-radius:999px;padding:2px;background:#fff}
+.lx-lang button{
+  font-family:inherit;font-size:11px;font-weight:700;letter-spacing:.06em;color:var(--lx-muted);
+  padding:5px 10px;border-radius:999px;line-height:1;transition:.18s;background:none;border:0;cursor:pointer;
+}
+.lx-lang button.on{background:var(--lx-ink);color:#fff}
+.lx-lang button:hover{color:var(--lx-ink)}
+.lx-lang button.on:hover{color:#fff}
+.lx-cta{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  background:var(--lx-pink);color:#fff;border-radius:var(--lx-r);
+  padding:10px 16px;font-size:12.5px;font-weight:700;letter-spacing:-.01em;white-space:nowrap;
+  box-shadow:0 8px 22px rgba(255,30,138,.22);transition:background .15s,transform .15s,box-shadow .15s;
+}
+.lx-cta:hover{background:var(--lx-pink-deep);transform:translateY(-2px);box-shadow:0 12px 28px rgba(255,30,138,.3)}
+.lx-nav-row{
+  display:flex;align-items:center;gap:20px;flex-wrap:wrap;
+  padding:9px 0 10px;border-top:1px solid var(--lx-line);
+}
+.lx-nav-row a{position:relative;font-size:12.5px;font-weight:500;color:var(--lx-ink-soft);padding:4px 0;transition:color .15s}
+.lx-nav-row a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--lx-pink);
+  transform:scaleX(0);transform-origin:left;transition:transform .22s}
+.lx-nav-row a:hover{color:var(--lx-ink)}
+.lx-nav-row a:hover::after{transform:scaleX(1)}
+@media(max-width:900px){
+  .lx-hdr-in{height:64px;gap:12px}
+  .lx-nav{display:none}
+  .lx-brand-txt small{display:none}
+  .lx-cta{padding:9px 13px;font-size:12px}
+}
+@media(max-width:420px){
+  .lx-brand-txt strong{font-size:13.5px}
+  .lx-hdr-in .lx-lang button{padding:5px 7px}
+}
+
+/* ============ 공통 섹션 머리 · 링크 ============ */
+.lx-kicker{
+  display:flex;align-items:center;gap:10px;margin:0;
+  font-size:10px;font-weight:700;letter-spacing:.22em;color:var(--lx-sky-deep);text-transform:uppercase;
+}
+.lx-kicker::before{content:"";width:22px;height:2px;background:var(--lx-sky);flex:none}
+.lx-tlink{
+  display:inline-flex;align-items:center;gap:7px;
+  font-size:12.5px;font-weight:700;color:var(--lx-ink);
+  border-bottom:2px solid var(--lx-pink);padding-bottom:2px;transition:color .15s,border-color .15s;
+}
+.lx-tlink:hover{color:var(--lx-pink)}
+.lx-tlink .ar{font-size:13px;line-height:1}
+.lx-tlink.sky{border-bottom-color:var(--lx-sky)}
+.lx-tlink.sky:hover{color:var(--lx-sky-deep)}
+
+/* ============ 남지혜 소개 카드 ============ */
+.lx-who-sec{padding:74px 0;background:#fff;border-top:1px solid var(--lx-line);scroll-margin-top:90px}
+.lx-who{display:grid;grid-template-columns:300px minmax(0,1fr);gap:54px;align-items:start}
+.lx-who-photo{position:relative;margin:0}
+.lx-who-photo::before{
+  content:"";position:absolute;left:-14px;top:14px;width:100%;height:calc(100% - 46px);
+  background:var(--lx-pink-soft);border:1px solid rgba(255,30,138,.45);z-index:0;
+}
+.lx-who-photo img{
+  position:relative;z-index:1;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;
+  border:1px solid var(--lx-line-2);background:var(--lx-cream);
+}
+.lx-who-photo figcaption{
+  position:relative;z-index:1;margin-top:12px;font-size:10px;letter-spacing:.14em;
+  color:var(--lx-muted);text-transform:uppercase;line-height:1.7;
+}
+.lx-who-photo figcaption b{color:var(--lx-ink);font-weight:700}
+.lx-who-body h1,.lx-who-body h2{
+  font-family:var(--lx-serif);font-weight:700;font-size:clamp(26px,3vw,34px);color:var(--lx-pink);
+  line-height:1.25;letter-spacing:-.02em;margin:12px 0 0;
+}
+.lx-who-body h1 em,.lx-who-body h2 em{
+  font-style:normal;font-family:var(--lx-sans);font-size:12.5px;font-weight:500;
+  color:var(--lx-muted);letter-spacing:.02em;margin-left:10px;white-space:nowrap;
+}
+.lx-who-en{font-size:12.5px;line-height:1.75;color:var(--lx-muted);margin-top:10px;letter-spacing:.01em}
+.lx-who-name{font-family:var(--lx-serif);font-weight:700;font-size:clamp(26px,3vw,34px);color:var(--lx-pink);line-height:1.25;letter-spacing:-.02em;margin:12px 0 0}
+.lx-who-name em{font-style:normal;font-family:var(--lx-sans);font-size:12.5px;font-weight:500;color:var(--lx-muted);letter-spacing:.02em;margin-left:10px;white-space:nowrap}
+.lx-who-role{font-size:13px;font-weight:700;color:var(--lx-sky-deep);margin-top:8px;letter-spacing:.01em;line-height:1.6}
+.lx-who-note{
+  font-family:var(--lx-serif);font-weight:400;font-size:17px;line-height:1.92;color:var(--lx-ink);
+  margin:22px 0 0;padding:4px 0 4px 22px;border-left:3px solid var(--lx-pink);
+}
+.lx-who-cred{margin:28px 0 0;border-top:1px solid var(--lx-line)}
+.lx-who-cred div{display:grid;grid-template-columns:88px minmax(0,1fr);gap:16px;padding:11px 0;border-bottom:1px solid var(--lx-line)}
+.lx-who-cred dt{font-size:9.5px;font-weight:700;letter-spacing:.14em;color:var(--lx-pink);text-transform:uppercase;padding-top:4px}
+.lx-who-cred div:nth-child(2n) dt{color:var(--lx-sky-deep)}
+.lx-who-cred dd{margin:0;font-size:12.5px;line-height:1.75;color:var(--lx-ink-soft)}
+.lx-who-links{display:flex;flex-wrap:wrap;align-items:center;gap:18px;margin-top:20px}
+@media(max-width:860px){
+  .lx-who-sec{padding:52px 0}
+  .lx-who{grid-template-columns:1fr;gap:32px}
+  .lx-who-photo{max-width:250px;margin:0 auto}
+  .lx-who-note{font-size:15.5px;padding-left:16px}
+  .lx-who-cred div{grid-template-columns:74px minmax(0,1fr);gap:12px}
+  .lx-who-body h1 em,.lx-who-body h2 em{display:block;margin-left:0;margin-top:4px}
+  .lx-who-name em{display:block;margin-left:0;margin-top:4px}
+}
+
+/* ================= footer ================= */
+.lx-ft{background:var(--lx-ink);color:rgba(255,255,255,.6);padding:44px 0 30px}
+.lx-ft p{margin:0}
+.lx-ft-top{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:flex-start}
+.lx-ft-word{font-family:var(--lx-serif);font-weight:700;color:#fff;font-size:clamp(30px,5vw,46px);line-height:1;letter-spacing:-.03em}
+.lx-ft-word em{font-style:normal;color:var(--lx-pink)}
+.lx-ft-sub{font-size:11.5px;color:rgba(255,255,255,.5);margin-top:8px;letter-spacing:.05em}
+.lx-ft-links{display:flex;gap:26px;flex-wrap:wrap;font-size:12.5px}
+.lx-ft-links a:hover{color:var(--lx-sky)}
+.lx-ft-bot{
+  margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:11px;color:rgba(255,255,255,.42);
+}
+.lx-ft-bot .pink{color:var(--lx-pink)}
+.lx-ft-bot a:hover{color:#fff}
+@media(max-width:700px){.lx-ft-links{gap:16px;font-size:12px}}
+@media print{.lx-hdr{display:none!important}}

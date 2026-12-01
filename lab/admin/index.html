@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<title>연구 아카이브 편집기 (비공개) | LINSK Lab</title>
+<style>
+:root{--ink:#15181D;--body:#4A525C;--muted:#7A828D;--line:#E5E3DD;--line2:#D8D5CC;
+--pink:#FF1E8A;--pink-soft:#FFEAF4;--sky:#00AEEF;--sky-deep:#0089BE;--cream:#FAF7F2;--red:#C62828}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Noto Sans KR',-apple-system,system-ui,sans-serif;color:var(--body);background:var(--cream);font-size:14px;line-height:1.6}
+header{background:var(--ink);color:#fff;padding:16px 22px}
+header h1{margin:0;font-size:16px;font-weight:700;letter-spacing:-.01em}
+header p{margin:4px 0 0;font-size:11.5px;color:#B9B7B2}
+.wrap{max-width:1180px;margin:0 auto;padding:20px 22px 60px}
+.warn{background:var(--pink-soft);border:1px solid rgba(255,30,138,.35);border-left:4px solid var(--pink);
+padding:12px 14px;font-size:12.5px;line-height:1.7;margin:0 0 18px}
+.warn b{color:var(--ink)}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 18px}
+button{font:inherit;cursor:pointer;border-radius:3px;border:1px solid var(--line2);background:#fff;color:var(--ink);padding:8px 13px;font-size:12.5px;font-weight:600}
+button:hover{border-color:var(--ink)}
+button.primary{background:var(--pink);border-color:var(--pink);color:#fff}
+button.danger{color:var(--red);border-color:rgba(198,40,40,.35)}
+button.ghost{background:transparent}
+.grid{display:grid;grid-template-columns:340px 1fr;gap:20px;align-items:start}
+.card{background:#fff;border:1px solid var(--line);border-radius:4px;padding:16px}
+.card h2{margin:0 0 10px;font-size:13px;font-weight:700;color:var(--ink);letter-spacing:.02em;text-transform:uppercase}
+#list{list-style:none;margin:0;padding:0;max-height:70vh;overflow:auto}
+#list li{padding:9px 8px;border-bottom:1px solid var(--line);cursor:pointer;font-size:12.5px;line-height:1.45}
+#list li:hover{background:var(--cream)}
+#list li.sel{background:var(--pink-soft)}
+#list .t{display:block;font-weight:600;color:var(--ink)}
+#list .m{display:block;font-size:10.5px;color:var(--muted);margin-top:2px}
+.tag{display:inline-block;font-size:9.5px;font-weight:700;letter-spacing:.06em;padding:1px 6px;border-radius:2px;margin-left:6px;vertical-align:1px}
+.tag.pub{background:#E6F6FD;color:var(--sky-deep)}
+.tag.prv{background:#F3EEE6;color:#6B6257}
+.tag.per{background:#fff;color:var(--sky-deep);border:1px solid rgba(0,174,239,.5)}
+label{display:block;font-size:11.5px;font-weight:600;color:var(--ink);margin:12px 0 4px}
+input,select,textarea{width:100%;font:inherit;font-size:12.5px;padding:7px 9px;border:1px solid var(--line2);border-radius:2px;background:#fff;color:var(--ink)}
+textarea{min-height:64px;resize:vertical;line-height:1.65}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.hint{font-size:11px;color:var(--muted);margin-top:3px;line-height:1.5}
+.f11{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+.preview{margin-top:14px;border-top:1px dashed var(--line2);padding-top:14px}
+.preview .pc{border:1px solid var(--line);border-radius:3px;padding:16px;background:#fff}
+.preview h3{font-size:15px;margin:8px 0 4px;color:var(--ink)}
+.preview p{font-size:12px;margin:0 0 8px}
+#log{font-size:12px;color:var(--muted);margin-top:10px;min-height:18px}
+#log b{color:var(--ink)}
+footer{font-size:11px;color:var(--muted);padding:0 22px 40px;max-width:1180px;margin:0 auto}
+code{background:#fff;border:1px solid var(--line);padding:1px 5px;border-radius:2px;font-size:11.5px}
+@media(max-width:860px){.grid{grid-template-columns:1fr}.f11{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <h1>연구 아카이브 편집기 · 내부용 (noindex)</h1>
+  <p>글로벌해양·AI융합연구소 · lab/data/archive.json 편집 · 공개 페이지에 링크하지 않습니다</p>
+</header>
+<div class="wrap">
+
+  <p class="warn">
+    <b>보안 원칙 — 반드시 지켜 주세요.</b>
+    이 편집기는 정적 페이지에서 <b>브라우저 안에서만</b> 동작합니다. <b>비공개·내부용</b> 항목은 이 브라우저(localStorage)에만 저장되고,
+    <b>내보내기(JSON)에는 절대 포함되지 않습니다.</b> 미발표 논문, 투고·심사 중 원고, 출원 전 기술자료, 개인정보(주민등록번호·개인 휴대전화·집 주소)는
+    공개 JSON·HTML·Git 저장소에 커밋하지 마세요. 공개 데이터에는 확인된 공개 항목만 들어갑니다.
+  </p>
+
+  <div class="bar">
+    <button class="primary" id="btnNew">+ 새 항목</button>
+    <button id="btnExport">공개 JSON 내보내기</button>
+    <button id="btnImport">JSON 가져오기</button>
+    <input type="file" id="fileInput" accept="application/json" hidden>
+    <button class="ghost" id="btnReload">archive.json 다시 불러오기</button>
+    <span id="log"></span>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h2>항목 목록</h2>
+      <ul id="list"></ul>
+      <p class="hint" id="counts"></p>
+      <p class="hint">공개 항목만 <code>lab/data/archive.json</code> 으로 내보내고, 내보낸 뒤 <code>python3 lab/admin/build.py</code> 를 실행하면 공개 페이지가 갱신됩니다. 커밋은 JSON·index.html·이미지 세 가지입니다.</p>
+    </div>
+
+    <div class="card">
+      <h2 id="formTitle">항목 편집</h2>
+      <div id="editor">
+        <div class="row2">
+          <div><label>ID</label><input id="f-id" placeholder="예: paper-2020-natr-16-4-10"></div>
+          <div><label>카테고리</label>
+            <select id="f-category">
+              <option value="papers">학술논문 / papers</option>
+              <option value="reports">연구보고서·정책 브리프 / reports</option>
+              <option value="projects">연구과제 / projects</option>
+              <option value="patents">특허 및 기술개발 / patents</option>
+              <option value="publications">전문서적 및 출판물 / publications</option>
+              <option value="press">보도자료 / press</option>
+            </select>
+          </div>
+        </div>
+        <div class="row2">
+          <div><label>공개 상태</label>
+            <select id="f-visibility"><option value="public">공개 (public)</option><option value="private">비공개·내부용 (내보내지 않음)</option></select>
+          </div>
+          <div><label>구분 (개인/법인)</label>
+            <select id="f-ownership">
+              <option value="corporate">법인 연구 (corporate)</option>
+              <option value="personal">개인 연구 (personal)</option>
+              <option value="director">연구소장 개인 저술 (director)</option>
+            </select>
+          </div>
+        </div>
+        <div class="row2">
+          <div><label>연구 진행 상태</label>
+            <select id="f-status">
+              <option>기획</option><option>연구 중</option><option>투고</option>
+              <option>심사 중</option><option>게재 확정</option><option>발간 완료</option>
+            </select>
+          </div>
+          <div><label>연구영역 (track)</label>
+            <select id="f-track">
+              <option value="track-01">TRACK 01 · 글로벌 인재 및 국제교류</option>
+              <option value="track-02">TRACK 02 · AI·출판·평생교육</option>
+              <option value="track-03">TRACK 03 · 해양관광·MICE·웰니스</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="f11">
+          <div><label>제목 (국문)</label><input id="f-title-ko"></div>
+          <div><label>제목 (영문)</label><input id="f-title-en"></div>
+          <div><label>저자 (국문, 쉼표 구분)</label><input id="f-authors-ko"></div>
+          <div><label>저자 (영문, 쉼표 구분)</label><input id="f-authors-en"></div>
+          <div><label>발행기관 (국문)</label><input id="f-pub-ko"></div>
+          <div><label>발행기관 (영문)</label><input id="f-pub-en"></div>
+          <div><label>연구소 소속 (국문)</label><input id="f-aff-ko"></div>
+          <div><label>연구소 소속 (영문)</label><input id="f-aff-en"></div>
+          <div><label>발행일 (YYYY 또는 YYYY-MM-DD)</label><input id="f-date" placeholder="2026-12-01"></div>
+          <div><label>목표 연도 (진행 중일 때)</label><input id="f-target" placeholder="2027"></div>
+          <div><label>DOI</label><input id="f-doi" placeholder="https://doi.org/..."></div>
+          <div><label>공개 PDF 경로 (없으면 비움)</label><input id="f-pdf" placeholder="assets/…pdf"></div>
+        </div>
+        <label>공식 링크 (한 줄에 <code>라벨 | URL</code>)</label>
+        <textarea id="f-links" placeholder="아마존 페이퍼백 | https://www.amazon.com/dp/…"></textarea>
+        <div class="row2">
+          <div><label>초록 (국문)</label><textarea id="f-abs-ko"></textarea></div>
+          <div><label>초록 (영문)</label><textarea id="f-abs-en"></textarea></div>
+        </div>
+        <div class="bar" style="margin-top:16px">
+          <button class="primary" id="btnSave">저장</button>
+          <button id="btnDup">복제</button>
+          <button class="danger" id="btnDel">삭제</button>
+        </div>
+        <div class="preview"><div class="pc" id="preview"></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+<footer>
+  <p>이 파일은 검색엔진에 노출되지 않도록 <code>noindex,nofollow</code> 로 설정되어 있습니다. 링크를 공개하지 마세요.</p>
+  <p>비공개 항목은 이 브라우저에만 남습니다. 브라우저 데이터를 지우면 함께 사라지므로, 내부 자료는 회사 보관 저장소에 따로 두세요.</p>
+</footer>
+
+<script>
+(function(){
+  'use strict';
+  var PRIVATE_KEY = 'linsk-lab-private-items';
+  var STATUS = ['기획','연구 중','투고','심사 중','게재 확정','발간 완료'];
+  var state = { items: [], cur: -1, institute: null };
+
+  var $ = function(id){ return document.getElementById(id); };
+  function log(msg){ $('log').innerHTML = msg; }
+
+  function loadPrivate(){
+    try { return JSON.parse(localStorage.getItem(PRIVATE_KEY) || '[]'); } catch(e){ return []; }
+  }
+  function savePrivate(list){
+    try { localStorage.setItem(PRIVATE_KEY, JSON.stringify(list)); } catch(e){ log('<b>저장 실패</b> — 브라우저 저장 공간을 확인하세요.'); }
+  }
+  function collectPrivate(){
+    var priv = state.items.filter(function(i){ return i.visibility !== 'public'; });
+    savePrivate(priv);
+  }
+
+  function loadPublic(){
+    fetch('../data/archive.json', {cache:'no-store'}).then(function(r){
+      if (!r.ok) throw new Error(r.status);
+      return r.json();
+    }).then(function(d){
+      state.institute = d.institute || null;
+      var priv = loadPrivate();
+      state.items = (d.items || []).map(function(i){ i.visibility = 'public'; return i; }).concat(priv);
+      renderList();
+      if (state.items.length) select(0);
+      log('archive.json 불러옴 · 공개 ' + (d.items || []).length + '건 · 비공개 ' + priv.length + '건');
+    }).catch(function(e){
+      var priv = loadPrivate();
+      state.items = priv;
+      renderList();
+      log('<b>archive.json 을 불러오지 못했습니다</b> (' + e.message + '). 파일을 직접 가져오거나 새 항목으로 시작하세요. 비공개 ' + priv.length + '건은 이 브라우저에 남아 있습니다.');
+    });
+  }
+
+  function tagOf(it){
+    var t = it.visibility === 'public' ? '<span class="tag pub">공개</span>' : '<span class="tag prv">비공개</span>';
+    if (it.ownership === 'personal' || it.ownership === 'director') t += '<span class="tag per">개인</span>';
+    return t;
+  }
+  function renderList(){
+    var ul = $('list');
+    ul.innerHTML = '';
+    state.items.forEach(function(it, idx){
+      var li = document.createElement('li');
+      if (idx === state.cur) li.className = 'sel';
+      li.innerHTML = '<span class="t">' + esc((it.title && it.title.ko) || '(제목 없음)') + tagOf(it) + '</span>' +
+        '<span class="m">' + esc(it.category || '') + ' · ' + esc(it.status || '') + ' · ' + esc(it.id || '') + '</span>';
+      li.addEventListener('click', function(){ select(idx); });
+      ul.appendChild(li);
+    });
+    var pub = state.items.filter(function(i){ return i.visibility === 'public'; }).length;
+    var prv = state.items.length - pub;
+    $('counts').textContent = '전체 ' + state.items.length + '건 · 공개 ' + pub + '건 · 비공개 ' + prv + '건 (비공개는 내보내지 않습니다)';
+  }
+  function esc(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+
+  function emptyItem(){
+    return { id:'', category:'papers', visibility:'private', ownership:'corporate',
+      title:{ko:'',en:''}, authors:[{ko:'',en:''}], publisher:{ko:'',en:''},
+      affiliation:{ko:'',en:''}, track:'track-01', publishedAt:null, abstract:{ko:'',en:''},
+      doi:null, links:[], pdf:null, status:'기획' };
+  }
+
+  function select(idx){
+    state.cur = idx;
+    var it = state.items[idx] || emptyItem();
+    $('f-id').value = it.id || '';
+    $('f-category').value = it.category || 'papers';
+    $('f-visibility').value = it.visibility === 'public' ? 'public' : 'private';
+    $('f-ownership').value = it.ownership || 'corporate';
+    $('f-status').value = STATUS.indexOf(it.status) >= 0 ? it.status : '기획';
+    $('f-track').value = it.track || 'track-01';
+    $('f-title-ko').value = (it.title && it.title.ko) || '';
+    $('f-title-en').value = (it.title && it.title.en) || '';
+    $('f-authors-ko').value = (it.authors || []).map(function(a){ return a.ko || ''; }).join(', ');
+    $('f-authors-en').value = (it.authors || []).map(function(a){ return a.en || ''; }).join(', ');
+    $('f-pub-ko').value = (it.publisher && it.publisher.ko) || '';
+    $('f-pub-en').value = (it.publisher && it.publisher.en) || '';
+    $('f-aff-ko').value = (it.affiliation && it.affiliation.ko) || '';
+    $('f-aff-en').value = (it.affiliation && it.affiliation.en) || '';
+    $('f-date').value = it.publishedAt || '';
+    $('f-target').value = it.targetDate || '';
+    $('f-doi').value = it.doi || '';
+    $('f-pdf').value = it.pdf || '';
+    $('f-links').value = (it.links || []).map(function(l){ return (l.label && l.label.ko ? l.label.ko : '') + ' | ' + l.url; }).join('\n');
+    $('f-abs-ko').value = (it.abstract && it.abstract.ko) || '';
+    $('f-abs-en').value = (it.abstract && it.abstract.en) || '';
+    renderList();
+    renderPreview();
+  }
+
+  function readForm(){
+    var it = {
+      id: $('f-id').value.trim(),
+      category: $('f-category').value,
+      visibility: $('f-visibility').value === 'public' ? 'public' : 'private',
+      ownership: $('f-ownership').value,
+      title: {ko:$('f-title-ko').value.trim(), en:$('f-title-en').value.trim()},
+      authors: splitAuthors($('f-authors-ko').value, $('f-authors-en').value),
+      publisher: {ko:$('f-pub-ko').value.trim(), en:$('f-pub-en').value.trim()},
+      affiliation: {ko:$('f-aff-ko').value.trim(), en:$('f-aff-en').value.trim()},
+      track: $('f-track').value,
+      publishedAt: $('f-date').value.trim() || null,
+      abstract: {ko:$('f-abs-ko').value.trim(), en:$('f-abs-en').value.trim()},
+      doi: $('f-doi').value.trim() || null,
+      links: parseLinks($('f-links').value),
+      pdf: $('f-pdf').value.trim() || null,
+      status: $('f-status').value
+    };
+    if ($('f-target').value.trim()) it.targetDate = $('f-target').value.trim();
+    return it;
+  }
+  function splitAuthors(ko, en){
+    var a = ko.split(',').map(function(x){ return x.trim(); });
+    var b = en.split(',').map(function(x){ return x.trim(); });
+    var out = [];
+    for (var i = 0; i < Math.max(a.length, b.length); i++){
+      if (!a[i] && !b[i]) continue;
+      out.push({ko:a[i] || b[i] || '', en:b[i] || a[i] || ''});
+    }
+    return out.length ? out : [{ko:'',en:''}];
+  }
+  function parseLinks(text){
+    return text.split('\n').map(function(line){
+      var i = line.indexOf('|');
+      if (i < 0) return null;
+      var label = line.slice(0, i).trim(), url = line.slice(i + 1).trim();
+      if (!url) return null;
+      return { label:{ko:label, en:label}, url:url };
+    }).filter(Boolean);
+  }
+
+  function validate(it){
+    var errs = [];
+    if (!it.id) errs.push('ID 를 입력하세요.');
+    if (!/^[a-z0-9][a-z0-9-]*$/.test(it.id)) errs.push('ID 는 영문 소문자·숫자·하이픈만 씁니다.');
+    if (state.items.some(function(x, i){ return i !== state.cur && x.id === it.id; })) errs.push('같은 ID 가 이미 있습니다.');
+    if (!it.title.ko) errs.push('국문 제목을 입력하세요.');
+    if (!it.publisher.ko) errs.push('발행기관을 입력하세요.');
+    if (!it.abstract.ko) errs.push('국문 초록을 입력하세요.');
+    var blob = JSON.stringify(it);
+    if (/\d{6}\s?-\s?\d{7}/.test(blob)) errs.push('주민등록번호 형태의 값이 있습니다. 개인정보는 넣지 마세요.');
+    if (/(01\d)[-\s]?\d{3,4}[-\s]?\d{4}/.test(blob)) errs.push('개인 휴대전화 번호가 들어 있습니다. 넣지 마세요.');
+    return errs;
+  }
+
+  function save(){
+    var it = readForm();
+    var errs = validate(it);
+    if (errs.length){ log('<b>저장하지 않았습니다</b> — ' + errs.join(' ')); return; }
+    if (state.cur < 0) state.items.push(it); else state.items[state.cur] = it;
+    collectPrivate();
+    if (state.cur < 0) state.cur = state.items.length - 1;
+    renderList(); renderPreview();
+    log('저장했습니다. ' + (it.visibility === 'public' ? '공개 항목은 <b>공개 JSON 내보내기</b> 후 build.py 를 실행하세요.' : '비공개 항목은 이 브라우저에만 저장되며 내보내지지 않습니다.'));
+  }
+
+  function renderPreview(){
+    var it = readForm();
+    var own = it.ownership === 'personal' ? '개인 연구' : (it.ownership === 'director' ? '연구소장 개인 저술' : '법인 연구');
+    $('preview').innerHTML =
+      '<div style="font-size:10px;font-weight:700;letter-spacing:.08em;color:' + (it.ownership === 'corporate' ? '#FF1E8A' : '#0089BE') + '">' +
+      esc(own).toUpperCase() + ' · ' + esc(it.status) + (it.visibility === 'public' ? '' : ' · 비공개(내보내지 않음)') + '</div>' +
+      '<h3>' + esc(it.title.ko || '(제목 없음)') + '</h3>' +
+      '<p style="color:#7A828D">' + esc(it.publisher.ko) + (it.publishedAt ? ' · ' + esc(it.publishedAt) : '') + '</p>' +
+      '<p>' + esc(it.abstract.ko) + '</p>' +
+      (it.doi ? '<p><a href="' + esc(it.doi) + '" target="_blank" rel="noopener">' + esc(it.doi) + '</a></p>' : '');
+  }
+
+  $('btnNew').addEventListener('click', function(){ state.cur = -1; select(-1); $('formTitle').textContent = '새 항목 (기본값: 비공개)'; });
+  $('btnSave').addEventListener('click', save);
+  $('btnDup').addEventListener('click', function(){
+    if (state.cur < 0) return;
+    var copy = JSON.parse(JSON.stringify(state.items[state.cur]));
+    copy.id = copy.id + '-copy';
+    copy.visibility = 'private';
+    state.items.push(copy); state.cur = state.items.length - 1;
+    collectPrivate(); select(state.cur);
+    log('복제했습니다. 새 항목은 <b>비공개</b>로 시작합니다.');
+  });
+  $('btnDel').addEventListener('click', function(){
+    if (state.cur < 0) return;
+    if (!confirm('이 항목을 목록에서 지울까요? (공개 항목은 JSON 내보내기 전에는 파일에서 지워지지 않습니다)')) return;
+    state.items.splice(state.cur, 1);
+    state.cur = Math.min(state.cur, state.items.length - 1);
+    collectPrivate(); select(state.cur);
+    log('목록에서 지웠습니다.');
+  });
+  $('btnExport').addEventListener('click', function(){
+    var pub = state.items.filter(function(i){ return i.visibility === 'public'; });
+    var out = {
+      schema: 'linsk-lab-archive/1',
+      updatedAt: new Date().toISOString().slice(0, 10),
+      institute: state.institute || {
+        ko: '글로벌해양·AI융합연구소',
+        en: 'Global Marine & AI Convergence Institute',
+        parent: {ko:'㈜린스크', en:'LINSK Co., Ltd.'},
+        director: {ko:'남지혜 박사', en:'Jihye Nam, Ph.D.'},
+        launchDate: '2026-11-30'
+      },
+      fields: ['title','authors','publisher','affiliation','track','publishedAt','abstract','doi','links','pdf','status','ownership','visibility'],
+      statusValues: STATUS,
+      ownershipValues: ['personal','corporate','director'],
+      items: pub
+    };
+    var blob = new Blob([JSON.stringify(out, null, 2)], {type:'application/json'});
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'archive.json';
+    a.click();
+    URL.revokeObjectURL(a.href);
+    var priv = state.items.length - pub.length;
+    log('공개 ' + pub.length + '건을 내보냈습니다.' + (priv ? ' <b>비공개 ' + priv + '건은 포함하지 않았습니다.</b>' : '') +
+        ' 이 파일을 <code>lab/data/archive.json</code> 에 덮어쓰고 <code>python3 lab/admin/build.py</code> 를 실행하세요.');
+  });
+  $('btnImport').addEventListener('click', function(){ $('fileInput').click(); });
+  $('fileInput').addEventListener('change', function(){
+    var f = this.files && this.files[0];
+    if (!f) return;
+    var r = new FileReader();
+    r.onload = function(){
+      try {
+        var d = JSON.parse(r.result);
+        var items = d.items || d;
+        if (!Array.isArray(items)) throw new Error('items 배열이 없습니다');
+        state.institute = d.institute || state.institute;
+        state.items = (items || []).map(function(i){
+          i.visibility = i.visibility === 'public' ? 'public' : 'private';
+          return i;
+        }).concat(loadPrivate().filter(function(p){
+          return !items.some(function(i){ return i.id === p.id; });
+        }));
+        state.cur = state.items.length ? 0 : -1;
+        renderList(); select(state.cur);
+        log('가져왔습니다 · ' + items.length + '건');
+      } catch(e){ log('<b>가져오기 실패</b> — ' + e.message); }
+    };
+    r.readAsText(f);
+  });
+  $('btnReload').addEventListener('click', loadPublic);
+
+  document.addEventListener('input', function(e){
+    if (e.target.closest('#editor')) renderPreview();
+  });
+
+  loadPublic();
+})();
+</script>
+</body>
+</html>
