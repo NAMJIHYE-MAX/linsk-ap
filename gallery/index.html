@@ -14,6 +14,9 @@
 <meta name="description" content="부산에서 그리는 라라남(남지혜)의 아틀리에. 그림에세이 《내 안에 피어나는 꽃을 믿어》에 담은 그림 32점을 원화 1/1, A3 캔버스 에디션, 파인아트 프린트로 보냅니다. 라라 공주 굿즈와 컬러링북, 브랜드·백화점 팝업과 공간 아트워크 콜라보까지. 예상 금액 계산기와 주문서가 바로 만들어집니다." />
 <meta name="author" content="남지혜 (Jihye Nam) · LaLa Nam" />
 <link rel="canonical" href="https://books.linsk.co.kr/gallery/">
+<link rel="alternate" hreflang="ko" href="https://books.linsk.co.kr/gallery/" />
+<link rel="alternate" hreflang="en" href="https://books.linsk.co.kr/gallery/?lang=en" />
+<link rel="alternate" hreflang="x-default" href="https://books.linsk.co.kr/gallery/" />
 
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="LINSK Co., Ltd. · LOVE BLOSSUM GALLERY" />
@@ -886,6 +889,8 @@ if(location.search.indexOf('debug')>=0){window.__errs=[];addEventListener('error
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:86px}
+html[data-lang="en"] body{word-break:normal;overflow-wrap:break-word}
+html[data-lang="en"] .artist .en-note{display:none}
 body{margin:0;background:#fff;color:var(--body);font-family:Pretendard,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Noto Sans KR',system-ui,sans-serif;font-size:16px;line-height:1.7;word-break:keep-all;overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
 h1,h2,h3,h4{font-family:'Gowun Batang',serif;font-weight:700;color:var(--ink);margin:0;letter-spacing:-.015em;line-height:1.28}
 p{margin:0}
@@ -925,6 +930,14 @@ button{font:inherit;color:inherit}
 .nav a{text-decoration:none;padding:6px 0;border-bottom:2px solid transparent;color:var(--body);transition:.15s}
 .nav a:hover{color:var(--pink);border-color:var(--pink)}
 .hd-cta{margin-left:8px}
+/* ── 언어 전환 ────────────────────────── */
+.lang{display:inline-flex;align-items:center;border:1px solid var(--line-strong);border-radius:999px;padding:2px;background:#fff;flex:0 0 auto}
+.lang button{border:0;background:transparent;border-radius:999px;padding:5px 10px;font-size:11px;font-weight:700;letter-spacing:.06em;color:var(--muted);cursor:pointer;line-height:1;transition:.18s}
+.lang button:hover{color:var(--ink)}
+.lang button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.lang button[aria-pressed="true"]:hover{color:#fff}
+.lang button:focus-visible{outline:2px solid var(--pink);outline-offset:2px}
+@media (max-width:1000px){.lang{margin-left:2px}.lang button{padding:5px 9px;font-size:10.5px}}
 .menu-btn{display:none;align-items:center;gap:6px;background:#fff;border:1px solid var(--line-strong);border-radius:999px;padding:9px 14px;font-size:13px;font-weight:700;cursor:pointer}
 .m-menu{display:none;border-top:1px solid var(--line);background:#fff}
 .m-menu.open{display:block}
@@ -1280,10 +1293,10 @@ input.err,select.err,textarea.err{border-color:var(--pink);background:var(--pink
 <body>
 <div class="ann">
   <div class="wrap ann-in">
-    <a class="ann-line" href="https://smartstore.naver.com/loveblossum/products/13895573766" target="_blank" rel="noopener"><span class="d-only">라라남 아트 · </span>그림에세이 《내 안에 피어나는 꽃을 믿어》</a>
-    <span class="dot d-only" aria-hidden="true"></span><span class="d-only">전국 무료배송</span>
-    <span class="dot d-only" aria-hidden="true"></span><span class="d-only">브랜드·백화점 팝업 콜라보</span>
-    <span class="dot d-only" aria-hidden="true"></span><span class="d-only">세금계산서 발행</span>
+    <a class="ann-line" href="https://smartstore.naver.com/loveblossum/products/13895573766" target="_blank" rel="noopener"><span class="d-only" data-en="LaLa Nam art · ">라라남 아트 · </span><span data-en="Illustrated essay “Believing in the Flower Blooming Inside Me”">그림에세이 《내 안에 피어나는 꽃을 믿어》</span></a>
+    <span class="dot d-only" aria-hidden="true"></span><span class="d-only" data-en="Free shipping in Korea">전국 무료배송</span>
+    <span class="dot d-only" aria-hidden="true"></span><span class="d-only" data-en="Brand &amp; department store pop-ups">브랜드·백화점 팝업 콜라보</span>
+    <span class="dot d-only" aria-hidden="true"></span><span class="d-only" data-en="Tax invoices issued">세금계산서 발행</span>
   </div>
 </div>
 <header class="hd">
@@ -1292,25 +1305,29 @@ input.err,select.err,textarea.err{border-color:var(--pink);background:var(--pink
       <b>LALA NAM<i>.</i></b>
       <span>LOVE BLOSSUM GALLERY</span>
     </a>
-    <nav class="nav" aria-label="주요 메뉴">
-      <a href="#collection">작품 32점</a>
-      <a href="#artist">작가</a>
-      <a href="#goods">굿즈·책</a>
-      <a href="#b2b">콜라보·팝업</a>
-      <a href="#process">제작 과정</a>
-      <a href="#faq">자주 묻는 질문</a>
+    <nav class="nav" aria-label="주요 메뉴" data-en-aria="Main menu">
+      <a href="#collection" data-en="32 works">작품 32점</a>
+      <a href="#artist" data-en="Artist">작가</a>
+      <a href="#goods" data-en="Goods &amp; books">굿즈·책</a>
+      <a href="#b2b" data-en="Collaborations">콜라보·팝업</a>
+      <a href="#process" data-en="Process">제작 과정</a>
+      <a href="#faq" data-en="FAQ">자주 묻는 질문</a>
     </nav>
-    <a class="btn btn-pink btn-sm hd-cta" href="#order">작품 주문</a>
-    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mMenu">메뉴</button>
+    <a class="btn btn-pink btn-sm hd-cta" href="#order" data-en="Order a work">작품 주문</a>
+    <div class="lang" role="group" aria-label="언어 · Language">
+      <button type="button" data-lang-btn="ko" aria-pressed="true" aria-label="한국어" title="한국어">KO</button>
+      <button type="button" data-lang-btn="en" aria-pressed="false" aria-label="English" title="English">EN</button>
+    </div>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mMenu" data-en="Menu">메뉴</button>
   </div>
   <div class="m-menu" id="mMenu">
-    <a href="#order">작품 주문</a>
-    <a href="#collection">작품 32점</a>
-    <a href="#goods">굿즈·책</a>
-    <a href="#b2b">콜라보·팝업</a>
-    <a href="#process">제작 과정</a>
-    <a href="#artist">작가</a>
-    <a href="#faq">자주 묻는 질문</a>
+    <a href="#order" data-en="Order a work">작품 주문</a>
+    <a href="#collection" data-en="32 works">작품 32점</a>
+    <a href="#goods" data-en="Goods &amp; books">굿즈·책</a>
+    <a href="#b2b" data-en="Collaborations">콜라보·팝업</a>
+    <a href="#process" data-en="Process">제작 과정</a>
+    <a href="#artist" data-en="Artist">작가</a>
+    <a href="#faq" data-en="FAQ">자주 묻는 질문</a>
   </div>
 </header>
 
@@ -1320,24 +1337,24 @@ input.err,select.err,textarea.err{border-color:var(--pink);background:var(--pink
     <div class="hero-media">
       <picture>
         <source media="(max-width:900px)" srcset="goods/popup-entrance-m.webp">
-        <img src="goods/popup-entrance.webp" width="1448" height="1086" alt="라라 공주 팝업 공간 연출 시안 — 햇살이 들어오는 흰 갤러리 입구, 라라 스탠디와 벽면 액자 작품" loading="eager" fetchpriority="high">
+        <img src="goods/popup-entrance.webp" width="1448" height="1086" alt="라라 공주 팝업 공간 연출 시안 — 햇살이 들어오는 흰 갤러리 입구, 라라 스탠디와 벽면 액자 작품" data-en-alt="Spatial concept rendering of a Princess Lala pop-up — a bright white gallery entrance with a Lala standee and framed works on the wall" loading="eager" fetchpriority="high">
       </picture>
-      <p class="hero-cap">공간 연출 시안 · LOVE BLOSSUM</p>
+      <p class="hero-cap" data-en="Spatial concept rendering · LOVE BLOSSUM">공간 연출 시안 · LOVE BLOSSUM</p>
     </div>
     <div class="wrap hero-in">
       <div class="hero-copy">
         <p class="eyebrow">LALA NAM · Painter &amp; Illustrator · Busan</p>
-        <h1>내 이야기의 주인공을,<br><em>내 공간에</em> 걸다</h1>
-        <p class="hero-sub">
+        <h1 data-en-html="The hero of my story,<br>hanging in <em>my space</em>">내 이야기의 주인공을,<br><em>내 공간에</em> 걸다</h1>
+        <p class="hero-sub" data-en-html="The atelier of LaLa Nam (Jihye Nam), who paints characters and feelings in Busan. The 32 paintings in her illustrated essay <i>Believing in the Flower Blooming Inside Me</i> travel to you as <b>1/1 originals</b>, <b>A3 canvas editions</b> and <b>fine art prints</b>. Pop-ups for brands and department stores, and artwork for real spaces, are made together as <span class=&quot;nb&quot;>collaborations</span>.">
           부산에서 캐릭터와 마음을 그리는 라라남(남지혜)의 아틀리에. 《내 안에 피어나는 꽃을 믿어》에 담은 그림 32점을
           <b>원화 1/1</b>과 <b>A3 캔버스 에디션</b>, <b>파인아트 프린트</b>로 보냅니다. 브랜드·백화점 팝업과 공간 아트워크는 <span class="nb">콜라보</span>로 함께합니다.
         </p>
         <div class="hero-cta">
-          <a class="btn btn-pink" href="#order">작품 주문 시작</a>
-          <a class="btn btn-line" href="#b2b">콜라보·팝업 문의</a>
-          <button class="btn btn-ghost" type="button" id="top3Open">인기 Top 3 보기</button>
+          <a class="btn btn-pink" href="#order" data-en="Start an order">작품 주문 시작</a>
+          <a class="btn btn-line" href="#b2b" data-en="Collaboration &amp; pop-up">콜라보·팝업 문의</a>
+          <button class="btn btn-ghost" type="button" id="top3Open" data-en="See the Top 3">인기 Top 3 보기</button>
         </div>
-        <p class="hero-note">전국 무료배송 <span>·</span> 결제 후 5일 이내 발송 <span>·</span> 세금계산서 발행</p>
+        <p class="hero-note" data-en-html="Free shipping in Korea <span>·</span> Ships within 5 days of payment <span>·</span> Tax invoice available">전국 무료배송 <span>·</span> 결제 후 5일 이내 발송 <span>·</span> 세금계산서 발행</p>
       </div>
     </div>
   </section>
@@ -1345,10 +1362,10 @@ input.err,select.err,textarea.err{border-color:var(--pink);background:var(--pink
   <section class="facts-sec">
     <div class="wrap">
       <div class="facts">
-        <div><b><em>32</em>점</b><span>수록 원화 34점 중 상시 판매</span></div>
-        <div><b><em>1/1</em> 원화 10점</b><span>10호F · 20호F · 친필 서명</span></div>
-        <div><b>A3 에디션</b><span>원목 액자 · 매트보드 포함</span></div>
-        <div><b>콜라보</b><span>브랜드·백화점 팝업 · 세금계산서</span></div>
+        <div><b data-en-html="<em>32</em> works"><em>32</em>점</b><span data-en="Of 34 originals in the book, on sale year-round">수록 원화 34점 중 상시 판매</span></div>
+        <div><b data-en-html="<em>1/1</em> ten originals"><em>1/1</em> 원화 10점</b><span data-en="Size 10F · 20F · hand-signed">10호F · 20호F · 친필 서명</span></div>
+        <div><b data-en="A3 edition">A3 에디션</b><span data-en="Natural wood frame · mat board included">원목 액자 · 매트보드 포함</span></div>
+        <div><b data-en="Collaboration">콜라보</b><span data-en="Brand &amp; department store pop-ups · tax invoice">브랜드·백화점 팝업 · 세금계산서</span></div>
       </div>
     </div>
   </section>
@@ -1357,34 +1374,34 @@ input.err,select.err,textarea.err{border-color:var(--pink);background:var(--pink
   <div class="top3" id="top3" hidden>
     <div class="top3-back" data-top3-close></div>
     <div class="top3-card" role="dialog" aria-modal="true" aria-labelledby="top3Title" aria-describedby="top3Desc" tabindex="-1">
-      <button class="top3-x" type="button" data-top3-close aria-label="닫기">✕</button>
+      <button class="top3-x" type="button" data-top3-close aria-label="닫기" data-en-aria="Close">✕</button>
       <p class="top3-k">LOVE BLOSSUM · BEST 3</p>
-      <h2 id="top3Title">지금 이 순간 가장 인기 있는 작품 Top 3</h2>
-      <p class="top3-s" id="top3Desc">처음 오신 분을 위해 가장 먼저 손이 가는 세 점을 모았습니다. 작품을 누르면 그 작품으로 주문서가 열립니다.</p>
+      <h2 id="top3Title" data-en="The three most-loved works right now">지금 이 순간 가장 인기 있는 작품 Top 3</h2>
+      <p class="top3-s" id="top3Desc" data-en="Three works that eyes reach for first. Tap one and the order form opens with it already selected.">처음 오신 분을 위해 가장 먼저 손이 가는 세 점을 모았습니다. 작품을 누르면 그 작품으로 주문서가 열립니다.</p>
       <div class="top3-grid">
         <a class="top3-item" href="#order" data-top3-pick="23" data-top3-fmt="fineart">
-          <span class="top3-img"><img src="art/p107-520.webp" width="520" height="507" alt="내 이야기의 주인공 — 라라남 작품" loading="lazy"></span>
-          <b>내 이야기의 주인공</b>
-          <span class="top3-meta">파인아트 A3 · p.107</span>
-          <span class="top3-price">49,000원</span>
+          <span class="top3-img"><img src="art/p107-520.webp" width="520" height="507" alt="내 이야기의 주인공 — 라라남 작품" data-en-alt="The Star of My Story — work by LaLa Nam" loading="lazy"></span>
+          <b data-en="The Star of My Story">내 이야기의 주인공</b>
+          <span class="top3-meta" data-en="Fine art A3 · p.107">파인아트 A3 · p.107</span>
+          <span class="top3-price" data-en="₩49,000">49,000원</span>
         </a>
         <a class="top3-item" href="#order" data-top3-pick="2" data-top3-fmt="canvas">
-          <span class="top3-img"><img src="art/p021-520.webp" width="520" height="858" alt="꽃처럼 피어난 공주 — 라라남 작품" loading="lazy"></span>
-          <b>꽃처럼 피어난 공주</b>
-          <span class="top3-meta">A3 캔버스 에디션 · p.21</span>
-          <span class="top3-price">250,000원</span>
+          <span class="top3-img"><img src="art/p021-520.webp" width="520" height="858" alt="꽃처럼 피어난 공주 — 라라남 작품" data-en-alt="A Princess in Bloom — work by LaLa Nam" loading="lazy"></span>
+          <b data-en="A Princess in Bloom">꽃처럼 피어난 공주</b>
+          <span class="top3-meta" data-en="A3 canvas edition · p.21">A3 캔버스 에디션 · p.21</span>
+          <span class="top3-price" data-en="₩250,000">250,000원</span>
         </a>
         <a class="top3-item" href="https://marpple.shop/kr/lalaprincess/products/26082669" target="_blank" rel="noopener">
-          <span class="top3-img"><img src="goods/marpple-canvas-a3.webp" width="760" height="760" alt="Still Blooming 캔버스 액자 A3 실물" loading="lazy"></span>
-          <b>Still Blooming 캔버스 액자</b>
-          <span class="top3-meta">라라프린세스 · A3 · 마플샵</span>
-          <span class="top3-price">41,800원</span>
+          <span class="top3-img"><img src="goods/marpple-canvas-a3.webp" width="760" height="760" alt="Still Blooming 캔버스 액자 A3 실물" data-en-alt="Still Blooming canvas frame, A3" loading="lazy"></span>
+          <b data-en="Still Blooming canvas frame">Still Blooming 캔버스 액자</b>
+          <span class="top3-meta" data-en="Lala Princess · A3 · MARPPLE Shop">라라프린세스 · A3 · 마플샵</span>
+          <span class="top3-price" data-en="₩41,800">41,800원</span>
         </a>
       </div>
       <div class="top3-foot">
-        <a class="btn btn-pink btn-sm" href="#collection" data-top3-close>작품 32점 전체 보기</a>
-        <a class="btn btn-line btn-sm" href="#order" data-top3-close>주문서로 가기</a>
-        <span class="hint">화면 어디든 누르면 닫힙니다</span>
+        <a class="btn btn-pink btn-sm" href="#collection" data-top3-close data-en="See all 32 works">작품 32점 전체 보기</a>
+        <a class="btn btn-line btn-sm" href="#order" data-top3-close data-en="Go to the order form">주문서로 가기</a>
+        <span class="hint" data-en="Click anywhere to close">화면 어디든 누르면 닫힙니다</span>
       </div>
     </div>
   </div>
@@ -1394,31 +1411,31 @@ input.err,select.err,textarea.err{border-color:var(--pink);background:var(--pink
     <div class="wrap">
       <div class="sec-head">
         <p class="eyebrow">Two ways to order</p>
-        <h2>한 점의 작품, 그리고 콜라보</h2>
-        <p class="lead">내 방에 한 점을 거는 일과, 브랜드의 공간과 시즌을 함께 그리는 일은 다르게 준비합니다. 지금 필요한 쪽을 고르세요.</p>
+        <h2 data-en="A single work, and a collaboration">한 점의 작품, 그리고 콜라보</h2>
+        <p class="lead" data-en="Hanging one piece in a room and drawing a brand’s space and season together are prepared differently. Choose the side you need now.">내 방에 한 점을 거는 일과, 브랜드의 공간과 시즌을 함께 그리는 일은 다르게 준비합니다. 지금 필요한 쪽을 고르세요.</p>
       </div>
       <div class="tracks">
         <article class="track">
           <p class="k">01 · Atelier</p>
-          <h3>아틀리에 주문</h3>
-          <p>작품과 포맷, 각인 문구를 고르면 예상 금액이 바로 계산됩니다. 만들어진 주문서를 스마트스토어 결제, 채널톡, 메일 중 편한 방법으로 넘겨 주세요.</p>
+          <h3 data-en="Atelier order">아틀리에 주문</h3>
+          <p data-en="Choose a work, a format and a card message and the estimate is calculated as you go. Then pass the finished order summary on by Smart Store checkout, Channel Talk or email — whichever is easier.">작품과 포맷, 각인 문구를 고르면 예상 금액이 바로 계산됩니다. 만들어진 주문서를 스마트스토어 결제, 채널톡, 메일 중 편한 방법으로 넘겨 주세요.</p>
           <ul>
-            <li>원화 · 캔버스 에디션 · 파인아트 프린트</li>
-            <li>라라 공주 굿즈와 책</li>
-            <li>카드 문구 동봉</li>
+            <li data-en="Originals · canvas editions · fine art prints">원화 · 캔버스 에디션 · 파인아트 프린트</li>
+            <li data-en="Princess Lala goods and books">라라 공주 굿즈와 책</li>
+            <li data-en="Card message included">카드 문구 동봉</li>
           </ul>
-          <div class="go"><a class="btn btn-pink btn-sm" href="#order">예상 금액 계산하기</a></div>
+          <div class="go"><a class="btn btn-pink btn-sm" href="#order" data-en="Estimate your price">예상 금액 계산하기</a></div>
         </article>
         <article class="track sky">
           <p class="k">02 · Collaboration</p>
-          <h3>브랜드 · 백화점 콜라보</h3>
-          <p>팝업, 캠페인 아트워크, 호텔·백화점 공간, 콜라보 굿즈. 수량과 예산, 일정을 넣으면 참고 견적과 콜라보 브리프가 만들어집니다.</p>
+          <h3 data-en="Brand &amp; department store collaborations">브랜드 · 백화점 콜라보</h3>
+          <p data-en="Pop-ups, campaign artwork, hotel and department store spaces, collaboration goods. Enter quantity, budget and timing and a reference quote and collaboration brief are generated.">팝업, 캠페인 아트워크, 호텔·백화점 공간, 콜라보 굿즈. 수량과 예산, 일정을 넣으면 참고 견적과 콜라보 브리프가 만들어집니다.</p>
           <ul>
-            <li>팝업 공간 연출 · 아트워크</li>
-            <li>세금계산서 발행 · 견적서</li>
-            <li>공간 사진으로 사이즈·색 제안</li>
+            <li data-en="Pop-up space styling · artwork">팝업 공간 연출 · 아트워크</li>
+            <li data-en="Tax invoice · formal quote">세금계산서 발행 · 견적서</li>
+            <li data-en="Size and colour proposal from a photo of your space">공간 사진으로 사이즈·색 제안</li>
           </ul>
-          <div class="go"><a class="btn btn-sky btn-sm" href="#b2b">콜라보 브리프 만들기</a></div>
+          <div class="go"><a class="btn btn-sky btn-sm" href="#b2b" data-en="Build a collaboration brief">콜라보 브리프 만들기</a></div>
         </article>
       </div>
     </div>
@@ -1429,15 +1446,15 @@ input.err,select.err,textarea.err{border-color:var(--pink);background:var(--pink
     <div class="wrap">
       <div class="sec-head">
         <p class="eyebrow pink">01 · Atelier Order</p>
-        <h2>아틀리에 · 바로 주문</h2>
-        <p class="lead">작품 → 포맷 → 문구, 세 단계면 끝납니다. 고르는 동안 예상 금액이 실시간으로 계산되고, 주문 요약은 그대로 복사해 보낼 수 있습니다.</p>
+        <h2 data-en="Atelier · order directly">아틀리에 · 바로 주문</h2>
+        <p class="lead" data-en="Work → format → message: three steps. The estimate updates as you choose, and the order summary can be copied and sent as it is.">작품 → 포맷 → 문구, 세 단계면 끝납니다. 고르는 동안 예상 금액이 실시간으로 계산되고, 주문 요약은 그대로 복사해 보낼 수 있습니다.</p>
       </div>
 
       <div class="order">
         <div>
           <div class="panel">
             <div class="fld" id="fldWork">
-              <label for="oWork">1 · 작품</label>
+              <label for="oWork" data-en="1 · Work">1 · 작품</label>
               <div class="work-row">
                 <div>
                   <select id="oWork">                    <option value="1">p.11 · 기쁨의 해바라기</option>
@@ -1472,14 +1489,14 @@ input.err,select.err,textarea.err{border-color:var(--pink);background:var(--pink
                     <option value="32">p.153 · 응원할게, 몇 번이라도</option>
                     <option value="33">p.161 · 꽃이 하루를 바꾸기도 해</option>
                     <option value="34">p.169 · 나는 지금 피어나는 중</option></select>
-                  <p class="hint" id="oWorkHint">《내 안에 피어나는 꽃을 믿어》 수록 작품 32점 중에서 고르세요.</p>
+                  <p class="hint" id="oWorkHint" data-en-html="Choose from the 32 works in <i>Believing in the Flower Blooming Inside Me</i>.">《내 안에 피어나는 꽃을 믿어》 수록 작품 32점 중에서 고르세요.</p>
                 </div>
                 <div class="work-thumb"><img id="oThumb" alt="" src="art/p107-520.webp"></div>
               </div>
             </div>
 
             <div class="fld" id="fldGoods" hidden>
-              <label for="oGoods">1 · 굿즈 · 책</label>
+              <label for="oGoods" data-en="1 · Goods · books">1 · 굿즈 · 책</label>
               <select id="oGoods">                  <optgroup label="마플샵 라라프린세스 — 바로 결제">
                     <option value="poster-a3">라라 공주 아트 포스터 (A3) · 8,000원</option>
                     <option value="canvas-a4">Still Blooming 캔버스 액자 (A4) · 29,800원</option>
@@ -1502,63 +1519,63 @@ input.err,select.err,textarea.err{border-color:var(--pink);background:var(--pink
                     <option value="ebookset">전자책 + 컬러링북 1탄 세트 · 14,900원</option>
                     <option value="book">내 안에 피어나는 꽃을 믿어 (종이책) · 28,800원</option>
                   </optgroup></select>
-              <p class="hint">마플샵·스마트스토어에서 바로 구매하는 상품입니다. 브랜드·단체 주문은 콜라보로 문의하세요.</p>
+              <p class="hint" data-en="These are bought directly on MARPPLE Shop or Naver Smart Store. For brand or bulk orders, use the collaboration form.">마플샵·스마트스토어에서 바로 구매하는 상품입니다. 브랜드·단체 주문은 콜라보로 문의하세요.</p>
             </div>
 
             <div class="fld">
-              <span class="lab" id="fmtLab">2 · 포맷</span>
+              <span class="lab" id="fmtLab" data-en="2 · Format">2 · 포맷</span>
               <div class="fmts" role="radiogroup" aria-labelledby="fmtLab">
                 <label class="fmt" id="fmtBox-original">
                   <input type="radio" name="fmt" value="original" id="fmt-original">
-                  <b>원화 Original</b><i>1/1 · 액자 포함 · 친필 서명</i>
+                  <b data-en="Original">원화 Original</b><i data-en="1/1 · framed · hand-signed">1/1 · 액자 포함 · 친필 서명</i>
                   <span class="price" id="price-original">—</span>
                 </label>
                 <label class="fmt" id="fmtBox-canvas">
                   <input type="radio" name="fmt" value="canvas" id="fmt-canvas">
-                  <b>캔버스 에디션</b><i>A3 · 원목 액자 + 매트보드 · 재고 30</i>
+                  <b data-en="Canvas edition">캔버스 에디션</b><i data-en="A3 · wooden frame + mat board · 30 available">A3 · 원목 액자 + 매트보드 · 재고 30</i>
                   <span class="price" id="price-canvas">—</span>
                 </label>
                 <label class="fmt" id="fmtBox-fineart">
                   <input type="radio" name="fmt" value="fineart" id="fmt-fineart">
-                  <b>파인아트 프린트</b><i>A3 지클리 · 액자 미포함</i>
+                  <b data-en="Fine art print">파인아트 프린트</b><i data-en="A3 giclée · unframed">A3 지클리 · 액자 미포함</i>
                   <span class="price" id="price-fineart">—</span>
                 </label>
                 <label class="fmt" id="fmtBox-goods">
                   <input type="radio" name="fmt" value="goods" id="fmt-goods">
-                  <b>굿즈 · 책</b><i>마플샵 라라프린세스 · 스마트스토어</i>
-                  <span class="price" id="price-goods">8,000원부터</span>
+                  <b data-en="Goods · books">굿즈 · 책</b><i data-en="MARPPLE Shop · Smart Store">마플샵 라라프린세스 · 스마트스토어</i>
+                  <span class="price" id="price-goods" data-en="from ₩8,000">8,000원부터</span>
                 </label>
               </div>
               <p class="hint" id="fmtHint">작품마다 살 수 있는 포맷이 다릅니다. 회색으로 표시된 포맷은 그 작품에 없습니다.</p>
             </div>
 
             <div class="fld" id="fldSize">
-              <label for="oSize">3 · 사이즈</label>
+              <label for="oSize" data-en="3 · Size">3 · 사이즈</label>
               <select id="oSize">
-                <option value="std">등록 규격 — 작품가 그대로</option>
-                <option value="large">대형 제작 (A2 이상 · 공간 맞춤) — 별도 견적</option>
+                <option value="std" data-en="Standard size — list price">등록 규격 — 작품가 그대로</option>
+                <option value="large" data-en="Large format (A2 and up · made for your space) — quoted separately">대형 제작 (A2 이상 · 공간 맞춤) — 별도 견적</option>
               </select>
-              <p class="hint" id="oSizeHint">등록 규격은 A3(29.7 × 42 cm)입니다. 플래그십·로비처럼 큰 벽면은 별도 견적으로 안내드립니다.</p>
+              <p class="hint" id="oSizeHint" data-en="The standard size is A3 (29.7 × 42 cm). For large walls such as a flagship store or a lobby, we quote separately.">등록 규격은 A3(29.7 × 42 cm)입니다. 플래그십·로비처럼 큰 벽면은 별도 견적으로 안내드립니다.</p>
             </div>
 
             <div class="fld">
-              <span class="lab">4 · 카드 문구 · 각인 <span class="counter" id="oMsgCount">0/60</span></span>
-              <textarea id="oMsg" maxlength="60" placeholder="예: 오늘도 나답게 피어나길. — 지혜"></textarea>
-              <p class="hint">작품과 함께 보내드리는 카드에 담깁니다. 금속·아크릴 명판 각인은 콜라보 견적에서 안내합니다.</p>
+              <span class="lab"><span data-en="4 · Card message · engraving">4 · 카드 문구 · 각인</span> <span class="counter" id="oMsgCount">0/60</span></span>
+              <textarea id="oMsg" maxlength="60" placeholder="예: 오늘도 나답게 피어나길. — 지혜" data-en-ph="e.g. Bloom as yourself, today too. — Jihye"></textarea>
+              <p class="hint" data-en="Written on the card that travels with the work. Metal or acrylic plaque engraving is quoted with collaborations.">작품과 함께 보내드리는 카드에 담깁니다. 금속·아크릴 명판 각인은 콜라보 견적에서 안내합니다.</p>
             </div>
 
             <div class="fld">
-              <span class="lab">5 · 수량</span>
+              <span class="lab" data-en="5 · Quantity">5 · 수량</span>
               <div class="qty">
-                <button type="button" id="oQtyMinus" aria-label="수량 줄이기">−</button>
-                <input type="number" id="oQty" value="1" min="1" max="999" inputmode="numeric" aria-label="수량">
-                <button type="button" id="oQtyPlus" aria-label="수량 늘리기">+</button>
+                <button type="button" id="oQtyMinus" aria-label="수량 줄이기" data-en-aria="Decrease quantity">−</button>
+                <input type="number" id="oQty" value="1" min="1" max="999" inputmode="numeric" aria-label="수량" data-en-aria="Quantity">
+                <button type="button" id="oQtyPlus" aria-label="수량 늘리기" data-en-aria="Increase quantity">+</button>
               </div>
             </div>
           </div>
         </div>
 
-        <aside class="sum" aria-label="주문 요약">
+        <aside class="sum" aria-label="주문 요약" data-en-aria="Order summary">
           <div class="sum-head">ORDER SUMMARY <span id="sumMode">아틀리에</span></div>
           <div class="sum-art">
             <div class="thumb"><img id="sumThumb" alt="" src="art/p107-520.webp"></div>
@@ -1568,24 +1585,24 @@ input.err,select.err,textarea.err{border-color:var(--pink);background:var(--pink
             </div>
           </div>
           <dl class="sum-rows">
-            <dt>포맷</dt><dd id="sumFormat">—</dd>
-            <dt>사이즈</dt><dd id="sumSize">—</dd>
-            <dt>수량</dt><dd id="sumQty">1점</dd>
-            <dt>배송</dt><dd id="sumShip">무료배송</dd>
+            <dt data-en="Format">포맷</dt><dd id="sumFormat">—</dd>
+            <dt data-en="Size">사이즈</dt><dd id="sumSize">—</dd>
+            <dt data-en="Quantity">수량</dt><dd id="sumQty">1점</dd>
+            <dt data-en="Shipping">배송</dt><dd id="sumShip">무료배송</dd>
           </dl>
-          <div class="sum-msg" id="sumMsgWrap" hidden>카드 문구 · <b id="sumMsg"></b></div>
+          <div class="sum-msg" id="sumMsgWrap" hidden><span data-en="Card message · ">카드 문구 · </span><b id="sumMsg"></b></div>
           <div class="sum-total">
-            <span>예상 금액 <span class="badge-free" id="sumFree">VAT 포함</span></span>
+            <span data-en-html="Estimated total <span class=&quot;badge-free&quot; id=&quot;sumFree&quot;>VAT included</span>">예상 금액 <span class="badge-free" id="sumFree">VAT 포함</span></span>
             <strong id="sumTotal" aria-live="polite">49,000원</strong>
           </div>
           <p class="sum-fine" id="sumNote">스마트스토어 등록 판매가 기준입니다. 명판 각인·대형 제작은 별도 견적입니다.</p>
           <div class="sum-actions">
             <a class="btn btn-pink btn-block" id="btnStore" href="https://smartstore.naver.com/loveblossum" target="_blank" rel="noopener">스마트스토어에서 구매</a>
             <div class="row">
-              <button class="btn btn-line btn-sm" id="btnCopy" type="button">주문 요약 복사</button>
-              <a class="btn btn-line btn-sm" id="btnMail" href="mailto:info@linsk.co.kr">메일로 주문</a>
+              <button class="btn btn-line btn-sm" id="btnCopy" type="button" data-en="Copy order summary">주문 요약 복사</button>
+              <a class="btn btn-line btn-sm" id="btnMail" href="mailto:info@linsk.co.kr" data-en="Order by email">메일로 주문</a>
             </div>
-            <a class="btn btn-ink btn-block" id="btnTalk" href="https://linsk.channel.io" target="_blank" rel="noopener">채널톡으로 보내기</a>
+            <a class="btn btn-ink btn-block" id="btnTalk" href="https://linsk.channel.io" target="_blank" rel="noopener" data-en="Send via Channel Talk">채널톡으로 보내기</a>
           </div>
         </aside>
       </div>
@@ -1597,14 +1614,14 @@ input.err,select.err,textarea.err{border-color:var(--pink);background:var(--pink
     <div class="wrap">
       <div class="sec-head">
         <p class="eyebrow">02 · The Collection</p>
-        <h2>작품 <em style="font-style:normal;color:var(--pink)">32</em>점</h2>
-        <p class="lead">《내 안에 피어나는 꽃을 믿어》에 실린 원화 34점 가운데 상시 판매 중인 32점입니다. 카드를 누르면 위 주문서에 담깁니다.</p>
+        <h2 data-en-html="The <em style=&quot;font-style:normal;color:var(--pink)&quot;>32</em> works">작품 <em style="font-style:normal;color:var(--pink)">32</em>점</h2>
+        <p class="lead" data-en-html="Of the 34 originals in <i>Believing in the Flower Blooming Inside Me</i>, 32 are available year-round. Tap a card and it is added to the order form above.">《내 안에 피어나는 꽃을 믿어》에 실린 원화 34점 가운데 상시 판매 중인 32점입니다. 카드를 누르면 위 주문서에 담깁니다.</p>
       </div>
-      <div class="filters" role="group" aria-label="작품 필터">
-        <button class="chip" data-f="all" aria-pressed="true">전체 <small>32</small></button>
-        <button class="chip" data-f="original" aria-pressed="false">원화 소장 <small>10</small></button>
-        <button class="chip" data-f="canvas" aria-pressed="false">캔버스 에디션 <small>22</small></button>
-        <button class="chip" data-f="fineart" aria-pressed="false">파인아트 <small>32</small></button>
+      <div class="filters" role="group" aria-label="작품 필터" data-en-aria="Filter works">
+        <button class="chip" data-f="all" aria-pressed="true" data-en-html="All <small>32</small>">전체 <small>32</small></button>
+        <button class="chip" data-f="original" aria-pressed="false" data-en-html="Originals <small>10</small>">원화 소장 <small>10</small></button>
+        <button class="chip" data-f="canvas" aria-pressed="false" data-en-html="Canvas editions <small>22</small>">캔버스 에디션 <small>22</small></button>
+        <button class="chip" data-f="fineart" aria-pressed="false" data-en-html="Fine art <small>32</small>">파인아트 <small>32</small></button>
       </div>
       <div class="grid" id="grid">
               <article class="card" data-original="0" data-canvas="1" data-fineart="1">
@@ -2097,101 +2114,101 @@ input.err,select.err,textarea.err{border-color:var(--pink);background:var(--pink
     <div class="wrap">
       <div class="sec-head">
         <p class="eyebrow">03 · Goods &amp; Books</p>
-        <h2>라라 공주 굿즈와 책</h2>
-        <p class="lead">마플샵 <b>라라프린세스</b>의 굿즈는 바로 결제, 스마트스토어의 그림에세이는 종이책과 전자책, 컬러링북은 PDF로 받습니다. 작품과 같은 그림이 생활로 이어집니다.</p>
+        <h2 data-en="Princess Lala goods and books">라라 공주 굿즈와 책</h2>
+        <p class="lead" data-en-html="MARPPLE Shop <b>Lala Princess</b> goods are paid for on the spot, the illustrated essay on Smart Store comes as a paper book or e-book, and coloring books arrive as PDFs. The same pictures that hang on a wall carry on into daily life.">마플샵 <b>라라프린세스</b>의 굿즈는 바로 결제, 스마트스토어의 그림에세이는 종이책과 전자책, 컬러링북은 PDF로 받습니다. 작품과 같은 그림이 생활로 이어집니다.</p>
       </div>
       <div class="goods-wrap">
         <div>
           <div class="goods-list">
                         <a class="goods-row" href="https://marpple.shop/kr/lalaprincess/products/26082587" target="_blank" rel="noopener">
-              <span class="n"><b>라라 공주 아트 포스터 (A3)</b><span>프린트스타 · A3</span></span>
-              <span class="p">8,000원</span>
-              <span class="ext">마플샵 ↗</span>
+              <span class="n"><b data-en="Princess Lala art poster (A3)">라라 공주 아트 포스터 (A3)</b><span data-en="Printstar · A3">프린트스타 · A3</span></span>
+              <span class="p" data-en="₩8,000">8,000원</span>
+              <span class="ext" data-en="MARPPLE ↗">마플샵 ↗</span>
             </a>
             <a class="goods-row" href="https://marpple.shop/kr/lalaprincess/products/26081547" target="_blank" rel="noopener">
-              <span class="n"><b>Still Blooming 캔버스 액자 (A4)</b><span>세로형 · 표지 그림</span></span>
-              <span class="p">29,800원</span>
-              <span class="ext">마플샵 ↗</span>
+              <span class="n"><b data-en="Still Blooming canvas frame (A4)">Still Blooming 캔버스 액자 (A4)</b><span data-en="Portrait · cover painting">세로형 · 표지 그림</span></span>
+              <span class="p" data-en="₩29,800">29,800원</span>
+              <span class="ext" data-en="MARPPLE ↗">마플샵 ↗</span>
             </a>
             <a class="goods-row" href="https://marpple.shop/kr/lalaprincess/products/26082669" target="_blank" rel="noopener">
-              <span class="n"><b>Still Blooming 캔버스 액자 (A3)</b><span>세로형 · 표지 그림</span></span>
-              <span class="p">41,800원</span>
-              <span class="ext">마플샵 ↗</span>
+              <span class="n"><b data-en="Still Blooming canvas frame (A3)">Still Blooming 캔버스 액자 (A3)</b><span data-en="Portrait · cover painting">세로형 · 표지 그림</span></span>
+              <span class="p" data-en="₩41,800">41,800원</span>
+              <span class="ext" data-en="MARPPLE ↗">마플샵 ↗</span>
             </a>
             <a class="goods-row" href="https://marpple.shop/kr/lalaprincess/products/26082684" target="_blank" rel="noopener">
-              <span class="n"><b>Still Blooming 캔버스 액자 (13×13)</b><span>정사각 · 미니</span></span>
-              <span class="p">41,800원</span>
-              <span class="ext">마플샵 ↗</span>
+              <span class="n"><b data-en="Still Blooming canvas frame (13×13)">Still Blooming 캔버스 액자 (13×13)</b><span data-en="Square · mini">정사각 · 미니</span></span>
+              <span class="p" data-en="₩41,800">41,800원</span>
+              <span class="ext" data-en="MARPPLE ↗">마플샵 ↗</span>
             </a>
             <a class="goods-row" href="https://marpple.shop/kr/lalaprincess/products/26082532" target="_blank" rel="noopener">
-              <span class="n"><b>라라 공주 반팔 티셔츠</b><span>프린트스타 17수 · 5색</span></span>
-              <span class="p">25,900원</span>
-              <span class="ext">마플샵 ↗</span>
+              <span class="n"><b data-en="Princess Lala T-shirt">라라 공주 반팔 티셔츠</b><span data-en="Printstar 17s · 5 colours">프린트스타 17수 · 5색</span></span>
+              <span class="p" data-en="₩25,900">25,900원</span>
+              <span class="ext" data-en="MARPPLE ↗">마플샵 ↗</span>
             </a>
             <a class="goods-row" href="https://marpple.shop/kr/lalaprincess/products/26082641" target="_blank" rel="noopener">
-              <span class="n"><b>라라 공주 맨투맨</b><span>프린트스타 라이트 · 7색</span></span>
-              <span class="p">37,900원</span>
-              <span class="ext">마플샵 ↗</span>
+              <span class="n"><b data-en="Princess Lala sweatshirt">라라 공주 맨투맨</b><span data-en="Printstar light · 7 colours">프린트스타 라이트 · 7색</span></span>
+              <span class="p" data-en="₩37,900">37,900원</span>
+              <span class="ext" data-en="MARPPLE ↗">마플샵 ↗</span>
             </a>
             <a class="goods-row" href="https://marpple.shop/kr/lalaprincess/products/26082633" target="_blank" rel="noopener">
-              <span class="n"><b>라라 공주 후드집업</b><span>인터록 오버핏 · 4색</span></span>
-              <span class="p">42,900원</span>
-              <span class="ext">마플샵 ↗</span>
+              <span class="n"><b data-en="Princess Lala hooded zip-up">라라 공주 후드집업</b><span data-en="Interlock oversize · 4 colours">인터록 오버핏 · 4색</span></span>
+              <span class="p" data-en="₩42,900">42,900원</span>
+              <span class="ext" data-en="MARPPLE ↗">마플샵 ↗</span>
             </a>
             <a class="goods-row" href="https://marpple.shop/kr/lalaprincess/products/26082624" target="_blank" rel="noopener">
-              <span class="n"><b>라라 공주 크로스백</b><span>캔버스 · 크림</span></span>
-              <span class="p">23,000원</span>
-              <span class="ext">마플샵 ↗</span>
+              <span class="n"><b data-en="Princess Lala crossbody bag">라라 공주 크로스백</b><span data-en="Canvas · cream">캔버스 · 크림</span></span>
+              <span class="p" data-en="₩23,000">23,000원</span>
+              <span class="ext" data-en="MARPPLE ↗">마플샵 ↗</span>
             </a>
             <a class="goods-row" href="https://marpple.shop/kr/lalaprincess/products/26082607" target="_blank" rel="noopener">
-              <span class="n"><b>라라 공주 코튼 파우치</b><span>코튼 · 크림</span></span>
-              <span class="p">19,500원</span>
-              <span class="ext">마플샵 ↗</span>
+              <span class="n"><b data-en="Princess Lala cotton pouch">라라 공주 코튼 파우치</b><span data-en="Cotton · cream">코튼 · 크림</span></span>
+              <span class="p" data-en="₩19,500">19,500원</span>
+              <span class="ext" data-en="MARPPLE ↗">마플샵 ↗</span>
             </a>
             <a class="goods-row" href="https://marpple.shop/kr/lalaprincess/products/26082503" target="_blank" rel="noopener">
-              <span class="n"><b>라라 공주 봉제 인형 키링</b><span>13cm 봉제 인형</span></span>
-              <span class="p">22,800원</span>
-              <span class="ext">마플샵 ↗</span>
+              <span class="n"><b data-en="Princess Lala plush keyring">라라 공주 봉제 인형 키링</b><span data-en="13 cm plush">13cm 봉제 인형</span></span>
+              <span class="p" data-en="₩22,800">22,800원</span>
+              <span class="ext" data-en="MARPPLE ↗">마플샵 ↗</span>
             </a>
             <a class="goods-row" href="https://marpple.shop/kr/lalaprincess/products/26082495" target="_blank" rel="noopener">
-              <span class="n"><b>라라 공주 에어팟 케이스</b><span>하드 케이스</span></span>
-              <span class="p">19,900원</span>
-              <span class="ext">마플샵 ↗</span>
+              <span class="n"><b data-en="Princess Lala AirPods case">라라 공주 에어팟 케이스</b><span data-en="Hard case">하드 케이스</span></span>
+              <span class="p" data-en="₩19,900">19,900원</span>
+              <span class="ext" data-en="MARPPLE ↗">마플샵 ↗</span>
             </a>
             <a class="goods-row" href="https://marpple.shop/kr/lalaprincess/products/26082446" target="_blank" rel="noopener">
-              <span class="n"><b>라라 공주 아트 폰케이스</b><span>하드 케이스 · 무광</span></span>
-              <span class="p">25,900원</span>
-              <span class="ext">마플샵 ↗</span>
+              <span class="n"><b data-en="Princess Lala art phone case">라라 공주 아트 폰케이스</b><span data-en="Hard case · matte">하드 케이스 · 무광</span></span>
+              <span class="p" data-en="₩25,900">25,900원</span>
+              <span class="ext" data-en="MARPPLE ↗">마플샵 ↗</span>
             </a>
           </div>
           <div class="store-strip">
-            <a class="btn btn-line btn-sm" href="https://marpple.shop/kr/lalaprincess" target="_blank" rel="noopener">마플샵 라라프린세스 전체 보기</a>
-            <a class="btn btn-line btn-sm" href="https://smartstore.naver.com/loveblossum" target="_blank" rel="noopener">스마트스토어 전체 보기</a>
+            <a class="btn btn-line btn-sm" href="https://marpple.shop/kr/lalaprincess" target="_blank" rel="noopener" data-en="See all on MARPPLE Shop">마플샵 라라프린세스 전체 보기</a>
+            <a class="btn btn-line btn-sm" href="https://smartstore.naver.com/loveblossum" target="_blank" rel="noopener" data-en="See all on Smart Store">스마트스토어 전체 보기</a>
           </div>
         </div>
         <div class="books">
           <a href="https://smartstore.naver.com/loveblossum/products/13895573766" target="_blank" rel="noopener">
-            <img src="goods/still-blooming-3d-crop.webp" alt="내 안에 피어나는 꽃을 믿어 3D 북 목업" loading="lazy">
+            <img src="goods/still-blooming-3d-crop.webp" alt="내 안에 피어나는 꽃을 믿어 3D 북 목업" data-en-alt="3D book mockup of the illustrated essay Believing in the Flower Blooming Inside Me" loading="lazy">
             <div>
-              <b>내 안에 피어나는 꽃을 믿어</b>
-              <span>남지혜 그림에세이 · 종이책</span>
-              <em>28,800원 · 스마트스토어</em>
+              <b data-en="Believing in the Flower Blooming Inside Me">내 안에 피어나는 꽃을 믿어</b>
+              <span data-en="Illustrated essay by Jihye Nam · paper book">남지혜 그림에세이 · 종이책</span>
+              <em data-en="₩28,800 · Smart Store">28,800원 · 스마트스토어</em>
             </div>
           </a>
           <a href="https://smartstore.naver.com/loveblossum/products/13902137507" target="_blank" rel="noopener">
-            <img src="goods/coloring-daily.webp" alt="라라 공주의 일상 컬러링북 표지" loading="lazy">
+            <img src="goods/coloring-daily.webp" alt="라라 공주의 일상 컬러링북 표지" data-en-alt="Cover of Princess Lala’s Everyday Coloring Book" loading="lazy">
             <div>
-              <b>라라 공주의 일상 컬러링북</b>
-              <span>28도안 · 디지털 PDF</span>
-              <em>9,900원 · 스마트스토어</em>
+              <b data-en="Princess Lala’s Everyday Coloring Book">라라 공주의 일상 컬러링북</b>
+              <span data-en="28 designs · digital PDF">28도안 · 디지털 PDF</span>
+              <em data-en="₩9,900 · Smart Store">9,900원 · 스마트스토어</em>
             </div>
           </a>
           <a href="https://smartstore.naver.com/loveblossum/products/13907373431" target="_blank" rel="noopener">
-            <img src="goods/coloring-garden.webp" alt="라라 공주의 꽃정원 컬러링북 표지" loading="lazy">
+            <img src="goods/coloring-garden.webp" alt="라라 공주의 꽃정원 컬러링북 표지" data-en-alt="Cover of Princess Lala’s Flower Garden Coloring Book" loading="lazy">
             <div>
-              <b>컬러링북 3종 풀세트</b>
-              <span>일상 · 세계여행 · 꽃정원 84도안</span>
-              <em>24,900원 · 스마트스토어</em>
+              <b data-en="Coloring book set of 3">컬러링북 3종 풀세트</b>
+              <span data-en="Everyday · World Travel · Flower Garden, 84 designs">일상 · 세계여행 · 꽃정원 84도안</span>
+              <em data-en="₩24,900 · Smart Store">24,900원 · 스마트스토어</em>
             </div>
           </a>
         </div>
@@ -2204,27 +2221,27 @@ input.err,select.err,textarea.err{border-color:var(--pink);background:var(--pink
     <div class="wrap">
       <div class="sec-head">
         <p class="eyebrow pink">04 · Collaborations</p>
-        <h2>브랜드 · 백화점 · 호텔 콜라보</h2>
-        <p class="lead">팝업 한 번, 벽 한 면, 선물 한 상자. 라라남의 그림과 라라 공주 캐릭터로 브랜드의 공간과 시즌을 함께 그립니다. 방식과 예산, 일정을 넣으면 참고 견적과 콜라보 브리프가 만들어집니다.</p>
+        <h2 data-en="Brand, department store and hotel collaborations">브랜드 · 백화점 · 호텔 콜라보</h2>
+        <p class="lead" data-en="One pop-up, one wall, one gift box. With LaLa Nam’s paintings and the Princess Lala character we draw a brand’s space and season together. Enter the format, budget and timing and a reference quote and collaboration brief are generated.">팝업 한 번, 벽 한 면, 선물 한 상자. 라라남의 그림과 라라 공주 캐릭터로 브랜드의 공간과 시즌을 함께 그립니다. 방식과 예산, 일정을 넣으면 참고 견적과 콜라보 브리프가 만들어집니다.</p>
       </div>
 
       <div class="popup-band">
         <div class="popup-photo">
-          <img src="goods/popup-goods-wall.webp" srcset="goods/popup-goods-wall-sm.webp 640w, goods/popup-goods-wall.webp 1280w" sizes="(max-width:900px) 92vw, 560px" width="1280" height="960" alt="라라 공주 팝업 공간 연출 시안 — 벽면 라라 스탠디와 액자 프린트, 맨투맨과 라라백이 걸린 굿즈 월" loading="lazy">
+          <img src="goods/popup-goods-wall.webp" srcset="goods/popup-goods-wall-sm.webp 640w, goods/popup-goods-wall.webp 1280w" sizes="(max-width:900px) 92vw, 560px" width="1280" height="960" alt="라라 공주 팝업 공간 연출 시안 — 벽면 라라 스탠디와 액자 프린트, 맨투맨과 라라백이 걸린 굿즈 월" data-en-alt="Spatial concept rendering of a Princess Lala pop-up — a Lala standee and framed prints on the wall, with sweatshirts and bags on a goods wall" loading="lazy">
         </div>
         <div class="popup-copy">
           <p class="eyebrow">Space design · Popup</p>
-          <h3>팝업 한 번이면, 캐릭터가 공간을 채웁니다</h3>
-          <p>라라 공주 팝업 공간을 미리 그려 본 연출 시안입니다. 입구 스탠디에서 벽면 액자, 굿즈 월까지 같은 그림과 같은 색으로 이어 붙이면 공간이 한 번에 브랜드가 됩니다.</p>
+          <h3 data-en="One pop-up, and the character fills the space">팝업 한 번이면, 캐릭터가 공간을 채웁니다</h3>
+          <p data-en="A spatial concept rendering of a Princess Lala pop-up, drawn in advance. From the entrance standee to the framed wall and the goods wall, one picture and one palette carried through make the whole space read as a brand at once.">라라 공주 팝업 공간을 미리 그려 본 연출 시안입니다. 입구 스탠디에서 벽면 액자, 굿즈 월까지 같은 그림과 같은 색으로 이어 붙이면 공간이 한 번에 브랜드가 됩니다.</p>
           <ul>
-            <li><b>입구 스탠디</b> — 아이들이 먼저 달려가는 포토 포인트</li>
-            <li><b>벽면 액자</b> — 원화·파인아트로 채우는 갤러리 월</li>
-            <li><b>굿즈 월</b> — 맨투맨·에코백·키링을 한 줄에</li>
-            <li><b>컬러링 테이블 · 포토월</b> — 체류 시간을 늘리는 체험 구성</li>
+            <li data-en-html="<b>Entrance standee</b> — the photo spot children run to first"><b>입구 스탠디</b> — 아이들이 먼저 달려가는 포토 포인트</li>
+            <li data-en-html="<b>Framed wall</b> — a gallery wall of originals and fine art prints"><b>벽면 액자</b> — 원화·파인아트로 채우는 갤러리 월</li>
+            <li data-en-html="<b>Goods wall</b> — sweatshirts, tote bags and keyrings in one line"><b>굿즈 월</b> — 맨투맨·에코백·키링을 한 줄에</li>
+            <li data-en-html="<b>Coloring table · photo wall</b> — hands-on zones that keep visitors longer"><b>컬러링 테이블 · 포토월</b> — 체류 시간을 늘리는 체험 구성</li>
           </ul>
           <div class="go">
-            <a class="btn btn-sky btn-sm" href="#b2bForm" id="popupAsk">팝업·공간 상담 시작</a>
-            <span>백화점 · 브랜드 플래그십 · 호텔 로비</span>
+            <a class="btn btn-sky btn-sm" href="#b2bForm" id="popupAsk" data-en="Start a pop-up or space consultation">팝업·공간 상담 시작</a>
+            <span data-en="Department stores · brand flagships · hotel lobbies">백화점 · 브랜드 플래그십 · 호텔 로비</span>
           </div>
         </div>
       </div>
@@ -2232,55 +2249,55 @@ input.err,select.err,textarea.err{border-color:var(--pink);background:var(--pink
       <div class="b2b-cards">
         <article class="b2b-card">
           <p class="no">01</p>
-          <h3>브랜드 팝업 · 백화점 콜라보</h3>
-          <p>시즌 팝업과 캠페인 아트워크, 콜라보 굿즈까지 한 세계관으로 그립니다. 브랜드의 색과 라라 공주의 색을 맞춰 갑니다.</p>
+          <h3 data-en="Brand pop-ups · department store collaborations">브랜드 팝업 · 백화점 콜라보</h3>
+          <p data-en="Seasonal pop-ups, campaign artwork and collaboration goods are drawn in one world. The brand’s colours and Princess Lala’s colours are matched as we go.">시즌 팝업과 캠페인 아트워크, 콜라보 굿즈까지 한 세계관으로 그립니다. 브랜드의 색과 라라 공주의 색을 맞춰 갑니다.</p>
           <ul>
-            <li>팝업 공간 연출 · 아트워크</li>
-            <li>콜라보 굿즈 · 패키지 그래픽</li>
-            <li>현장 컬러링 · 포토존 구성</li>
+            <li data-en="Pop-up space styling · artwork">팝업 공간 연출 · 아트워크</li>
+            <li data-en="Collaboration goods · packaging graphics">콜라보 굿즈 · 패키지 그래픽</li>
+            <li data-en="On-site coloring · photo zone">현장 컬러링 · 포토존 구성</li>
           </ul>
         </article>
         <article class="b2b-card">
           <p class="no">02</p>
-          <h3>호텔·리조트 시즌 콜라보</h3>
-          <p>여름·겨울 방학 시즌, 아이와 가족이 머무는 공간에 맞춘 그림과 체험을 준비합니다.</p>
+          <h3 data-en="Hotel and resort seasonal collaborations">호텔·리조트 시즌 콜라보</h3>
+          <p data-en="For the summer and winter holidays we prepare pictures and experiences fitted to the spaces where children and families stay.">여름·겨울 방학 시즌, 아이와 가족이 머무는 공간에 맞춘 그림과 체험을 준비합니다.</p>
           <ul>
-            <li>컬러링 테이블 · 포토월</li>
-            <li>객실·복도 아트 프린트</li>
-            <li>호텔 컬러에 맞춘 프레임·매트</li>
+            <li data-en="Coloring table · photo wall">컬러링 테이블 · 포토월</li>
+            <li data-en="Art prints for rooms and corridors">객실·복도 아트 프린트</li>
+            <li data-en="Frames and mats matched to the hotel’s colours">호텔 컬러에 맞춘 프레임·매트</li>
           </ul>
         </article>
         <article class="b2b-card">
           <p class="no">03</p>
-          <h3>공간 아트워크</h3>
-          <p>플래그십, 호텔 로비, 카페, 오피스의 벽. 공간 사진을 보내주시면 사이즈와 색, 주제를 맞춰 제안합니다.</p>
+          <h3 data-en="Spatial artwork">공간 아트워크</h3>
+          <p data-en="Walls of flagships, hotel lobbies, cafés and offices. Send a photo of the space and we propose size, colour and subject to match.">플래그십, 호텔 로비, 카페, 오피스의 벽. 공간 사진을 보내주시면 사이즈와 색, 주제를 맞춰 제안합니다.</p>
           <ul>
-            <li>공간별 작품 선정 · 배치 시안</li>
-            <li>대형 캔버스 맞춤 제작</li>
-            <li>납품 · 설치 일정 협의</li>
+            <li data-en="Work selection and layout concept per space">공간별 작품 선정 · 배치 시안</li>
+            <li data-en="Large canvases made to order">대형 캔버스 맞춤 제작</li>
+            <li data-en="Delivery and installation scheduled together">납품 · 설치 일정 협의</li>
           </ul>
         </article>
 
         <article class="b2b-card vip" id="vip-set">
           <div class="vip-copy">
             <p class="no">GIFT SET</p>
-            <h3>아트 기프트 세트 — 작품 · 그림에세이 · 컬러링북 · 굿즈</h3>
-            <p>작품 한 점으로 끝나지 않는 선물입니다. 《Still Blooming》의 치유 스토리와 라라 공주 IP, 부산에서 그린 로컬 감성을 한 상자에 담아, 받는 사람이 읽고 색칠하고 오래 두는 구성으로 보냅니다.</p>
+            <h3 data-en="Art gift set — a work, the illustrated essay, a coloring book and goods">아트 기프트 세트 — 작품 · 그림에세이 · 컬러링북 · 굿즈</h3>
+            <p data-en-html="A gift that does not end with the work. The healing story of <i>Still Blooming</i>, the Princess Lala character and a local sensibility painted in Busan go into one box — something the recipient reads, colours and keeps.">작품 한 점으로 끝나지 않는 선물입니다. 《Still Blooming》의 치유 스토리와 라라 공주 IP, 부산에서 그린 로컬 감성을 한 상자에 담아, 받는 사람이 읽고 색칠하고 오래 두는 구성으로 보냅니다.</p>
             <ul>
-              <li><b>아트 작품 1점</b> — 파인아트 프린트 또는 A3 캔버스 에디션 (원화 1/1은 별도 견적)</li>
-              <li><b>《내 안에 피어나는 꽃을 믿어》</b> 그림에세이 1권</li>
-              <li><b>라라 공주 컬러링북 1권</b> — 일상 · 세계여행 · 꽃정원 중 선택 (디지털 PDF)</li>
-              <li><b>굿즈 1~2종</b> — 스티커 · 엽서 · 키링 등, 카드 문구 동봉</li>
+              <li data-en-html="<b>One artwork</b> — a fine art print or A3 canvas edition (1/1 originals are quoted separately)"><b>아트 작품 1점</b> — 파인아트 프린트 또는 A3 캔버스 에디션 (원화 1/1은 별도 견적)</li>
+              <li data-en-html="<b>The illustrated essay</b> <i>Believing in the Flower Blooming Inside Me</i>, one copy"><b>《내 안에 피어나는 꽃을 믿어》</b> 그림에세이 1권</li>
+              <li data-en-html="<b>One Princess Lala coloring book</b> — Everyday, World Travel or Flower Garden (digital PDF)"><b>라라 공주 컬러링북 1권</b> — 일상 · 세계여행 · 꽃정원 중 선택 (디지털 PDF)</li>
+              <li data-en-html="<b>One or two goods</b> — stickers, postcards, keyrings or similar, with a card message"><b>굿즈 1~2종</b> — 스티커 · 엽서 · 키링 등, 카드 문구 동봉</li>
             </ul>
             <div class="vip-cta">
-              <a class="btn btn-pink" href="#b2bForm" id="vipPick">이 세트로 견적 받기</a>
-              <span>수량·예산·납기에 맞춰 공급가와 부가세를 나눠 안내합니다.</span>
+              <a class="btn btn-pink" href="#b2bForm" id="vipPick" data-en="Get a quote for this set">이 세트로 견적 받기</a>
+              <span data-en="Supply price and VAT are quoted separately to suit quantity, budget and lead time.">수량·예산·납기에 맞춰 공급가와 부가세를 나눠 안내합니다.</span>
             </div>
           </div>
           <div class="vip-points">
-            <div><b>01 · 치유 스토리</b>《Still Blooming》은 우울과 회복을 지나 다시 피어난 그림에세이입니다. 선물을 받는 사람의 마음에 닿는 서사가 함께 갑니다.</div>
-            <div><b>02 · 라라 공주 IP</b>아이와 가족에게 바로 통하는 자체 캐릭터. 브랜드 컬러에 맞춘 프레임과 매트로 맞춥니다.</div>
-            <div><b>03 · 부산 로컬 · 글로벌</b>부산에서 그린 그림, 부산에서 만든 책. 외국인 VIP와 해외 바이어에게도 설명이 되는 로컬리티입니다.</div>
+            <div data-en-html="<b>01 · A healing story</b><i>Still Blooming</i> is an illustrated essay about passing through depression and recovery and blooming again. The narrative that reaches the recipient’s heart travels with the gift."><b>01 · 치유 스토리</b>《Still Blooming》은 우울과 회복을 지나 다시 피어난 그림에세이입니다. 선물을 받는 사람의 마음에 닿는 서사가 함께 갑니다.</div>
+            <div data-en-html="<b>02 · The Princess Lala character</b>An own character that speaks straight to children and families. Frames and mats are matched to brand colours."><b>02 · 라라 공주 IP</b>아이와 가족에게 바로 통하는 자체 캐릭터. 브랜드 컬러에 맞춘 프레임과 매트로 맞춥니다.</div>
+            <div data-en-html="<b>03 · Local Busan, global reach</b>Pictures painted in Busan, books made in Busan — a locality that explains itself to overseas VIPs and buyers."><b>03 · 부산 로컬 · 글로벌</b>부산에서 그린 그림, 부산에서 만든 책. 외국인 VIP와 해외 바이어에게도 설명이 되는 로컬리티입니다.</div>
           </div>
         </article>
       </div>
@@ -2288,40 +2305,40 @@ input.err,select.err,textarea.err{border-color:var(--pink);background:var(--pink
       <div class="b2b-form" id="b2bForm">
         <div class="panel">
           <div class="grid2">
-            <div class="fld"><label for="bCompany">브랜드·회사명 *</label><input type="text" id="bCompany" placeholder="예: ○○백화점" autocomplete="organization"></div>
-            <div class="fld"><label for="bName">담당자 *</label><input type="text" id="bName" placeholder="홍길동" autocomplete="name"></div>
+            <div class="fld"><label for="bCompany" data-en="Brand / company *">브랜드·회사명 *</label><input type="text" id="bCompany" placeholder="예: ○○백화점" data-en-ph="e.g. OO Department Store" autocomplete="organization"></div>
+            <div class="fld"><label for="bName" data-en="Contact name *">담당자 *</label><input type="text" id="bName" placeholder="홍길동" data-en-ph="Jane Doe" autocomplete="name"></div>
           </div>
           <div class="grid2">
-            <div class="fld"><label for="bPhone">연락처 *</label><input type="tel" id="bPhone" placeholder="010-0000-0000" autocomplete="tel"></div>
-            <div class="fld"><label for="bEmail">이메일</label><input type="email" id="bEmail" placeholder="name@company.com" autocomplete="email"></div>
+            <div class="fld"><label for="bPhone" data-en="Phone *">연락처 *</label><input type="tel" id="bPhone" placeholder="010-0000-0000" data-en-ph="+82 10 0000 0000" autocomplete="tel"></div>
+            <div class="fld"><label for="bEmail" data-en="Email">이메일</label><input type="email" id="bEmail" placeholder="name@company.com" autocomplete="email"></div>
           </div>
           <div class="grid2">
             <div class="fld">
-              <label for="bPurpose">용도 *</label>
+              <label for="bPurpose" data-en="Purpose *">용도 *</label>
               <select id="bPurpose">
-                <option value="브랜드 팝업 · 백화점 콜라보">브랜드 팝업 · 백화점 콜라보</option>
-                <option value="호텔·리조트 시즌 콜라보">호텔·리조트 시즌 콜라보</option>
-                <option value="공간 아트워크">공간 아트워크 (플래그십·로비)</option>
-                <option value="콜라보 굿즈 · 패키지">콜라보 굿즈 · 패키지 그래픽</option>
-                <option value="아트 기프트 세트">아트 기프트 세트 (작품·그림에세이·컬러링북·굿즈)</option>
-                <option value="시즌 단체 선물">시즌 단체 선물</option>
-                <option value="기타">기타</option>
+                <option value="브랜드 팝업 · 백화점 콜라보" data-en="Brand pop-up · department store collaboration">브랜드 팝업 · 백화점 콜라보</option>
+                <option value="호텔·리조트 시즌 콜라보" data-en="Hotel or resort seasonal collaboration">호텔·리조트 시즌 콜라보</option>
+                <option value="공간 아트워크" data-en="Spatial artwork (flagship · lobby)">공간 아트워크 (플래그십·로비)</option>
+                <option value="콜라보 굿즈 · 패키지" data-en="Collaboration goods · packaging graphics">콜라보 굿즈 · 패키지 그래픽</option>
+                <option value="아트 기프트 세트" data-en="Art gift set (work · essay · coloring book · goods)">아트 기프트 세트 (작품·그림에세이·컬러링북·굿즈)</option>
+                <option value="시즌 단체 선물" data-en="Seasonal corporate gifts">시즌 단체 선물</option>
+                <option value="기타" data-en="Other">기타</option>
               </select>
             </div>
             <div class="fld">
-              <label for="bBudget">예산</label>
+              <label for="bBudget" data-en="Budget">예산</label>
               <select id="bBudget">
-                <option>미정 · 제안 받기</option>
-                <option>100만 원 이하</option>
-                <option>100만 ~ 300만 원</option>
-                <option>300만 ~ 1,000만 원</option>
-                <option>1,000만 원 이상</option>
+                <option data-en="Not set · propose for me">미정 · 제안 받기</option>
+                <option data-en="Under ₩1,000,000">100만 원 이하</option>
+                <option data-en="₩1M – 3M">100만 ~ 300만 원</option>
+                <option data-en="₩3M – 10M">300만 ~ 1,000만 원</option>
+                <option data-en="₩10M and over">1,000만 원 이상</option>
               </select>
             </div>
           </div>
           <div class="grid3">
             <div class="fld">
-              <label for="bWork">희망 작품</label>
+              <label for="bWork" data-en="Preferred work">희망 작품</label>
               <select id="bWork">                <option value="0">작품 선정 도와주세요 (추천)</option>
                 <option value="1">p.11 · 기쁨의 해바라기</option>
                 <option value="2">p.21 · 꽃처럼 피어난 공주</option>
@@ -2356,12 +2373,12 @@ input.err,select.err,textarea.err{border-color:var(--pink);background:var(--pink
                 <option value="33">p.161 · 꽃이 하루를 바꾸기도 해</option>
                 <option value="34">p.169 · 나는 지금 피어나는 중</option></select>
             </div>
-            <div class="fld"><label for="bQty">수량</label><input type="number" id="bQty" value="30" min="1" max="10000" inputmode="numeric"></div>
-            <div class="fld"><label for="bDue">희망 납기</label><input type="date" id="bDue"></div>
+            <div class="fld"><label for="bQty" data-en="Quantity">수량</label><input type="number" id="bQty" value="30" min="1" max="10000" inputmode="numeric"></div>
+            <div class="fld"><label for="bDue" data-en="Preferred delivery date">희망 납기</label><input type="date" id="bDue"></div>
           </div>
           <div class="fld">
-            <label for="bMemo">요청 사항</label>
-            <textarea id="bMemo" placeholder="예: 12월 20일~1월 5일 팝업, 매장 4m 벽면 아트워크와 굿즈 월 구성. 로고 각인 카드 포함."></textarea>
+            <label for="bMemo" data-en="Notes">요청 사항</label>
+            <textarea id="bMemo" placeholder="예: 12월 20일~1월 5일 팝업, 매장 4m 벽면 아트워크와 굿즈 월 구성. 로고 각인 카드 포함." data-en-ph="e.g. Pop-up 20 Dec – 5 Jan, a 4 m wall of artwork and a goods wall in the store, logo-engraved cards included."></textarea>
           </div>
           <p class="hint" id="bErr" role="status" aria-live="polite" style="color:var(--pink);font-weight:600"></p>
         </div>
@@ -2370,18 +2387,18 @@ input.err,select.err,textarea.err{border-color:var(--pink);background:var(--pink
           <div class="brief-head">COLLAB BRIEF <span id="bRef">참고 견적</span></div>
           <pre id="brief"></pre>
           <div class="brief-actions">
-            <button class="btn btn-sky btn-block" id="bCopy" type="button">브리프 복사</button>
-            <a class="btn btn-line btn-block" id="bMail" href="mailto:info@linsk.co.kr">메일로 견적 요청</a>
-            <a class="btn btn-pink btn-block" id="bTalk" href="https://linsk.channel.io" target="_blank" rel="noopener">채널톡으로 보내기</a>
+            <button class="btn btn-sky btn-block" id="bCopy" type="button" data-en="Copy brief">브리프 복사</button>
+            <a class="btn btn-line btn-block" id="bMail" href="mailto:info@linsk.co.kr" data-en="Request a quote by email">메일로 견적 요청</a>
+            <a class="btn btn-pink btn-block" id="bTalk" href="https://linsk.channel.io" target="_blank" rel="noopener" data-en="Send via Channel Talk">채널톡으로 보내기</a>
           </div>
         </div>
       </div>
 
       <div class="trust">
-        <div><b>세금계산서 발행</b>(주)린스크 · 린스크북스 명의로 견적서와 세금계산서를 발행합니다.</div>
-        <div><b>친필 서명 · 보증 카드</b>원화는 1/1, 에디션은 넘버를 기입하고 보증 카드를 동봉합니다.</div>
-        <div><b>전용 박스 포장</b>파손 없이 도착하도록 작품 전용 박스로 포장합니다. 전국 무료배송.</div>
-        <div><b>제작 리드타임</b>캔버스·액자는 5일 이내, 맞춤 액자와 대형 작품은 1~2주.</div>
+        <div data-en-html="<b>Tax invoices</b>Formal quotes and tax invoices are issued in the name of LINSK Co., Ltd. and LINSK Books."><b>세금계산서 발행</b>(주)린스크 · 린스크북스 명의로 견적서와 세금계산서를 발행합니다.</div>
+        <div data-en-html="<b>Hand signature · certificate</b>Originals are 1/1; editions are numbered and arrive with a certificate card."><b>친필 서명 · 보증 카드</b>원화는 1/1, 에디션은 넘버를 기입하고 보증 카드를 동봉합니다.</div>
+        <div data-en-html="<b>Dedicated packing</b>Packed in a box made for artwork so it arrives intact. Free shipping in Korea."><b>전용 박스 포장</b>파손 없이 도착하도록 작품 전용 박스로 포장합니다. 전국 무료배송.</div>
+        <div data-en-html="<b>Lead time</b>Canvas and frames within 5 days; custom frames and large works 1–2 weeks."><b>제작 리드타임</b>캔버스·액자는 5일 이내, 맞춤 액자와 대형 작품은 1~2주.</div>
       </div>
     </div>
   </section>
@@ -2391,14 +2408,14 @@ input.err,select.err,textarea.err{border-color:var(--pink);background:var(--pink
     <div class="wrap">
       <div class="sec-head">
         <p class="eyebrow">05 · How it works</p>
-        <h2>주문에서 벽까지</h2>
-        <p class="lead">결제 확인부터 발송까지 네 단계입니다. 콜라보는 견적서와 일정표를 먼저 주고받습니다.</p>
+        <h2 data-en="From order to wall">주문에서 벽까지</h2>
+        <p class="lead" data-en="Four steps from payment to dispatch. For collaborations we exchange a quote and a schedule first.">결제 확인부터 발송까지 네 단계입니다. 콜라보는 견적서와 일정표를 먼저 주고받습니다.</p>
       </div>
       <div class="steps">
-        <div class="step"><p class="n">STEP 1</p><h3>작품과 포맷 선택</h3><p>원화·캔버스 에디션·파인아트·굿즈 중에서 고르고, 카드 문구를 적습니다.</p></div>
-        <div class="step"><p class="n">STEP 2</p><h3>주문과 결제</h3><p>스마트스토어에서 바로 결제하거나, 주문 요약을 채널톡·메일로 보냅니다. 콜라보는 세금계산서로.</p></div>
-        <div class="step"><p class="n">STEP 3</p><h3>제작과 각인</h3><p>캔버스·액자는 5일 이내, 맞춤 액자와 대형 작품은 1~2주가 걸립니다.</p></div>
-        <div class="step"><p class="n">STEP 4</p><h3>서명 · 보증 · 발송</h3><p>친필 서명과 보증 카드, 전용 박스 포장으로 보내드립니다.</p></div>
+        <div class="step"><p class="n">STEP 1</p><h3 data-en="Choose a work and format">작품과 포맷 선택</h3><p data-en="Pick an original, a canvas edition, a fine art print or goods, and write a card message.">원화·캔버스 에디션·파인아트·굿즈 중에서 고르고, 카드 문구를 적습니다.</p></div>
+        <div class="step"><p class="n">STEP 2</p><h3 data-en="Order and pay">주문과 결제</h3><p data-en="Pay directly on Smart Store, or send the order summary by Channel Talk or email. Collaborations are invoiced.">스마트스토어에서 바로 결제하거나, 주문 요약을 채널톡·메일로 보냅니다. 콜라보는 세금계산서로.</p></div>
+        <div class="step"><p class="n">STEP 3</p><h3 data-en="Making and finishing">제작과 각인</h3><p data-en="Canvas and frames take up to 5 days; custom frames and large works 1–2 weeks.">캔버스·액자는 5일 이내, 맞춤 액자와 대형 작품은 1~2주가 걸립니다.</p></div>
+        <div class="step"><p class="n">STEP 4</p><h3 data-en="Signed, certified, sent">서명 · 보증 · 발송</h3><p data-en="Hand-signed, with a certificate card, in dedicated packing.">친필 서명과 보증 카드, 전용 박스 포장으로 보내드립니다.</p></div>
       </div>
     </div>
   </section>
@@ -2407,28 +2424,28 @@ input.err,select.err,textarea.err{border-color:var(--pink);background:var(--pink
   <section class="sec" id="artist">
     <div class="wrap">
       <div class="artist">
-        <img src="goods/still-blooming.webp" alt="그림에세이 내 안에 피어나는 꽃을 믿어 표지" loading="lazy">
+        <img src="goods/still-blooming.webp" alt="그림에세이 내 안에 피어나는 꽃을 믿어 표지" data-en-alt="Cover of the illustrated essay Believing in the Flower Blooming Inside Me" loading="lazy">
         <div>
           <p class="eyebrow">The Artist</p>
-          <h2 style="margin:10px 0 16px">라라남 · 남지혜</h2>
-          <p class="sig">“꽃은 비교하지 않아. 그냥 피어.”</p>
-          <p style="margin-top:14px">
+          <h2 style="margin:10px 0 16px" data-en="LaLa Nam · Jihye Nam">라라남 · 남지혜</h2>
+          <p class="sig" data-en="“Flowers don’t compare themselves. They just bloom.”">“꽃은 비교하지 않아. 그냥 피어.”</p>
+          <p style="margin-top:14px" data-en-html="An illustrator who paints characters and feelings in Busan. Her illustrated essay <i>Believing in the Flower Blooming Inside Me</i> gathers 34 acrylic works, and with the character Princess Lala she has made three coloring books — <i>Everyday</i>, <i>World Travel</i> and <i>Flower Garden</i>. She is now preparing a solo exhibition and works on collaborations that layer her pictures onto brands and spaces.">
             부산에서 캐릭터와 마음을 그리는 일러스트레이터. 그림에세이 《내 안에 피어나는 꽃을 믿어》에 34점의 아크릴 작업을 담았고,
             라라 공주라는 캐릭터로 컬러링북 《일상 · 세계여행 · 꽃정원》 세 권을 만들었습니다. 지금은 개인전을 준비하며 브랜드와 공간에 그림을 겹치는 콜라보를 합니다.
           </p>
-          <p style="margin-top:14px">
+          <p style="margin-top:14px" data-en="She believes a picture reaches the heart without explanation. Flowers, bears, the sea, the feelings of a sleepless night — the small scenes of every day, painted and then hung on someone’s wall.">
             그림은 설명하지 않아도 마음에 닿는다고 믿습니다. 꽃, 곰, 바다, 잠 못 드는 밤의 마음까지 — 매일의 작은 장면을 그려 두었다가, 누군가의 벽에 겁니다.
           </p>
-          <p style="margin-top:14px;color:var(--muted);font-size:13.5px">
+          <p class="en-note" style="margin-top:14px;color:var(--muted);font-size:13.5px">
             LaLa Nam (Jihye Nam) is a painter and illustrator based in Busan. Her illustrated essay
             <i>Believing in the Flower Blooming Inside Me</i> gathers 34 acrylic works on memory, comfort and blooming,
             and her character Princess Lala lives on in coloring books and goods.
           </p>
           <div class="facts-mini">
-            <span>그림에세이 1권</span>
-            <span>개인전 준비 중</span>
-            <span>컬러링북 3종</span>
-            <span>부산 수영구 작업실</span>
+            <span data-en="One illustrated essay">그림에세이 1권</span>
+            <span data-en="Solo exhibition in preparation">개인전 준비 중</span>
+            <span data-en="Three coloring books">컬러링북 3종</span>
+            <span data-en="Studio in Suyeong-gu, Busan">부산 수영구 작업실</span>
           </div>
         </div>
       </div>
@@ -2440,40 +2457,40 @@ input.err,select.err,textarea.err{border-color:var(--pink);background:var(--pink
     <div class="wrap">
       <div class="sec-head">
         <p class="eyebrow">06 · FAQ</p>
-        <h2>자주 묻는 질문</h2>
+        <h2 data-en="Frequently asked questions">자주 묻는 질문</h2>
       </div>
       <div class="faq">
         <details open>
-          <summary>주문은 어떻게 하나요?</summary>
-          <div class="a">위 주문서에서 작품과 포맷을 고르면 예상 금액과 주문 요약이 만들어집니다. <a href="https://smartstore.naver.com/loveblossum" target="_blank" rel="noopener">스마트스토어</a>에서 바로 결제하시거나, 요약을 복사해 <a href="https://linsk.channel.io" target="_blank" rel="noopener">채널톡</a>·메일로 보내주시면 확인 후 안내드립니다.</div>
+          <summary data-en="How do I order?">주문은 어떻게 하나요?</summary>
+          <div class="a" data-en-html="Choose a work and format in the order form above and an estimate and order summary are built for you. Pay directly on <a href=&quot;https://smartstore.naver.com/loveblossum&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;>Smart Store</a>, or copy the summary and send it by <a href=&quot;https://linsk.channel.io&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;>Channel Talk</a> or email and we will check and reply.">위 주문서에서 작품과 포맷을 고르면 예상 금액과 주문 요약이 만들어집니다. <a href="https://smartstore.naver.com/loveblossum" target="_blank" rel="noopener">스마트스토어</a>에서 바로 결제하시거나, 요약을 복사해 <a href="https://linsk.channel.io" target="_blank" rel="noopener">채널톡</a>·메일로 보내주시면 확인 후 안내드립니다.</div>
         </details>
         <details>
-          <summary>원화도 살 수 있나요?</summary>
-          <div class="a">원화 10점은 1/1 작품으로 10호F·20호F에 액자를 포함해 판매합니다. 이미 소장된 작품은 캔버스 에디션으로 만나보실 수 있습니다.</div>
+          <summary data-en="Can I buy an original painting?">원화도 살 수 있나요?</summary>
+          <div class="a" data-en="Ten originals are sold as 1/1 works in size 10F or 20F, frame included. Works already in a collection can be enjoyed as canvas editions.">원화 10점은 1/1 작품으로 10호F·20호F에 액자를 포함해 판매합니다. 이미 소장된 작품은 캔버스 에디션으로 만나보실 수 있습니다.</div>
         </details>
         <details>
-          <summary>캔버스 에디션과 파인아트 프린트는 무엇이 다른가요?</summary>
-          <div class="a">캔버스 에디션은 A3 고급 캔버스 프린트에 내추럴 원목 액자와 매트보드, 보증 카드를 더한 구성입니다. 파인아트 프린트는 A3 지클리 프린트 한 장으로, 액자 없이 여백과 함께 발송합니다.</div>
+          <summary data-en="What is the difference between a canvas edition and a fine art print?">캔버스 에디션과 파인아트 프린트는 무엇이 다른가요?</summary>
+          <div class="a" data-en="A canvas edition is an A3 print on fine canvas with a natural wood frame, a mat board and a certificate card. A fine art print is a single A3 giclée print, sent unframed with a white border.">캔버스 에디션은 A3 고급 캔버스 프린트에 내추럴 원목 액자와 매트보드, 보증 카드를 더한 구성입니다. 파인아트 프린트는 A3 지클리 프린트 한 장으로, 액자 없이 여백과 함께 발송합니다.</div>
         </details>
         <details>
-          <summary>각인이나 카드 문구를 넣을 수 있나요?</summary>
-          <div class="a">주문 시 적어주신 문구를 작품과 함께 보내드리는 카드에 담아 드립니다. 금속·아크릴 명판 각인은 콜라보 견적에서 사양과 수량에 맞춰 안내합니다.</div>
+          <summary data-en="Can I add engraving or a card message?">각인이나 카드 문구를 넣을 수 있나요?</summary>
+          <div class="a" data-en="The message you write when ordering goes on the card sent with the work. Metal or acrylic plaque engraving is quoted for collaborations to suit specification and quantity.">주문 시 적어주신 문구를 작품과 함께 보내드리는 카드에 담아 드립니다. 금속·아크릴 명판 각인은 콜라보 견적에서 사양과 수량에 맞춰 안내합니다.</div>
         </details>
         <details>
-          <summary>대량 주문과 세금계산서 발행이 가능한가요?</summary>
-          <div class="a">가능합니다. 콜라보 브리프에 브랜드명과 수량, 일정을 적어 보내주시면 참고 견적과 함께 (주)린스크·린스크북스 명의의 견적서와 세금계산서 발행 절차를 안내드립니다.</div>
+          <summary data-en="Are bulk orders and tax invoices possible?">대량 주문과 세금계산서 발행이 가능한가요?</summary>
+          <div class="a" data-en="Yes. Send the brand, quantity and timing in a collaboration brief and we will reply with a reference quote and how quotes and tax invoices are issued in the name of LINSK Co., Ltd. and LINSK Books.">가능합니다. 콜라보 브리프에 브랜드명과 수량, 일정을 적어 보내주시면 참고 견적과 함께 (주)린스크·린스크북스 명의의 견적서와 세금계산서 발행 절차를 안내드립니다.</div>
         </details>
         <details>
-          <summary>팝업이나 브랜드 콜라보는 어떻게 문의하나요?</summary>
-          <div class="a">아래 <a href="#b2bForm">콜라보 브리프</a>에 브랜드명과 공간, 희망 일정을 적어 보내주시면 팝업 연출과 아트워크, 굿즈 구성을 함께 제안합니다. 매장 사진이나 도면이 있으면 더 정확합니다.</div>
+          <summary data-en="How do I ask about a pop-up or brand collaboration?">팝업이나 브랜드 콜라보는 어떻게 문의하나요?</summary>
+          <div class="a" data-en-html="Fill in the <a href=&quot;#b2bForm&quot;>collaboration brief</a> below with the brand, the space and your preferred dates and we will propose the pop-up styling, artwork and goods together. A photo or floor plan of the store makes it more precise.">아래 <a href="#b2bForm">콜라보 브리프</a>에 브랜드명과 공간, 희망 일정을 적어 보내주시면 팝업 연출과 아트워크, 굿즈 구성을 함께 제안합니다. 매장 사진이나 도면이 있으면 더 정확합니다.</div>
         </details>
         <details>
-          <summary>배송과 반품은 어떻게 되나요?</summary>
-          <div class="a">전국 무료배송이며, 결제 확인 후 5일 이내 발송합니다(맞춤 액자·대형 작품 1~2주). 단순 변심 반품은 왕복 배송비 5,000원, 교환은 10,000원입니다. 원화와 주문제작 작품은 제작 착수 후 취소가 어려울 수 있습니다.</div>
+          <summary data-en="How do shipping and returns work?">배송과 반품은 어떻게 되나요?</summary>
+          <div class="a" data-en="Shipping within Korea is free and dispatch is within 5 days of payment (custom frames and large works 1–2 weeks). A change-of-mind return costs ₩5,000 for round-trip shipping and an exchange ₩10,000. Originals and made-to-order works may not be cancelled once production has begun.">전국 무료배송이며, 결제 확인 후 5일 이내 발송합니다(맞춤 액자·대형 작품 1~2주). 단순 변심 반품은 왕복 배송비 5,000원, 교환은 10,000원입니다. 원화와 주문제작 작품은 제작 착수 후 취소가 어려울 수 있습니다.</div>
         </details>
         <details>
-          <summary>해외 배송도 되나요?</summary>
-          <div class="a">해외 배송은 작품 크기와 국가에 따라 운임이 달라 별도로 안내드립니다. 영어 문의는 <a href="mailto:info@linsk.co.kr">info@linsk.co.kr</a>로 보내주세요.</div>
+          <summary data-en="Do you ship internationally?">해외 배송도 되나요?</summary>
+          <div class="a" data-en-html="International shipping is quoted separately because the rate depends on the size of the work and the destination country. Write to us in English at <a href=&quot;mailto:info@linsk.co.kr&quot;>info@linsk.co.kr</a>.">해외 배송은 작품 크기와 국가에 따라 운임이 달라 별도로 안내드립니다. 영어 문의는 <a href="mailto:info@linsk.co.kr">info@linsk.co.kr</a>로 보내주세요.</div>
         </details>
       </div>
     </div>
@@ -2486,35 +2503,35 @@ input.err,select.err,textarea.err{border-color:var(--pink);background:var(--pink
       <div class="ft-brand">
         <b>LOVE BLOSSUM GALLERY</b>
         <span>BY LALA NAM · LINSK BOOKS</span>
-        <p>부산에서 그려지고, 부산에서 포장되어, 당신의 벽으로 갑니다. Painted in Busan, packed in Busan, sent to your wall.</p>
+        <p data-en="Painted in Busan, packed in Busan, sent to your wall.">부산에서 그려지고, 부산에서 포장되어, 당신의 벽으로 갑니다. Painted in Busan, packed in Busan, sent to your wall.</p>
       </div>
       <div>
-        <h4>둘러보기</h4>
+        <h4 data-en="Explore">둘러보기</h4>
         <ul>
-          <li><a href="#order">작품 주문</a></li>
-          <li><a href="#collection">작품 32점</a></li>
-          <li><a href="#goods">굿즈·책</a></li>
-          <li><a href="#b2b">콜라보·팝업</a></li>
-          <li><a href="/track-record/">작가 이력 · CV</a></li>
+          <li><a href="#order" data-en="Order a work">작품 주문</a></li>
+          <li><a href="#collection" data-en="32 works">작품 32점</a></li>
+          <li><a href="#goods" data-en="Goods &amp; books">굿즈·책</a></li>
+          <li><a href="#b2b" data-en="Collaborations">콜라보·팝업</a></li>
+          <li><a href="/track-record/" data-en="Artist CV">작가 이력 · CV</a></li>
         </ul>
       </div>
       <div>
-        <h4>문의</h4>
+        <h4 data-en="Contact">문의</h4>
         <ul>
           <li><a href="mailto:info@linsk.co.kr">info@linsk.co.kr</a></li>
           <li><a href="tel:+821042184886">010-4218-4886</a></li>
-          <li><a href="https://linsk.channel.io" target="_blank" rel="noopener">채널톡 상담</a></li>
-          <li><a href="https://smartstore.naver.com/loveblossum" target="_blank" rel="noopener">스마트스토어</a></li>
-          <li><a href="https://marpple.shop/kr/lalaprincess" target="_blank" rel="noopener">마플샵 라라프린세스</a></li>
+          <li><a href="https://linsk.channel.io" target="_blank" rel="noopener" data-en="Channel Talk">채널톡 상담</a></li>
+          <li><a href="https://smartstore.naver.com/loveblossum" target="_blank" rel="noopener" data-en="Naver Smart Store">스마트스토어</a></li>
+          <li><a href="https://marpple.shop/kr/lalaprincess" target="_blank" rel="noopener" data-en="MARPPLE Shop Lala Princess">마플샵 라라프린세스</a></li>
         </ul>
       </div>
     </div>
-    <p class="ft-biz">
+    <p class="ft-biz" data-en-html="<b>LINSK Co., Ltd. · LINSK Books</b> · CEO Jihye Nam · Business registration no. 195-88-03676 · 5F 502, 116 Dongcheon-ro, Busanjin-gu, Busan, Korea · info@linsk.co.kr · 010-4218-4886">
       <b>(주)린스크 · 린스크북스</b> · 대표 남지혜 · 사업자등록번호 195-88-03676 · 부산광역시 부산진구 동천로 116, 5층 502호 · info@linsk.co.kr · 010-4218-4886
     </p>
     <div class="ft-bot">
-      <span>© <span id="year">2026</span> LINSK Co., Ltd. · LOVE BLOSSUM GALLERY · Jihye Nam. All rights reserved. 무단 전재·재배포·AI 학습 및 상업적 무단 도용 금지 · <a href="/rights/">Copyright &amp; IP Policy</a></span>
-      <span>작품 이미지는 무단 복제·배포·AI 학습에 쓸 수 없습니다.</span>
+      <span><span data-en="©">©</span> <span id="year">2026</span> <span data-en-html="LINSK Co., Ltd. · LOVE BLOSSUM GALLERY · Jihye Nam. All rights reserved. Reproduction, redistribution, AI training and unauthorised commercial use are prohibited · <a href=&quot;/rights/&quot;>Copyright &amp; IP Policy</a>">LINSK Co., Ltd. · LOVE BLOSSUM GALLERY · Jihye Nam. All rights reserved. 무단 전재·재배포·AI 학습 및 상업적 무단 도용 금지 · <a href="/rights/">Copyright &amp; IP Policy</a></span></span>
+      <span data-en="Artwork images may not be copied, redistributed or used for AI training.">작품 이미지는 무단 복제·배포·AI 학습에 쓸 수 없습니다.</span>
     </div>
   </div>
 </footer>
@@ -2522,7 +2539,7 @@ input.err,select.err,textarea.err{border-color:var(--pink);background:var(--pink
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <noscript>
   <div class="wrap" style="padding:20px 0;font-size:13.5px;color:#6B7280">
-    주문 계산기는 자바스크립트가 필요합니다. 작품과 가격은 위 목록에서 확인하실 수 있고, 주문은 info@linsk.co.kr · 010-4218-4886 · 채널톡(linsk.channel.io)으로 받습니다.
+    <span data-en="The order calculator needs JavaScript. Works and prices are listed above; orders are taken at info@linsk.co.kr · 010-4218-4886 · Channel Talk (linsk.channel.io).">주문 계산기는 자바스크립트가 필요합니다. 작품과 가격은 위 목록에서 확인하실 수 있고, 주문은 info@linsk.co.kr · 010-4218-4886 · 채널톡(linsk.channel.io)으로 받습니다.</span>
   </div>
 </noscript>
 
@@ -2538,8 +2555,53 @@ input.err,select.err,textarea.err{border-color:var(--pink);background:var(--pink
   var TEL = '010-4218-4886';
   var CHANNEL = 'https://linsk.channel.io';
 
+  /* ── 언어 · KO / EN ─────────────────── */
+  var LANG_KEY = 'lb-gallery-lang';
+  var KO_TITLE = document.title;
+  var mdEl = document.querySelector('meta[name="description"]');
+  var KO_DESC = mdEl ? mdEl.getAttribute('content') : '';
+  var EN_TITLE = 'LOVE BLOSSUM GALLERY — LaLa Nam: Original Paintings, Art Prints, Goods & Illustrated Essay | Busan';
+  var EN_DESC = 'The atelier of LaLa Nam (Jihye Nam), a painter and illustrator in Busan. 32 paintings from the illustrated essay “Believing in the Flower Blooming Inside Me” as 1/1 originals, A3 canvas editions and fine art prints, with Princess Lala goods, coloring books and collaborations with brands, department stores and hotels. The price estimate and order summary build right on the page.';
+
+  var LANG = (function () {
+    var q = '';
+    try { q = (new URLSearchParams(location.search).get('lang') || '').toLowerCase(); } catch (e) {}
+    if (q === 'en' || q === 'ko') return q;
+    try { var s = localStorage.getItem(LANG_KEY); if (s === 'en' || s === 'ko') return s; } catch (e) {}
+    return 'ko';
+  })();
+  function isEN() { return LANG === 'en'; }
+  function t(ko, en) { return isEN() ? en : ko; }
+
+  var I18N = [];
+  Array.prototype.forEach.call(document.querySelectorAll('[data-en],[data-en-html],[data-en-ph],[data-en-aria],[data-en-alt]'), function (el) {
+    var item = { el: el, html: el.innerHTML, ph: el.getAttribute('placeholder'), aria: el.getAttribute('aria-label'), alt: el.getAttribute('alt') };
+    I18N.push(item);
+  });
+
+  function applyLang(lang) {
+    LANG = (lang === 'en') ? 'en' : 'ko';
+    var en = isEN();
+    document.documentElement.lang = en ? 'en' : 'ko';
+    document.documentElement.setAttribute('data-lang', LANG);
+    I18N.forEach(function (it) {
+      var el = it.el;
+      var html = en ? (el.getAttribute('data-en-html') || el.getAttribute('data-en')) : (el.getAttribute('data-en') || el.getAttribute('data-en-html'));
+      if (html !== null) el.innerHTML = en ? html : it.html;
+      if (it.ph !== null) el.setAttribute('placeholder', en ? (el.getAttribute('data-en-ph') || it.ph) : it.ph);
+      if (it.aria !== null) el.setAttribute('aria-label', en ? (el.getAttribute('data-en-aria') || it.aria) : it.aria);
+      if (it.alt !== null) el.setAttribute('alt', en ? (el.getAttribute('data-en-alt') || it.alt) : it.alt);
+    });
+    document.title = en ? EN_TITLE : KO_TITLE;
+    if (mdEl) mdEl.setAttribute('content', en ? EN_DESC : KO_DESC);
+    Array.prototype.forEach.call(document.querySelectorAll('[data-lang-btn]'), function (b) {
+      b.setAttribute('aria-pressed', String(b.getAttribute('data-lang-btn') === LANG));
+    });
+  }
+
   var nf = new Intl.NumberFormat('ko-KR');
-  var won = function (n) { return nf.format(n) + '원'; };
+  var nfEN = new Intl.NumberFormat('en-US');
+  var won = function (n) { return isEN() ? '₩' + nfEN.format(n) : nf.format(n) + '원'; };
   var $ = function (id) { return document.getElementById(id); };
   var byWork = {};
   WORKS.forEach(function (w) { byWork[w.no] = w; });
@@ -2547,11 +2609,53 @@ input.err,select.err,textarea.err{border-color:var(--pink);background:var(--pink
   GOODS.forEach(function (g) { byGoods[g.id] = g; });
 
   var FORMAT_LABEL = {
-    original: { name: '원화 Original', sub: '1/1 · 액자 포함 · 친필 서명' },
-    canvas: { name: '캔버스 에디션', sub: 'A3 · 원목 액자 + 매트보드' },
-    fineart: { name: '파인아트 프린트', sub: 'A3 지클리 · 액자 미포함' }
+    original: { ko: '원화 Original', en: 'Original' },
+    canvas: { ko: '캔버스 에디션', en: 'Canvas edition' },
+    fineart: { ko: '파인아트 프린트', en: 'Fine art print' }
   };
+  function FORMAT(k) {
+    var f = FORMAT_LABEL[k] || FORMAT_LABEL.fineart;
+    return isEN() ? f.en : f.ko;
+  }
+  var GOODS_EN = {
+    'poster-a3': ['Princess Lala art poster (A3)', 'Printstar · A3'],
+    'canvas-a4': ['Still Blooming canvas frame (A4)', 'Portrait · cover painting'],
+    'canvas-a3': ['Still Blooming canvas frame (A3)', 'Portrait · cover painting'],
+    'canvas-13': ['Still Blooming canvas frame (13×13)', 'Square · mini'],
+    tee: ['Princess Lala T-shirt', 'Printstar 17s · 5 colours'],
+    sweat: ['Princess Lala sweatshirt', 'Printstar light · 7 colours'],
+    hood: ['Princess Lala hooded zip-up', 'Interlock oversize · 4 colours'],
+    bag: ['Princess Lala crossbody bag', 'Canvas · cream'],
+    pouch: ['Princess Lala cotton pouch', 'Cotton · cream'],
+    keyring: ['Princess Lala plush keyring', '13 cm plush'],
+    buds: ['Princess Lala AirPods case', 'Hard case'],
+    case: ['Princess Lala art phone case', 'Hard case · matte'],
+    cb1: ['Princess Lala’s Everyday Coloring Book', '28 designs · digital PDF'],
+    cb2: ['Princess Lala’s World Travel Coloring Book', '28 designs · digital PDF'],
+    cb3: ['Princess Lala’s Flower Garden Coloring Book', '28 designs · digital PDF'],
+    cbset: ['Coloring book set of 3', 'Everyday + World Travel + Flower Garden · 84 designs'],
+    ebookset: ['E-book + coloring book set', 'Believing in the Flower Blooming Inside Me · PDF'],
+    book: ['Believing in the Flower Blooming Inside Me (paper book)', 'Illustrated essay by Jihye Nam']
+  };
+  var SIZE_EN = {
+    '기종 선택': 'Choose model', 'PDF 30쪽': 'PDF, 30 pages', 'PDF 3종': '3 PDFs', 'PDF 2종': '2 PDFs',
+    '종이책 1권': 'One paper book'
+  };
+  function goodsName(g) { var e = GOODS_EN[g.id]; return (isEN() && e) ? e[0] : g.name; }
+  function goodsSub(g) { var e = GOODS_EN[g.id]; return (isEN() && e) ? e[1] : g.sub; }
+  function sizeLabel(v) { return isEN() ? (SIZE_EN[v] || v) : v; }
+  function shipText(code) {
+    if (code === '무료배송') return t('무료배송', 'Free shipping');
+    if (code === '별도') return t('별도', 'Separate quote');
+    if (code === '판매처 정책') return t('판매처 정책', 'Per seller policy');
+    if (code === '배송없음') return t('배송없음', 'No shipping (digital)');
+    return code || '';
+  }
   var SIZE_TEXT = { '10호F': '10호F · 액자 포함', '20호F': '20호F · 액자 포함' };
+  function origSizeLabel(v) {
+    if (!v) return '';
+    return isEN() ? (v + ' · framed') : (SIZE_TEXT[v] || v);
+  }
 
   /* ── 토스트 ─────────────────────────── */
   var toastEl = $('toast'), toastTimer = null;
@@ -2650,60 +2754,63 @@ input.err,select.err,textarea.err{border-color:var(--pink);background:var(--pink
       if (k === 'goods') {
         box.classList.remove('off');
         input.disabled = false;
-        priceEl.textContent = won(GOODS[0].price) + '부터';
+        priceEl.textContent = won(GOODS[0].price) + t('부터', ' and up');
       } else if (isGoods) {
         box.classList.remove('off');
         input.disabled = false;
-        priceEl.textContent = w && w[k] ? won(w[k].price) : '판매 없음';
+        priceEl.textContent = w && w[k] ? won(w[k].price) : t('판매 없음', 'Not available');
       } else {
         var has = !!(w && w[k]);
         box.classList.toggle('off', !has);
         input.disabled = !has;
-        priceEl.textContent = has ? won(w[k].price) : '판매 없음';
+        priceEl.textContent = has ? won(w[k].price) : t('판매 없음', 'Not available');
       }
       box.classList.toggle('on', k === S.fmt);
     });
 
     // 요약 : 작품/굿즈 정보
-    var title, sub, fmtName, sizeText, ship;
+    var title, sub, fmtName, szText;
     if (isGoods) {
       var g = currentGoods();
-      title = g.name; sub = g.sub; fmtName = '굿즈 · 책'; sizeText = g.size; ship = g.ship;
+      title = goodsName(g); sub = goodsSub(g); fmtName = t('굿즈 · 책', 'Goods · books'); szText = sizeLabel(g.size);
       el.thumb.src = g.img || '';
-      el.thumb.alt = g.name;
+      el.thumb.alt = goodsName(g);
       el.sumThumb.src = g.img || '';
-      el.sumThumb.alt = g.name;
+      el.sumThumb.alt = goodsName(g);
     } else {
-      var f = FORMAT_LABEL[S.fmt] || FORMAT_LABEL.fineart;
-      title = '〈' + w.kr + '〉'; sub = w.en + ' · p.' + w.page;
-      fmtName = f.name;
+      title = isEN() ? w.en : ('〈' + w.kr + '〉');
+      sub = (isEN() ? w.kr : w.en) + ' · p.' + w.page;
+      fmtName = FORMAT(S.fmt);
       if (S.size === 'large') {
-        sizeText = '대형 제작 · 별도 견적';
+        szText = t('대형 제작 · 별도 견적', 'Large format · quoted separately');
       } else if (S.fmt === 'original') {
-        sizeText = SIZE_TEXT[w.original.size] || w.original.size;
+        szText = origSizeLabel(w.original.size);
       } else {
-        sizeText = 'A3 · 29.7 × 42 cm';
+        szText = 'A3 · 29.7 × 42 cm';
       }
       el.thumb.src = 'art/p' + pad(w.page) + '-520.webp';
-      el.thumb.alt = w.kr;
+      el.thumb.alt = isEN() ? w.en : w.kr;
       el.sumThumb.src = 'art/p' + pad(w.page) + '-520.webp';
-      el.sumThumb.alt = w.kr;
+      el.sumThumb.alt = isEN() ? w.en : w.kr;
     }
     el.sumTitle.textContent = title;
     el.sumSub.textContent = sub;
     el.sumFormat.textContent = fmtName;
-    el.sumSize.textContent = sizeText;
-    el.sumQty.textContent = S.qty + (isGoods ? '개' : '점');
+    el.sumSize.textContent = szText;
+    el.sumMode.textContent = t('아틀리에', 'Atelier');
+    el.sumQty.textContent = isEN() ? (S.qty === 1 ? '1 item' : S.qty + ' items') : S.qty + (isGoods ? '개' : '점');
 
     var q = quoteLine();
     if (q.est) {
-      el.sumTotal.textContent = '별도 견적';
-      el.sumNote.textContent = '대형 제작은 공간·수량에 맞춰 견적을 냅니다. 등록 규격 기준 ' + (unitPrice() ? won(unitPrice()) : '—') + '부터입니다.';
-      el.sumShip.textContent = '별도';
+      el.sumTotal.textContent = t('별도 견적', 'Separate quote');
+      el.sumNote.textContent = t('대형 제작은 공간·수량에 맞춰 견적을 냅니다. 등록 규격 기준 ' + (unitPrice() ? won(unitPrice()) : '—') + '부터입니다.',
+        'Large formats are quoted to your space and quantity. The standard size starts at ' + (unitPrice() ? won(unitPrice()) : '—') + '.');
+      el.sumShip.textContent = shipText('별도');
     } else {
       el.sumTotal.textContent = q.total ? won(q.total) : '—';
-      el.sumNote.textContent = '표시 금액은 판매처 등록가(VAT 포함) 기준입니다. 명판 각인·대형 제작·대량 주문은 별도 견적입니다.';
-      el.sumShip.textContent = q.ship;
+      el.sumNote.textContent = t('표시 금액은 판매처 등록가(VAT 포함) 기준입니다. 명판 각인·대형 제작·대량 주문은 별도 견적입니다.',
+        'Prices follow the listed price at each seller, VAT included. Plaque engraving, large formats and bulk orders are quoted separately.');
+      el.sumShip.textContent = shipText(q.ship);
     }
 
     // 카드 문구
@@ -2716,20 +2823,21 @@ input.err,select.err,textarea.err{border-color:var(--pink);background:var(--pink
     if (isGoods) {
       var gg = currentGoods();
       el.btnStore.href = gg.url;
-      el.btnStore.textContent = gg.store === 'marpple' ? '마플샵에서 구매' : '스마트스토어에서 구매';
+      el.btnStore.textContent = gg.store === 'marpple' ? t('마플샵에서 구매', 'Buy on MARPPLE Shop') : t('스마트스토어에서 구매', 'Buy on Smart Store');
     } else {
       el.btnStore.href = 'https://smartstore.naver.com/loveblossum/products/' + w[S.fmt].pid;
-      el.btnStore.textContent = '스마트스토어에서 구매';
+      el.btnStore.textContent = t('스마트스토어에서 구매', 'Buy on Smart Store');
     }
 
     // 포맷 안내
-    var avail = isGoods ? [] : workFormats(w).map(function (k) { return FORMAT_LABEL[k].name; });
+    var avail = isGoods ? [] : workFormats(w).map(FORMAT);
     if (isGoods) {
-      el.fmtHint.textContent = '굿즈·책을 고르면 아래에서 상품을 선택합니다. 마플샵은 바로 결제, 스마트스토어는 PDF로 받습니다.';
+      el.fmtHint.textContent = t('굿즈·책을 고르면 아래에서 상품을 선택합니다. 마플샵은 바로 결제, 스마트스토어는 PDF로 받습니다.',
+        'Choose goods or books and pick the item below. MARPPLE Shop takes payment at once; Smart Store items arrive as PDFs.');
     } else if (avail.length === 1) {
-      el.fmtHint.textContent = '주문 가능한 포맷: ' + avail[0];
+      el.fmtHint.textContent = t('주문 가능한 포맷: ', 'Available formats: ') + avail[0];
     } else {
-      el.fmtHint.textContent = '주문 가능한 포맷: ' + avail.join(' · ');
+      el.fmtHint.textContent = t('주문 가능한 포맷: ', 'Available formats: ') + avail.join(' · ');
     }
 
     el.btnMail.href = 'mailto:' + MAIL + '?subject=' + encodeURIComponent(mailSubject(isGoods, w)) + '&body=' + encodeURIComponent(personalBrief(isGoods, w));
@@ -2738,37 +2846,42 @@ input.err,select.err,textarea.err{border-color:var(--pink);background:var(--pink
   function pad(p) { return ('00' + p).slice(-3); }
 
   function mailSubject(isGoods, w) {
-    if (isGoods) return '[러브블러썸] 굿즈 주문 문의 — ' + currentGoods().name;
-    return '[러브블러썸] 작품 주문 문의 — ' + w.kr + ' / ' + FORMAT_LABEL[S.fmt].name;
+    if (isGoods) return t('[러브블러썸] 굿즈 주문 문의 — ', '[LOVE BLOSSUM] Goods order — ') + goodsName(currentGoods());
+    if (isEN()) return '[LOVE BLOSSUM] Artwork order — ' + w.en + ' / ' + FORMAT(S.fmt);
+    return '[러브블러썸] 작품 주문 문의 — ' + w.kr + ' / ' + FORMAT(S.fmt);
   }
 
   /* ── 주문서 텍스트 ──────────────────── */
   function personalBrief(isGoods, w) {
-    var lines = ['[러브블러썸 갤러리 맞춤 주문]', ''];
+    var en = isEN();
+    var lines = [en ? '[LOVE BLOSSUM GALLERY — order]' : '[러브블러썸 갤러리 맞춤 주문]', ''];
     var q = quoteLine();
     if (isGoods) {
       var g = currentGoods();
-      lines.push('상품: ' + g.name);
-      lines.push('구분: ' + g.sub + ' · ' + (g.store === 'marpple' ? '마플샵 라라프린세스' : '스마트스토어'));
-      lines.push('수량: ' + S.qty + '개');
-      lines.push('예상 금액: ' + won(g.price * S.qty) + ' (' + g.ship + ')');
-      lines.push('구매 링크: ' + g.url);
+      lines.push((en ? 'Item: ' : '상품: ') + goodsName(g));
+      lines.push((en ? 'Type: ' : '구분: ') + goodsSub(g) + ' · ' + (g.store === 'marpple' ? (en ? 'MARPPLE Shop Lala Princess' : '마플샵 라라프린세스') : (en ? 'Naver Smart Store' : '스마트스토어')));
+      lines.push((en ? 'Quantity: ' : '수량: ') + S.qty + (en ? (S.qty === 1 ? ' item' : ' items') : '개'));
+      lines.push((en ? 'Estimated price: ' : '예상 금액: ') + won(g.price * S.qty) + ' (' + shipText(g.ship) + ')');
+      lines.push((en ? 'Link: ' : '구매 링크: ') + g.url);
     } else {
-      var f = FORMAT_LABEL[S.fmt];
-      lines.push('작품: 〈' + w.kr + '〉 (' + w.en + ')');
-      lines.push('출처: 《내 안에 피어나는 꽃을 믿어》 p.' + w.page);
-      lines.push('포맷: ' + f.name + ' · ' + f.sub);
-      lines.push('사이즈: ' + (S.size === 'large' ? '대형 제작 (별도 견적)' : (S.fmt === 'original' ? (SIZE_TEXT[w.original.size] || w.original.size) : 'A3 (29.7 × 42 cm)')));
-      lines.push('수량: ' + S.qty + '점');
-      var shipTxt = q.ship === '무료배송' ? '무료' : q.ship;
-      lines.push('예상 금액: ' + (q.est ? '별도 견적 (등록 규격 ' + won(unitPrice()) + ')' : won(q.total)) + (q.est ? '' : ' (배송비 ' + shipTxt + ', VAT 포함)'));
-      lines.push('상품 링크: https://smartstore.naver.com/loveblossum/products/' + w[S.fmt].pid);
+      lines.push((en ? 'Work: ' : '작품: ') + (en ? w.en + ' (' + w.kr + ')' : '〈' + w.kr + '〉 (' + w.en + ')'));
+      lines.push((en ? 'From the book: ' : '출처: ') + t('《내 안에 피어나는 꽃을 믿어》', 'Believing in the Flower Blooming Inside Me') + ' p.' + w.page);
+      lines.push((en ? 'Format: ' : '포맷: ') + FORMAT(S.fmt));
+      lines.push((en ? 'Size: ' : '사이즈: ') + (S.size === 'large' ? t('대형 제작 (별도 견적)', 'Large format (quoted separately)') : (S.fmt === 'original' ? origSizeLabel(w.original.size) : 'A3 (29.7 × 42 cm)')));
+      lines.push((en ? 'Quantity: ' : '수량: ') + S.qty + (en ? (S.qty === 1 ? ' piece' : ' pieces') : '점'));
+      var shipTxt = q.ship === '무료배송' ? (en ? 'free' : '무료') : shipText(q.ship);
+      lines.push((en ? 'Estimated total: ' : '예상 금액: ') + (q.est
+        ? ((en ? 'Quoted separately (standard size ' : '별도 견적 (등록 규격 ') + won(unitPrice()) + ')')
+        : (won(q.total) + (en ? ' (shipping ' + shipTxt + ', VAT included)' : ' (배송비 ' + shipTxt + ', VAT 포함)'))));
+      lines.push((en ? 'Product link: ' : '상품 링크: ') + 'https://smartstore.naver.com/loveblossum/products/' + w[S.fmt].pid);
     }
     var msg = (el.msg.value || '').trim();
-    if (msg) lines.push('카드 문구: “' + msg + '”');
+    if (msg) lines.push((en ? 'Card message: ' : '카드 문구: ') + '“' + msg + '”');
     lines.push('');
-    lines.push('※ 등록 판매가 기준 예상 금액입니다. 명판 각인·대형 제작·대량 주문은 별도 견적으로 안내드립니다.');
-    lines.push('문의: ' + MAIL + ' / ' + TEL);
+    lines.push(en
+      ? 'Note: an estimate based on listed prices. Plaque engraving, large formats and bulk orders are quoted separately.'
+      : '※ 등록 판매가 기준 예상 금액입니다. 명판 각인·대형 제작·대량 주문은 별도 견적으로 안내드립니다.');
+    lines.push((en ? 'Contact: ' : '문의: ') + MAIL + ' / ' + TEL);
     return lines.join('\n');
   }
 
@@ -2827,13 +2940,15 @@ input.err,select.err,textarea.err{border-color:var(--pink);background:var(--pink
 
   el.btnCopy.addEventListener('click', function () {
     copyText(currentBrief()).then(function (ok) {
-      toast(ok ? '주문 요약을 복사했어요. 채널톡·메일에 붙여넣어 주세요.' : '복사가 막혔어요. 요약을 길게 눌러 선택해 주세요.');
+      toast(ok ? t('주문 요약을 복사했어요. 채널톡·메일에 붙여넣어 주세요.', 'Order summary copied. Paste it into Channel Talk or an email.')
+               : t('복사가 막혔어요. 요약을 길게 눌러 선택해 주세요.', 'Copying was blocked. Press and hold the summary to select it.'));
     });
   });
 
   el.btnTalk.addEventListener('click', function () {
     copyText(currentBrief()).then(function (ok) {
-      toast(ok ? '주문 요약을 복사했어요. 채널톡에 붙여넣어 주세요.' : '채널톡에서 주문 내용을 알려주세요.');
+      toast(ok ? t('주문 요약을 복사했어요. 채널톡에 붙여넣어 주세요.', 'Order summary copied. Paste it in Channel Talk.')
+               : t('채널톡에서 주문 내용을 알려주세요.', 'Tell us your order in Channel Talk.'));
     });
   });
 
@@ -2857,7 +2972,7 @@ input.err,select.err,textarea.err{border-color:var(--pink);background:var(--pink
       var o = document.getElementById('order');
       if (o) o.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
-    if (opts.toast !== false) toast('〈' + w.kr + '〉을(를) 주문서에 담았어요.');
+    if (opts.toast !== false) toast(t('〈' + w.kr + '〉을(를) 주문서에 담았어요.', '“' + w.en + '” is now in your order form.'));
   }
 
   /* ── 첫 방문 인기 Top 3 ─────────────── */
@@ -2923,6 +3038,15 @@ input.err,select.err,textarea.err{border-color:var(--pink);background:var(--pink
     var chips = document.querySelectorAll('.filters .chip');
     var note = $('gridNote');
     var NOTE = '표시 금액은 스마트스토어 등록 판매가입니다. 원화는 1/1 작품으로, 이미 소장된 작품은 캔버스 에디션으로 만나보실 수 있습니다.';
+    var NOTE_EN = 'Prices shown are the listed Smart Store prices. Originals are 1/1 works; paintings already in a collection can be enjoyed as canvas editions.';
+    var curShown = null;
+
+    function updateNote() {
+      var base = isEN() ? NOTE_EN : NOTE;
+      if (curShown === null) { note.textContent = base; return; }
+      note.textContent = (isEN() ? curShown + ' works shown. ' : curShown + '점을 보여드립니다. ') + base;
+    }
+    window.__lbUpdateNote = updateNote;
 
     chips.forEach(function (chip) {
       chip.addEventListener('click', function () {
@@ -2934,7 +3058,8 @@ input.err,select.err,textarea.err{border-color:var(--pink);background:var(--pink
           card.hidden = !on;
           if (on) shown++;
         });
-        note.textContent = shown + '점을 보여드립니다. ' + NOTE;
+        curShown = shown;
+        updateNote();
       });
     });
 
@@ -2945,6 +3070,8 @@ input.err,select.err,textarea.err{border-color:var(--pink);background:var(--pink
       if (!byWork[no]) return;
       pickWork(no);
     });
+
+    updateNote();
   })();
 
   /* ── B2B 견적서 ─────────────────────── */
@@ -2957,67 +3084,83 @@ input.err,select.err,textarea.err{border-color:var(--pink);background:var(--pink
     var out = $('brief'), err = $('bErr');
     var bCopy = $('bCopy'), bMail = $('bMail'), bTalk = $('bTalk'), bRef = $('bRef');
 
+    function selText(sel) {
+      var o = sel.options[sel.selectedIndex];
+      return o ? (o.textContent || '').replace(/\s+/g, ' ').trim() : '';
+    }
+
     function unit() {
       var no = parseInt(f.work.value, 10);
       var w = byWork[no];
       if (w) {
-        if (w.canvas) return { price: w.canvas.price, label: '캔버스 에디션', work: w };
-        if (w.fineart) return { price: w.fineart.price, label: '파인아트 프린트', work: w };
-        if (w.original) return { price: w.original.price, label: '원화', work: w };
+        if (w.canvas) return { price: w.canvas.price, label: t('캔버스 에디션', 'Canvas edition'), work: w };
+        if (w.fineart) return { price: w.fineart.price, label: t('파인아트 프린트', 'Fine art print'), work: w };
+        if (w.original) return { price: w.original.price, label: t('원화', 'Original'), work: w };
       }
-      return { price: 250000, label: '캔버스 에디션 기준', work: null };
+      return { price: 250000, label: t('캔버스 에디션 기준', 'Based on a canvas edition'), work: null };
     }
 
     function build() {
+      var en = isEN();
       var qty = Math.max(1, parseInt(f.qty.value, 10) || 1);
       var u = unit();
       var total = u.price * qty;
       var supply = Math.round(total / 1.1);
       var vat = total - supply;
-      var workLabel = u.work ? '〈' + u.work.kr + '〉 (p.' + u.work.page + ')' : '작품 선정 도와주세요';
+      var workLabel = u.work ? ((en ? u.work.en : '〈' + u.work.kr + '〉') + ' (p.' + u.work.page + ')') : t('작품 선정 도와주세요', 'Please help me choose a work');
+      var purpose = selText(f.purpose);
+      var budget = selText(f.budget);
 
       bRef.textContent = won(total);
       var L = [];
-      L.push('[러브블러썸 갤러리 · 콜라보 견적 요청]');
+      L.push(en ? '[LOVE BLOSSUM GALLERY · collaboration quote request]' : '[러브블러썸 갤러리 · 콜라보 견적 요청]');
       L.push('');
-      L.push('브랜드·회사: ' + (f.company.value.trim() || '—'));
-      L.push('담당자: ' + (f.name.value.trim() || '—'));
-      L.push('연락처: ' + (f.phone.value.trim() || '—'));
-      if (f.email.value.trim()) L.push('이메일: ' + f.email.value.trim());
+      L.push((en ? 'Brand / company: ' : '브랜드·회사: ') + (f.company.value.trim() || '—'));
+      L.push((en ? 'Contact: ' : '담당자: ') + (f.name.value.trim() || '—'));
+      L.push((en ? 'Phone: ' : '연락처: ') + (f.phone.value.trim() || '—'));
+      if (f.email.value.trim()) L.push((en ? 'Email: ' : '이메일: ') + f.email.value.trim());
       var vipSet = f.purpose.value.indexOf('기프트 세트') > -1;
-      L.push('용도: ' + f.purpose.value);
-      if (vipSet) L.push('구성: 아트 작품 1점 + 《내 안에 피어나는 꽃을 믿어》 1권 + 라라 공주 컬러링북 1권 + 굿즈 1~2종 (카드 문구 동봉)');
-      L.push('희망 작품: ' + workLabel);
-      L.push('수량: ' + qty + '점');
-      L.push('예산: ' + f.budget.value);
+      L.push((en ? 'Purpose: ' : '용도: ') + purpose);
+      if (vipSet) L.push(en
+        ? 'Contents: 1 artwork + 1 illustrated essay + 1 Princess Lala coloring book + 1–2 goods (card message included)'
+        : '구성: 아트 작품 1점 + 《내 안에 피어나는 꽃을 믿어》 1권 + 라라 공주 컬러링북 1권 + 굿즈 1~2종 (카드 문구 동봉)');
+      L.push((en ? 'Preferred work: ' : '희망 작품: ') + workLabel);
+      L.push((en ? 'Quantity: ' : '수량: ') + qty + (en ? ' pcs' : '점'));
+      L.push((en ? 'Budget: ' : '예산: ') + (budget || '—'));
       var due = f.due.value;
       if (/^\d{4}-\d{2}-\d{2}$/.test(due)) {
         var dy = parseInt(due.slice(0, 4), 10);
-        L.push('희망 납기: ' + ((dy >= 2020 && dy <= 2100) ? due : '(연도 확인 필요)'));
+        L.push((en ? 'Preferred delivery: ' : '희망 납기: ') + ((dy >= 2020 && dy <= 2100) ? due : (en ? '(check the year)' : '(연도 확인 필요)')));
       } else if (due) {
-        L.push('희망 납기: (날짜 형식 확인 필요)');
+        L.push((en ? 'Preferred delivery: ' : '희망 납기: ') + (en ? '(check the date format)' : '(날짜 형식 확인 필요)'));
       }
-      if (f.memo.value.trim()) L.push('요청 사항: ' + f.memo.value.trim());
+      if (f.memo.value.trim()) L.push((en ? 'Notes: ' : '요청 사항: ') + f.memo.value.trim());
       L.push('');
-      L.push('참고 금액: ' + qty + ' × ' + won(u.price) + ' (' + u.label + (vipSet ? ' · 작품가 기준, 책·굿즈 별도' : '') + ') = ' + won(total) + ' (VAT 포함)');
-      L.push('  공급가액 ' + won(supply) + ' · 부가세 ' + won(vat));
-      if (vipSet) L.push('※ 기프트 세트는 위 작품가에 그림에세이·컬러링북·굿즈 단가를 더해 최종 견적을 안내합니다. (Still Blooming 치유 IP · 라라 공주 IP · 부산 로컬)');
-      L.push('※ 등록 판매가 기준 참고 산출입니다. 단체 물량·포장·각인 사양에 따라 견적이 조정됩니다.');
-      L.push('문의: ' + MAIL + ' / ' + TEL);
+      L.push((en ? 'Reference price: ' : '참고 금액: ') + qty + ' × ' + won(u.price) + ' (' + u.label + (vipSet ? (en ? ' · artwork price only, book and goods separate' : ' · 작품가 기준, 책·굿즈 별도') : '') + ') = ' + won(total) + (en ? ' (VAT included)' : ' (VAT 포함)'));
+      L.push(en
+        ? '  Supply price ' + won(supply) + ' · VAT ' + won(vat)
+        : '  공급가액 ' + won(supply) + ' · 부가세 ' + won(vat));
+      if (vipSet) L.push(en
+        ? 'Note: for the gift set, the illustrated essay, coloring book and goods are added to the artwork price to reach the final quote. (Still Blooming healing story · Princess Lala character · local Busan)'
+        : '※ 기프트 세트는 위 작품가에 그림에세이·컬러링북·굿즈 단가를 더해 최종 견적을 안내합니다. (Still Blooming 치유 IP · 라라 공주 IP · 부산 로컬)');
+      L.push(en
+        ? 'Note: a reference calculation based on listed prices. Quotes are adjusted for bulk volume, packing and engraving specification.'
+        : '※ 등록 판매가 기준 참고 산출입니다. 단체 물량·포장·각인 사양에 따라 견적이 조정됩니다.');
+      L.push((en ? 'Contact: ' : '문의: ') + MAIL + ' / ' + TEL);
       out.textContent = L.join('\n');
       return L.join('\n');
     }
 
     function validate() {
-      var need = [[f.company, '브랜드·회사명'], [f.name, '담당자'], [f.phone, '연락처']];
+      var need = [[f.company, 'Brand / company', '브랜드·회사명'], [f.name, 'Contact name', '담당자'], [f.phone, 'Phone', '연락처']];
       var missing = [];
       need.forEach(function (pair) {
         var ok = pair[0].value.trim().length > 0;
         pair[0].classList.toggle('err', !ok);
-        if (!ok) missing.push(pair[1]);
+        if (!ok) missing.push(isEN() ? pair[1] : pair[2]);
       });
       if (missing.length) {
-        err.textContent = missing.join(', ') + '을(를) 적어 주세요.';
+        err.textContent = isEN() ? ('Please fill in: ' + missing.join(', ') + '.') : (missing.join(', ') + '을(를) 적어 주세요.');
         need.forEach(function (pair) { if (!pair[0].value.trim()) pair[0].focus(); });
         return false;
       }
@@ -3031,21 +3174,23 @@ input.err,select.err,textarea.err{border-color:var(--pink);background:var(--pink
     });
 
     bCopy.addEventListener('click', function () {
-      if (!validate()) { toast('브랜드명·담당자·연락처를 먼저 적어 주세요.'); return; }
+      if (!validate()) { toast(t('브랜드명·담당자·연락처를 먼저 적어 주세요.', 'Please fill in the brand, contact and phone first.')); return; }
       copyText(build()).then(function (ok) {
-        toast(ok ? '콜라보 브리프를 복사했어요. 채널톡·메일에 붙여넣어 주세요.' : '복사가 막혔어요. 브리프를 길게 눌러 선택해 주세요.');
+        toast(ok ? t('콜라보 브리프를 복사했어요. 채널톡·메일에 붙여넣어 주세요.', 'Brief copied. Paste it into Channel Talk or an email.')
+                 : t('복사가 막혔어요. 브리프를 길게 눌러 선택해 주세요.', 'Copying was blocked. Press and hold the brief to select it.'));
       });
     });
 
     bMail.addEventListener('click', function (e) {
-      if (!validate()) { e.preventDefault(); toast('브랜드명·담당자·연락처를 먼저 적어 주세요.'); return; }
-      bMail.href = 'mailto:' + MAIL + '?subject=' + encodeURIComponent('[러브블러썸 콜라보] ' + (f.company.value.trim() || '브랜드') + ' 견적 요청 — ' + f.purpose.value) + '&body=' + encodeURIComponent(build());
+      if (!validate()) { e.preventDefault(); toast(t('브랜드명·담당자·연락처를 먼저 적어 주세요.', 'Please fill in the brand, contact and phone first.')); return; }
+      bMail.href = 'mailto:' + MAIL + '?subject=' + encodeURIComponent(t('[러브블러썸 콜라보] ', '[LOVE BLOSSUM collaboration] ') + (f.company.value.trim() || t('브랜드', 'Brand')) + t(' 견적 요청 — ', ' quote request — ') + selText(f.purpose)) + '&body=' + encodeURIComponent(build());
     });
 
     bTalk.addEventListener('click', function () {
-      if (!validate()) { toast('브랜드명·담당자·연락처를 먼저 적어 주세요.'); return; }
+      if (!validate()) { toast(t('브랜드명·담당자·연락처를 먼저 적어 주세요.', 'Please fill in the brand, contact and phone first.')); return; }
       copyText(build()).then(function (ok) {
-        toast(ok ? '브리프를 복사했어요. 채널톡에 붙여넣어 주세요.' : '채널톡에서 내용을 알려주세요.');
+        toast(ok ? t('브리프를 복사했어요. 채널톡에 붙여넣어 주세요.', 'Brief copied. Paste it in Channel Talk.')
+                 : t('채널톡에서 내용을 알려주세요.', 'Tell us the details in Channel Talk.'));
       });
     });
 
@@ -3054,7 +3199,7 @@ input.err,select.err,textarea.err{border-color:var(--pink);background:var(--pink
       vipBtn.addEventListener('click', function () {
         f.purpose.value = '아트 기프트 세트';
         build();
-        toast('아트 기프트 세트로 용도를 맞췄어요. 브랜드명·수량만 넣어 주세요.');
+        toast(t('아트 기프트 세트로 용도를 맞췄어요. 브랜드명·수량만 넣어 주세요.', 'Purpose set to an art gift set. Just add the brand and quantity.'));
         if (f.company) { try { f.company.focus({ preventScroll: true }); } catch (e) {} }
       });
     }
@@ -3064,12 +3209,13 @@ input.err,select.err,textarea.err{border-color:var(--pink);background:var(--pink
       popupBtn.addEventListener('click', function () {
         f.purpose.value = '호텔·리조트 시즌 콜라보';
         build();
-        toast('팝업 콜라보로 용도를 맞췄어요. 브랜드명·수량만 넣어 주세요.');
+        toast(t('팝업 콜라보로 용도를 맞췄어요. 브랜드명·수량만 넣어 주세요.', 'Purpose set to a pop-up collaboration. Just add the brand and quantity.'));
       });
     }
 
     // 기본값: 이번 달 말일을 희망 납기 안내로만 사용 (값은 비워 둠)
     build();
+    window.__lbBuildB2B = build;
   })();
 
   /* ── 메뉴 · 연도 ────────────────────── */
@@ -3088,7 +3234,95 @@ input.err,select.err,textarea.err{border-color:var(--pink);background:var(--pink
     if (y) y.textContent = String(new Date().getFullYear());
   })();
 
+  /* ── 언어 반영 : 카드 · 선택지 ─────── */
+  function rebuildWorkSelect(sel, withRecommend) {
+    if (!sel) return;
+    var cur = sel.value;
+    var html = withRecommend ? '<option value="0">' + t('작품 선정 도와주세요 (추천)', 'Help me choose (recommended)') + '</option>' : '';
+    WORKS.forEach(function (w) {
+      html += '<option value="' + w.no + '">p.' + w.page + ' · ' + (isEN() ? w.en : w.kr) + '</option>';
+    });
+    sel.innerHTML = html;
+    if (cur !== '') sel.value = cur;
+  }
+
+  function rebuildGoodsSelect() {
+    var sel = el.goods;
+    if (!sel) return;
+    var cur = sel.value, g1 = '', g2 = '';
+    GOODS.forEach(function (g) {
+      var o = '<option value="' + g.id + '">' + goodsName(g) + ' · ' + won(g.price) + '</option>';
+      if (g.store === 'marpple') g1 += o; else g2 += o;
+    });
+    sel.innerHTML =
+      '<optgroup label="' + t('마플샵 라라프린세스 — 바로 결제', 'MARPPLE Shop Lala Princess — buy now') + '">' + g1 + '</optgroup>' +
+      '<optgroup label="' + t('스마트스토어 — 책·디지털', 'Smart Store — books &amp; digital') + '">' + g2 + '</optgroup>';
+    if (cur !== '') sel.value = cur;
+  }
+
+  function fillCards() {
+    Array.prototype.forEach.call(document.querySelectorAll('#grid .card'), function (card) {
+      var trigger = card.querySelector('[data-select]');
+      if (!trigger) return;
+      var no = parseInt(trigger.getAttribute('data-select'), 10);
+      var w = byWork[no];
+      if (!w) return;
+      var h3 = card.querySelector('.card-body h3');
+      var enEl = card.querySelector('.card-en');
+      var tags = card.querySelector('.card-tags');
+      var priceEl = card.querySelector('.card-price');
+      var buy = card.querySelector('.card-buy');
+      var media = card.querySelector('.card-media');
+      var img = card.querySelector('.card-media img');
+      if (h3) h3.textContent = isEN() ? w.en : w.kr;
+      if (enEl) enEl.textContent = (isEN() ? w.kr : w.en) + ' · p.' + w.page;
+      if (media) media.setAttribute('aria-label', isEN() ? ('Add “' + w.en + '” to the order form') : (w.kr + ' 주문서에 담기'));
+      if (img) img.setAttribute('alt', (isEN() ? w.en + ' — LaLa Nam' : w.kr + ' — 라라남') + ', p.' + w.page);
+      if (tags) {
+        var html = '';
+        if (w.original) html += '<span class="tag p">' + t('원화 ', 'Original ') + won(w.original.price) + '</span>';
+        if (w.canvas) html += '<span class="tag s">' + t('캔버스 ', 'Canvas ') + won(w.canvas.price) + '</span>';
+        if (w.fineart) html += '<span class="tag">' + t('파인아트 ', 'Fine art ') + won(w.fineart.price) + '</span>';
+        tags.innerHTML = html;
+      }
+      if (priceEl) {
+        var prices = [];
+        ['original', 'canvas', 'fineart'].forEach(function (k) { if (w[k]) prices.push(w[k].price); });
+        priceEl.innerHTML = '<small>' + t('최저', 'from') + '</small>' + won(Math.min.apply(null, prices));
+      }
+      if (buy) buy.textContent = t('주문서에 담기 →', 'Add to order →');
+    });
+  }
+
+  function syncDynamic() {
+    fillCards();
+    rebuildWorkSelect(el.work, false);
+    rebuildWorkSelect($('bWork'), true);
+    rebuildGoodsSelect();
+    if (window.__lbUpdateNote) window.__lbUpdateNote();
+    if (window.__lbBuildB2B) window.__lbBuildB2B();
+  }
+
+  /* ── 언어 전환 버튼 ─────────────────── */
+  Array.prototype.forEach.call(document.querySelectorAll('[data-lang-btn]'), function (b) {
+    b.addEventListener('click', function () {
+      var lang = b.getAttribute('data-lang-btn');
+      if (lang === LANG) return;
+      applyLang(lang);
+      try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
+      try {
+        var u = new URL(location.href);
+        if (lang === 'en') u.searchParams.set('lang', 'en'); else u.searchParams.delete('lang');
+        history.replaceState(null, '', u.href);
+      } catch (e) {}
+      syncDynamic();
+      render();
+    });
+  });
+
   /* ── 시작 ───────────────────────────── */
+  applyLang(LANG);
+  syncDynamic();
   el.work.value = String(S.work);
   el.goods.value = S.goods;
   var w0 = currentWork();
