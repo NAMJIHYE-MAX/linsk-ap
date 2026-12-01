@@ -11,14 +11,14 @@
 <meta name="robots" content="index,follow,max-image-preview:large,noai,noimageai">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-<meta name="description" content="라라남(남지혜)의 그림에세이 《내 안에 피어나는 꽃을 믿어》 수록 작품 32점. 원화 1/1, A3 캔버스 에디션, 파인아트 프린트, 라라 공주 굿즈를 개인 맞춤으로 주문하고, 기업·호텔 VIP 기프트·키즈 팝업·공간 작품은 세금계산서 발행으로 견적 받으세요. 예상 금액 계산기와 주문서가 바로 만들어집니다." />
+<meta name="description" content="라라남(남지혜)의 그림에세이 《내 안에 피어나는 꽃을 믿어》 수록 작품 32점. 원화 1/1, A3 캔버스 에디션, 파인아트 프린트, 라라 공주 굿즈를 개인 맞춤으로 주문하고, 기업·호텔은 아트 작품·굿즈에 책·컬러링북을 더한 VIP 기프트 세트, 키즈 팝업, 공간 작품을 세금계산서 발행으로 견적 받으세요. 예상 금액 계산기와 주문서가 바로 만들어집니다." />
 <meta name="author" content="남지혜 (Jihye Nam) · LaLa Nam" />
 <link rel="canonical" href="https://books.linsk.co.kr/gallery/">
 
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="LINSK Co., Ltd. · LOVE BLOSSUM GALLERY" />
 <meta property="og:title" content="러브블러썸 갤러리 — 내 이야기의 주인공을, 내 공간에 걸다" />
-<meta property="og:description" content="원화 1/1 · A3 캔버스 에디션 · 파인아트 프린트 · 라라 공주 굿즈. 개인 맞춤 주문 계산기와 기업·호텔 B2B 견적서를 한 페이지에서." />
+<meta property="og:description" content="원화 1/1 · A3 캔버스 에디션 · 파인아트 프린트 · 라라 공주 굿즈. 개인 맞춤 주문 계산기와, 아트 작품에 책·컬러링북을 더한 기업·호텔 VIP 기프트 세트 견적서를 한 페이지에서." />
 <meta property="og:url" content="https://books.linsk.co.kr/gallery/" />
 <meta property="og:image" content="https://books.linsk.co.kr/gallery/og.png" />
 <meta property="og:image:width" content="1200" />
@@ -1136,6 +1136,29 @@ input.err,select.err,textarea.err{border-color:var(--pink);background:var(--pink
 .brief-head span{color:var(--sky)}
 .brief pre{margin:0;padding:18px;color:#E8ECF2;font-family:'SFMono-Regular',ui-monospace,Menlo,Consolas,monospace;font-size:12px;line-height:1.75;white-space:pre-wrap;word-break:break-word;max-height:380px;overflow:auto}
 .brief-actions{display:grid;gap:9px;padding:16px 18px 18px;border-top:1px solid rgba(255,255,255,.12)}
+/* ── VIP 기프트 세트 ───────────────────── */
+.b2b-card.vip{
+  grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:30px;
+  border:1px solid var(--pink);background:linear-gradient(135deg,#FFF6FB 0%,#F3FBFE 100%);
+  padding:30px 30px 26px;
+}
+.b2b-card.vip:before{height:4px}
+.b2b-card.vip .no{font-size:11px;font-family:'Noto Sans KR',sans-serif;font-weight:700;letter-spacing:.2em;margin-bottom:8px}
+.b2b-card.vip h3{font-family:'Gowun Batang',serif;font-size:clamp(20px,2.1vw,26px);line-height:1.4;margin-bottom:10px}
+.b2b-card.vip p{font-size:13.5px;line-height:1.8}
+.b2b-card.vip ul{margin-top:14px;padding-left:0;list-style:none;display:grid;gap:7px}
+.b2b-card.vip ul li{position:relative;padding-left:14px;font-size:12.5px;color:var(--body);line-height:1.7}
+.b2b-card.vip ul li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--pink)}
+.b2b-card.vip ul li b{color:var(--ink);font-weight:700}
+.vip-cta{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-top:18px}
+.vip-cta span{font-size:11.5px;color:var(--muted)}
+.vip-points{display:grid;gap:12px;align-content:start;border-left:1px solid rgba(255,30,138,.22);padding-left:26px}
+.vip-points div{font-size:12px;line-height:1.75;color:var(--body)}
+.vip-points b{display:block;font-family:'Gowun Batang',serif;font-size:13.5px;color:var(--pink);margin-bottom:2px}
+@media (max-width:900px){
+  .b2b-card.vip{grid-template-columns:1fr;gap:20px;padding:24px 22px}
+  .vip-points{border-left:0;border-top:1px solid rgba(255,30,138,.22);padding-left:0;padding-top:16px}
+}
 .trust{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:36px;border-top:1px solid var(--line);padding-top:26px}
 .trust div{font-size:12.5px;color:var(--muted);line-height:1.7}
 .trust b{display:block;font-size:14px;color:var(--ink);margin-bottom:3px;font-weight:700}
@@ -2084,7 +2107,7 @@ input.err,select.err,textarea.err{border-color:var(--pink);background:var(--pink
       <div class="sec-head">
         <p class="eyebrow pink">04 · Corporate &amp; Hotel B2B</p>
         <h2>기업·호텔 맞춤 제작</h2>
-        <p class="lead">한 점의 선물부터 공간 전체의 큐레이션까지. 아래 세 가지 방식으로 진행합니다. 수량과 예산, 희망 일정을 넣으면 참고 견적과 주문 브리프가 만들어집니다.</p>
+        <p class="lead">한 점의 선물부터 공간 전체의 큐레이션까지. 아래 네 가지 방식으로 진행합니다. 수량과 예산, 희망 일정을 넣으면 참고 견적과 주문 브리프가 만들어집니다.</p>
       </div>
 
       <div class="b2b-cards">
@@ -2118,9 +2141,32 @@ input.err,select.err,textarea.err{border-color:var(--pink);background:var(--pink
             <li>납품 · 설치 일정 협의</li>
           </ul>
         </article>
+
+        <article class="b2b-card vip" id="vip-set">
+          <div class="vip-copy">
+            <p class="no">NEW · VIP SET</p>
+            <h3>아트 작품 · 굿즈 + 책·컬러링북 VIP 기프트 세트</h3>
+            <p>작품 한 점으로 끝나지 않는 선물입니다. 《Still Blooming》의 치유 스토리와 라라 공주 IP, 부산에서 그린 로컬 감성을 한 상자에 담아, 받는 사람이 읽고 색칠하고 오래 두는 구성으로 보냅니다.</p>
+            <ul>
+              <li><b>아트 작품 1점</b> — 파인아트 프린트 또는 A3 캔버스 에디션 (원화 1/1은 별도 견적)</li>
+              <li><b>《내 안에 피어나는 꽃을 믿어》</b> 그림에세이 1권</li>
+              <li><b>라라 공주 컬러링북 1권</b> — 일상 · 세계여행 · 꽃정원 중 선택 (디지털 PDF)</li>
+              <li><b>굿즈 1~2종</b> — 스티커 · 엽서 · 키링 등, 카드 문구 동봉</li>
+            </ul>
+            <div class="vip-cta">
+              <a class="btn btn-pink" href="#b2bForm" id="vipPick">이 세트로 견적 받기</a>
+              <span>수량·예산·납기에 맞춰 공급가와 부가세를 나눠 안내합니다.</span>
+            </div>
+          </div>
+          <div class="vip-points">
+            <div><b>01 · 치유 스토리</b>《Still Blooming》은 우울과 회복을 지나 다시 피어난 그림에세이입니다. 선물을 받는 사람의 마음에 닿는 서사가 함께 갑니다.</div>
+            <div><b>02 · 라라 공주 IP</b>호텔 키즈·가족 고객에게 바로 통하는 자체 캐릭터. 호텔 브랜드 컬러에 맞춘 프레임과 매트로 맞춥니다.</div>
+            <div><b>03 · 부산 로컬 · 글로벌</b>부산에서 그린 그림, 부산에서 만든 책. 외국인 VIP와 해외 바이어에게도 설명이 되는 로컬리티입니다.</div>
+          </div>
+        </article>
       </div>
 
-      <div class="b2b-form">
+      <div class="b2b-form" id="b2bForm">
         <div class="panel">
           <div class="grid2">
             <div class="fld"><label for="bCompany">회사·기관명 *</label><input type="text" id="bCompany" placeholder="예: 부산 ○○호텔" autocomplete="organization"></div>
@@ -2135,6 +2181,7 @@ input.err,select.err,textarea.err{border-color:var(--pink);background:var(--pink
               <label for="bPurpose">용도 *</label>
               <select id="bPurpose">
                 <option value="기업 VIP 기프트">기업 VIP 기프트 · 거래처 선물</option>
+                <option value="아트 작품/굿즈 + 책·컬러링북 VIP 기프트 세트">아트 작품·굿즈 + 책·컬러링북 VIP 세트</option>
                 <option value="사내 기념품 · 임직원 리워드">사내 기념품 · 임직원 리워드</option>
                 <option value="호텔·리조트 키즈 팝업">호텔·리조트 키즈 팝업</option>
                 <option value="공간 작품 큐레이션">공간 작품 큐레이션 (로비·오피스)</option>
@@ -2767,7 +2814,9 @@ input.err,select.err,textarea.err{border-color:var(--pink);background:var(--pink
       L.push('담당자: ' + (f.name.value.trim() || '—'));
       L.push('연락처: ' + (f.phone.value.trim() || '—'));
       if (f.email.value.trim()) L.push('이메일: ' + f.email.value.trim());
+      var vipSet = f.purpose.value.indexOf('VIP 기프트 세트') > -1;
       L.push('용도: ' + f.purpose.value);
+      if (vipSet) L.push('구성: 아트 작품 1점 + 《내 안에 피어나는 꽃을 믿어》 1권 + 라라 공주 컬러링북 1권 + 굿즈 1~2종 (카드 문구 동봉)');
       L.push('희망 작품: ' + workLabel);
       L.push('수량: ' + qty + '점');
       L.push('예산: ' + f.budget.value);
@@ -2780,8 +2829,9 @@ input.err,select.err,textarea.err{border-color:var(--pink);background:var(--pink
       }
       if (f.memo.value.trim()) L.push('요청 사항: ' + f.memo.value.trim());
       L.push('');
-      L.push('참고 금액: ' + qty + ' × ' + won(u.price) + ' (' + u.label + ') = ' + won(total) + ' (VAT 포함)');
+      L.push('참고 금액: ' + qty + ' × ' + won(u.price) + ' (' + u.label + (vipSet ? ' · 작품가 기준, 책·굿즈 별도' : '') + ') = ' + won(total) + ' (VAT 포함)');
       L.push('  공급가액 ' + won(supply) + ' · 부가세 ' + won(vat));
+      if (vipSet) L.push('※ VIP 세트는 위 작품가에 책·컬러링북·굿즈 단가를 더해 최종 견적을 안내합니다. (Still Blooming 치유 IP · 라라 공주 IP · 부산 로컬)');
       L.push('※ 등록 판매가 기준 참고 산출입니다. 단체 물량·포장·각인 사양에 따라 견적이 조정됩니다.');
       L.push('문의: ' + MAIL + ' / ' + TEL);
       out.textContent = L.join('\n');
@@ -2828,6 +2878,16 @@ input.err,select.err,textarea.err{border-color:var(--pink);background:var(--pink
         toast(ok ? '브리프를 복사했어요. 채널톡에 붙여넣어 주세요.' : '채널톡에서 내용을 알려주세요.');
       });
     });
+
+    var vipBtn = document.getElementById('vipPick');
+    if (vipBtn) {
+      vipBtn.addEventListener('click', function () {
+        f.purpose.value = '아트 작품/굿즈 + 책·컬러링북 VIP 기프트 세트';
+        build();
+        toast('VIP 기프트 세트로 용도를 맞췄어요. 회사명·수량만 넣어 주세요.');
+        if (f.company) { try { f.company.focus({ preventScroll: true }); } catch (e) {} }
+      });
+    }
 
     // 기본값: 이번 달 말일을 희망 납기 안내로만 사용 (값은 비워 둠)
     build();
