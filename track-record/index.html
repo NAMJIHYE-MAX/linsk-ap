@@ -13,6 +13,9 @@
 <meta name="author" content="남지혜 (Jihye Nam)" />
 <meta name="robots" content="index,follow,max-image-preview:large,noai,noimageai" />
 <link rel="canonical" href="https://books.linsk.co.kr/track-record/" />
+<link rel="alternate" hreflang="ko" href="https://books.linsk.co.kr/track-record/" />
+<link rel="alternate" hreflang="en" href="https://books.linsk.co.kr/track-record/?lang=en" />
+<link rel="alternate" hreflang="x-default" href="https://books.linsk.co.kr/track-record/" />
 
 <meta property="og:type" content="profile" />
 <meta property="og:site_name" content="LINSK Co., Ltd." />
@@ -46,7 +49,7 @@
       "name": "남지혜 Jihye Nam — 공식 실적 허브 | (주)린스크 LINSK",
       "description": "남지혜(린스크 대표이사·린스크북스 발행인·부산대 국제전문대학원 겸임교수)의 서비스·프로그램, 학술·강연·연구, 출판·저서, 공식 문의처.",
       "inLanguage": ["ko", "en"],
-      "dateModified": "2026-11-28",
+      "dateModified": "2026-12-01",
       "isPartOf": { "@id": "https://linsk.co.kr/#website" },
       "about": { "@id": "https://linsk.co.kr/#person-jihye-nam" },
       "mainEntity": { "@id": "https://linsk.co.kr/#person-jihye-nam" },
@@ -164,6 +167,7 @@
           "name": "Event Planning and Operations in the Age of AI",
           "isbn": "979-11-220005-2-8",
           "numberOfPages": 232,
+          "datePublished": "2026-11-25",
           "bookFormat": "https://schema.org/Paperback",
           "inLanguage": "en",
           "publisher": { "@id": "https://linsk.co.kr/#organization" },
@@ -217,7 +221,7 @@
           "name": "어떤 책을 냈나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "그림에세이 《내 안에 피어나는 꽃을 믿어》를 2026년 10월 31일 발행했습니다(ISBN 979-11-220005-0-4). 실무서 《AI 시대의 이벤트 기획과 운영》은 2026년 12월 1일 발행 예정이며(ISBN 979-11-220005-1-1), 영문판 Event Planning and Operations in the Age of AI(ISBN 979-11-220005-2-8)는 아마존 KDP 심사 중입니다. 2020년 KCI 등재 논문 「코로나 19, 마이스 산업의 구조적 분석과 언택트 컨벤션의 활성화 방안」을 썼습니다."
+            "text": "그림에세이 《내 안에 피어나는 꽃을 믿어》를 2026년 10월 31일 발행했습니다(ISBN 979-11-220005-0-4). 실무서 《AI 시대의 이벤트 기획과 운영》은 2026년 12월 1일 국문판을 발행했고 교보문고 POD로 판매 중입니다(ISBN 979-11-220005-1-1). 영문판 Event Planning and Operations in the Age of AI는 아마존에서 페이퍼백($39.99)과 킨들($19.99)로 판매 중입니다(ISBN 979-8145738483). 2020년 KCI 등재 논문 「코로나 19, 마이스 산업의 구조적 분석과 언택트 컨벤션의 활성화 방안」을 썼습니다."
           }
         },
         {
@@ -545,9 +549,15 @@ th{background:#FAF7F1}
 </style>
 <link rel="stylesheet" href="/assets/ip-protect.css">
 <script src="/assets/ip-protect.js" defer></script>
+<style>
+/* ---------- KR / EN ---------- */
+html[data-lang="en"] body{word-break:normal;overflow-wrap:break-word}
+html[data-lang="en"] .lx-who-en{display:none}
+.lx-lang .lang-btn.on{background:var(--lx-ink,#14161A);color:#fff}
+</style>
 </head>
 <body>
-<a class="skip" href="#main">본문으로</a>
+<a class="skip" href="#main" data-en="Skip to content">본문으로</a>
 
 <header class="lx-hdr">
   <div class="lx-wrap lx-hdr-in">
@@ -555,17 +565,21 @@ th{background:#FAF7F1}
       <span class="lx-brand-mark" aria-hidden="true"><span>LB</span></span>
       <span class="lx-brand-txt">
         <strong>LINSK BOOKS</strong>
-        <small>㈜린스크의 출판 브랜드 · 린스크북스</small>
+        <small data-en="The publishing imprint of LINSK Co., Ltd.">㈜린스크의 출판 브랜드 · 린스크북스</small>
       </span>
     </a>
-    <nav class="lx-nav" aria-label="섹션 이동">
-      <a href="#services">서비스</a>
-      <a href="#academic">학술·강연</a>
-      <a href="#books">출판</a>
-      <a href="#contact">문의처</a>
+    <nav class="lx-nav" aria-label="섹션 이동" data-en-aria="Sections">
+      <a href="#services" data-en="Services">서비스</a>
+      <a href="#academic" data-en="Academics &amp; lectures">학술·강연</a>
+      <a href="#books" data-en="Publishing">출판</a>
+      <a href="#contact" data-en="Contact">문의처</a>
     </nav>
     <div class="lx-hdr-right">
-      <a class="lx-cta" href="mailto:info@linsk.co.kr">문의하기</a>
+      <div class="lx-lang" role="group" aria-label="언어 선택 / Language" data-en-aria="Language">
+        <button type="button" class="lang-btn on" data-lang="ko" aria-pressed="true" title="한국어">KR</button>
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false" title="English">EN</button>
+      </div>
+      <a class="lx-cta" href="mailto:info@linsk.co.kr" data-en="Enquire">문의하기</a>
     </div>
   </div>
 </header>
@@ -576,27 +590,27 @@ th{background:#FAF7F1}
   <div class="lx-wrap">
     <div class="lx-who">
       <figure class="lx-who-photo">
-        <img src="jihye-nam.jpg" width="760" height="950" alt="남지혜 박사 프로필 사진 — 금빛 꽃 작품 앞에서" loading="eager" />
+        <img src="jihye-nam.jpg" width="760" height="950" alt="남지혜 박사 프로필 사진 — 금빛 꽃 작품 앞에서" data-en-alt="Portrait of Jihye Nam, Ph.D., in front of a golden floral artwork" loading="eager" />
         <figcaption><b>남지혜</b> · 부산, 2026</figcaption>
       </figure>
       <div class="lx-who-body">
-        <p class="lx-kicker">PROFILE · 공식 실적</p>
+        <p class="lx-kicker" data-en="PROFILE · Official record">PROFILE · 공식 실적</p>
         <h1>남지혜 <em>Jihye Nam, Ph.D.</em></h1>
-        <p class="lx-who-role">(주)린스크 대표이사 · 린스크북스 발행인 · 10년 차 PCO</p>
-        <p class="lx-who-note">국제회의를 기획하고, 그 경험을 연구와 책으로 남깁니다.</p>
+        <p class="lx-who-role" data-en="CEO, LINSK Co., Ltd. · Publisher, LINSK Books · PCO of ten years">(주)린스크 대표이사 · 린스크북스 발행인 · 10년 차 PCO</p>
+        <p class="lx-who-note" data-en="I plan international conferences and turn that practice into research and books.">국제회의를 기획하고, 그 경험을 연구와 책으로 남깁니다.</p>
         <p class="lx-who-en">A conference organizer who turns ten years of event practice into research, books, and a settlement program for international students in Busan.</p>
         <dl class="lx-who-cred">
-          <div><dt>학위</dt><dd>국제학 박사 (부산대학교 국제전문대학원)</dd></div>
-          <div><dt>강의</dt><dd>부산대학교 국제전문대학원 · 영산대학교 호텔컨벤션학과 겸임교수</dd></div>
-          <div><dt>직함</dt><dd>(주)린스크 대표이사 · 린스크북스 발행인 · (주)혜도씨앤씨 대표이사</dd></div>
-          <div><dt>경력</dt><dd>10년 차 PCO · 평생교육사</dd></div>
-          <div><dt>저서</dt><dd>그림에세이 《내 안에 피어나는 꽃을 믿어 (Still Blooming)》 저자·화가 · 《AI 시대의 이벤트 기획과 운영》</dd></div>
+          <div><dt data-en="Degree">학위</dt><dd data-en="PhD in International Studies (Pusan National University, Graduate School of International Studies)">국제학 박사 (부산대학교 국제전문대학원)</dd></div>
+          <div><dt data-en="Teaching">강의</dt><dd data-en="Adjunct Professor, Pusan National University GSIS · Youngsan University, Dept. of Tourism &amp; Convention">부산대학교 국제전문대학원 · 영산대학교 호텔컨벤션학과 겸임교수</dd></div>
+          <div><dt data-en="Roles">직함</dt><dd data-en="CEO, LINSK Co., Ltd. · Publisher, LINSK Books · CEO, HYEDO C&amp;C Co., Ltd.">(주)린스크 대표이사 · 린스크북스 발행인 · (주)혜도씨앤씨 대표이사</dd></div>
+          <div><dt data-en="Experience">경력</dt><dd data-en="PCO of ten years · Lifelong Education Specialist">10년 차 PCO · 평생교육사</dd></div>
+          <div><dt data-en="Books">저서</dt><dd data-en="Author and artist of the illustrated essay Still Blooming · Event Planning and Operations in the Age of AI (LINSK Books, 2026)">그림에세이 《내 안에 피어나는 꽃을 믿어 (Still Blooming)》 저자·화가 · 《AI 시대의 이벤트 기획과 운영》</dd></div>
         </dl>
         <div class="lx-who-links">
-          <a class="lx-tlink" href="https://books.linsk.co.kr/lecture/">강연·특강 소개 보기 <span class="ar">→</span></a>
-          <a class="lx-tlink" href="mailto:info@linsk.co.kr">강연·자문 문의 <span class="ar">→</span></a>
-          <a class="lx-tlink sky" href="javascript:window.print()">이 페이지 인쇄 / PDF <span class="ar">→</span></a>
-          <a class="lx-tlink sky" href="https://linsk.co.kr/about">회사 소개 보기 <span class="ar">→</span></a>
+          <a class="lx-tlink" href="https://books.linsk.co.kr/lecture/" data-en="Lecture page">강연·특강 소개 보기</a>
+          <a class="lx-tlink" href="mailto:info@linsk.co.kr" data-en="Enquire about a lecture">강연·자문 문의</a>
+          <a class="lx-tlink sky" href="javascript:window.print()" data-en="Print / save as PDF">이 페이지 인쇄 / PDF</a>
+          <a class="lx-tlink sky" href="https://linsk.co.kr/about" data-en="About the company">회사 소개 보기</a>
         </div>
       </div>
     </div>
@@ -606,10 +620,10 @@ th{background:#FAF7F1}
 <div class="stats">
   <div class="wrap">
     <ul>
-      <li><b>2013</b><span>나무컨벤션 설립, 국제회의 기획 시작<em>Since 2013</em></span></li>
-      <li><b>10년+</b><span>국제회의·포럼·전시 현장 운영<em>Conference practice</em></span></li>
-      <li><b>2022</b><span>부산대학교 국제전문대학원 국제학 박사<em>PhD, International Studies</em></span></li>
-      <li><b>1편</b><span>KCI 등재 논문 《동북아관광연구》 16(4)<em>Peer-reviewed</em></span></li>
+      <li><b>2013</b><span data-en="Namoo Convention founded; international conference planning begins<em>Since 2013</em>">나무컨벤션 설립, 국제회의 기획 시작<em>Since 2013</em></span></li>
+      <li><b>10년+</b><span data-en="International conferences, forums and exhibitions on site<em>Conference practice</em>">국제회의·포럼·전시 현장 운영<em>Conference practice</em></span></li>
+      <li><b>2022</b><span data-en="PhD in International Studies, Pusan National University<em>PhD, International Studies</em>">부산대학교 국제전문대학원 국제학 박사<em>PhD, International Studies</em></span></li>
+      <li><b>1편</b><span data-en="One KCI-listed paper, Journal of Northeast Asia Tourism Research 16(4)<em>Peer-reviewed</em>">KCI 등재 논문 《동북아관광연구》 16(4)<em>Peer-reviewed</em></span></li>
     </ul>
   </div>
 </div>
@@ -619,51 +633,51 @@ th{background:#FAF7F1}
   <div class="wrap">
     <div class="shead">
       <span class="num">01</span>
-      <h2>서비스 · 프로그램<em>Services &amp; programs</em></h2>
+      <h2 data-en="Services &amp; programs">서비스 · 프로그램<em>Services &amp; programs</em></h2>
     </div>
-    <p class="deck">
+    <p class="deck" data-en="LINSK Co., Ltd. designs settlement, employability and startup programmes for international students in Busan through education and events. The name is short for “Let’s Live in South Korea.”">
       (주)린스크는 부산에서 외국인 유학생의 <strong>정착·취업·창업</strong>을 교육과 행사로 설계하는 회사입니다. 회사명은 “Let’s Live in South Korea”의 약어입니다.
       <span class="en">LINSK Co., Ltd. designs settlement, employability and startup programs for international students in Busan through education and events. The name is short for “Let’s Live in South Korea.”</span>
     </p>
     <ul class="cards">
       <li>
-        <h3>취업 아카데미<span>Employment academy</span></h3>
-        <p>이력서·자기소개서·면접·기업문화 이해까지, 한국 기업 실무에 맞춘 단계별 과정<em>For undergraduate and graduate international students</em></p>
+        <h3 data-en="Employment academy">취업 아카데미<span>Employment academy</span></h3>
+        <p data-en="A step-by-step course matched to Korean workplace practice — résumé, cover letter, interview and company culture.<em>For undergraduate and graduate international students</em>">이력서·자기소개서·면접·기업문화 이해까지, 한국 기업 실무에 맞춘 단계별 과정<em>For undergraduate and graduate international students</em></p>
       </li>
       <li>
-        <h3>역량 강화 교육<span>Skills training</span></h3>
-        <p>직무 역량·비즈니스 매너·발표 등 단기 집중 과정<em>For students and university international offices</em></p>
+        <h3 data-en="Skills training">역량 강화 교육<span>Skills training</span></h3>
+        <p data-en="Short intensive courses on job skills, business manners and presentations.<em>For students and university international offices</em>">직무 역량·비즈니스 매너·발표 등 단기 집중 과정<em>For students and university international offices</em></p>
       </li>
       <li>
-        <h3>창업 교육<span>Startup education</span></h3>
-        <p>정부지원사업 기반 창업 교육과 사업계획서 코칭<em>For international students and local youth</em></p>
+        <h3 data-en="Startup education">창업 교육<span>Startup education</span></h3>
+        <p data-en="Startup education built on government support programmes, with business-plan coaching.<em>For international students and local youth</em>">정부지원사업 기반 창업 교육과 사업계획서 코칭<em>For international students and local youth</em></p>
       </li>
       <li>
-        <h3>토크 콘서트<span>Talk concert</span></h3>
-        <p>지역 기업 대표와 유학생이 만나는 대화·네트워킹 프로그램<em>With local companies</em></p>
+        <h3 data-en="Talk concert">토크 콘서트<span>Talk concert</span></h3>
+        <p data-en="Conversations and networking between local company leaders and international students.<em>With local companies</em>">지역 기업 대표와 유학생이 만나는 대화·네트워킹 프로그램<em>With local companies</em></p>
       </li>
       <li>
-        <h3>유학생 페어 · 행사<span>Fairs &amp; events</span></h3>
-        <p>채용상담회·밋업·문화행사의 기획과 운영<em>For universities, institutions and companies</em></p>
+        <h3 data-en="Fairs &amp; events">유학생 페어 · 행사<span>Fairs &amp; events</span></h3>
+        <p data-en="Planning and running job fairs, meetups and cultural events.<em>For universities, institutions and companies</em>">채용상담회·밋업·문화행사의 기획과 운영<em>For universities, institutions and companies</em></p>
       </li>
       <li>
-        <h3>B2B 프로그램 설계<span>Program design</span></h3>
-        <p>대학·기관·기업의 유학생 접점 프로그램 기획·운영 대행<em>End-to-end planning and delivery</em></p>
+        <h3 data-en="Program design">B2B 프로그램 설계<span>Program design</span></h3>
+        <p data-en="Planning and delivery of international-student programmes for universities, institutions and companies.<em>End-to-end planning and delivery</em>">대학·기관·기업의 유학생 접점 프로그램 기획·운영 대행<em>End-to-end planning and delivery</em></p>
       </li>
       <li>
-        <h3>출판 · 기록<span>Publishing</span></h3>
-        <p>린스크북스 — ISBN·편집·디자인·POD 인쇄·유통까지 원고를 책으로<em>ISBN, editing, design, print-on-demand</em></p>
+        <h3 data-en="Publishing">출판 · 기록<span>Publishing</span></h3>
+        <p data-en="LINSK Books — from manuscript to book: ISBN, editing, design, print on demand and distribution.<em>ISBN, editing, design, print-on-demand</em>">린스크북스 — ISBN·편집·디자인·POD 인쇄·유통까지 원고를 책으로<em>ISBN, editing, design, print-on-demand</em></p>
       </li>
       <li>
-        <h3>국제회의 · 행사 기획<span>MICE &amp; events</span></h3>
-        <p>2013년부터 이어온 국제회의·포럼·토론회·전시 기획 운영<em>Ten years of PCO practice</em></p>
+        <h3 data-en="MICE &amp; events">국제회의 · 행사 기획<span>MICE &amp; events</span></h3>
+        <p data-en="International conferences, forums, debates and exhibitions, planned and run since 2013.<em>Ten years of PCO practice</em>">2013년부터 이어온 국제회의·포럼·토론회·전시 기획 운영<em>Ten years of PCO practice</em></p>
       </li>
       <li>
-        <h3>강연 · 자문<span>Lectures &amp; advisory</span></h3>
-        <p>마이스, AI 시대의 이벤트, 유학생 정주, 도시브랜딩 주제의 강연과 자문<em>Corporate, government, associations, universities</em></p>
+        <h3 data-en="Lectures &amp; advisory">강연 · 자문<span>Lectures &amp; advisory</span></h3>
+        <p data-en="Lectures and advisory work on MICE, events in the AI era, international student settlement and city branding.<em>Corporate, government, associations, universities</em>">마이스, AI 시대의 이벤트, 유학생 정주, 도시브랜딩 주제의 강연과 자문<em>Corporate, government, associations, universities</em></p>
       </li>
     </ul>
-    <p class="note">▸ 회사 정보: (주)린스크 · 사업자등록번호 195-88-03676 · 여성기업 확인 · 벤처기업 확인 · 부산지방고용노동청 직업정보제공사업 신고</p>
+    <p class="note" data-en="▸ Company: LINSK Co., Ltd. · Business registration no. 195-88-03676 · Women-owned business · Venture business · Job information service registered with the Busan Regional Employment and Labour Office">▸ 회사 정보: (주)린스크 · 사업자등록번호 195-88-03676 · 여성기업 확인 · 벤처기업 확인 · 부산지방고용노동청 직업정보제공사업 신고</p>
   </div>
 </section>
 
@@ -672,61 +686,61 @@ th{background:#FAF7F1}
   <div class="wrap">
     <div class="shead">
       <span class="num">02</span>
-      <h2>학술 · 강연 · 연구<em>Academics, lectures &amp; research</em></h2>
+      <h2 data-en="Academics, lectures &amp; research">학술 · 강연 · 연구<em>Academics, lectures &amp; research</em></h2>
     </div>
-    <p class="deck">
+    <p class="deck" data-en="A PhD in International Studies whose research covers the structure and policy of the MICE industry, untact and hybrid conventions, international student settlement, and city branding through events. She teaches MICE and convention studies at Pusan National University and Youngsan University.">
       국제학 박사(국제지역협력 전공)로 마이스 산업의 구조와 정책, 언택트·하이브리드 컨벤션, 외국인 유학생 정주, 행사를 통한 도시브랜딩을 연구합니다. 부산대학교와 영산대학교에서 마이스·컨벤션을 가르칩니다.
       <span class="en">A PhD in International Studies with a research focus on the structure and policy of the MICE industry, untact and hybrid conventions, international student settlement, and city branding through events. She teaches MICE and convention studies at Pusan National University and Youngsan University.</span>
     </p>
 
-    <h3 style="font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:34px 0 12px">학력 · Education</h3>
+    <h3 style="font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:34px 0 12px" data-en="Education">학력 · Education</h3>
     <div class="tablewrap">
       <table>
-        <thead><tr><th>기간</th><th>기관</th><th>전공 · 학위</th></tr></thead>
+        <thead><tr><th data-en="Period">기간</th><th data-en="Institution">기관</th><th data-en="Degree">전공 · 학위</th></tr></thead>
         <tbody>
-          <tr><td class="y" data-label="기간">2015–2022</td><td data-label="기관"><b>부산대학교 국제전문대학원</b><span class="en">Pusan National University, Graduate School of International Studies</span></td><td data-label="전공 · 학위">국제학 박사 (국제지역협력 전공)<span class="en">PhD, International Studies</span></td></tr>
-          <tr><td class="y" data-label="기간">2010–2012</td><td data-label="기관"><b>이화여자대학교 대학원</b><span class="en">Ewha Womans University</span></td><td data-label="전공 · 학위">경영학 석사 (MBA)<span class="en">MBA</span></td></tr>
-          <tr><td class="y" data-label="기간">2007–2009</td><td data-label="기관"><b>호주 그리피스대학교</b><span class="en">Griffith University, Australia</span></td><td data-label="전공 · 학위">이벤트·호텔경영 학사<span class="en">BA, Event and Hotel Management</span></td></tr>
+          <tr><td class="y" data-label="기간" data-en-label="Period" data-en="2015–2022">2015–2022</td><td data-label="기관" data-en-label="Institution" data-en="<b>Pusan National University</b><span class='en'>Graduate School of International Studies</span>"><b>부산대학교 국제전문대학원</b><span class="en">Pusan National University, Graduate School of International Studies</span></td><td data-label="전공 · 학위" data-en-label="Degree" data-en="PhD, International Studies (International Regional Cooperation)">국제학 박사 (국제지역협력 전공)<span class="en">PhD, International Studies</span></td></tr>
+          <tr><td class="y" data-label="기간" data-en-label="Period" data-en="2010–2012">2010–2012</td><td data-label="기관" data-en-label="Institution" data-en="<b>Ewha Womans University</b><span class='en'>Graduate School</span>"><b>이화여자대학교 대학원</b><span class="en">Ewha Womans University</span></td><td data-label="전공 · 학위" data-en-label="Degree" data-en="MBA">경영학 석사 (MBA)<span class="en">MBA</span></td></tr>
+          <tr><td class="y" data-label="기간" data-en-label="Period" data-en="2007–2009">2007–2009</td><td data-label="기관" data-en-label="Institution" data-en="<b>Griffith University, Australia</b><span class='en'>Queensland</span>"><b>호주 그리피스대학교</b><span class="en">Griffith University, Australia</span></td><td data-label="전공 · 학위" data-en-label="Degree" data-en="BA, Event and Hotel Management">이벤트·호텔경영 학사<span class="en">BA, Event and Hotel Management</span></td></tr>
         </tbody>
       </table>
     </div>
 
-    <h3 style="font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:34px 0 12px">경력 · Professional experience</h3>
+    <h3 style="font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:34px 0 12px" data-en="Professional experience">경력 · Professional experience</h3>
     <div class="tablewrap">
       <table>
-        <thead><tr><th>기간</th><th>기관</th><th>직위 · 업무</th></tr></thead>
+        <thead><tr><th data-en="Period">기간</th><th data-en="Organisation">기관</th><th data-en="Role">직위 · 업무</th></tr></thead>
         <tbody>
-          <tr><td class="y" data-label="기간">2025.04–</td><td data-label="기관"><b>(주)린스크</b><span class="en">LINSK Co., Ltd.</span></td><td data-label="직위 · 업무">대표이사 — 외국인 유학생 정착·취업·창업 지원, 국제회의·행사 기획<span class="en">CEO</span></td></tr>
-          <tr><td class="y" data-label="기간">2013.11–2025.03</td><td data-label="기관"><b>나무컨벤션</b><span class="en">Namoo Convention</span></td><td data-label="직위 · 업무">대표 — 국제회의·포럼·토론회·사진전 기획, VIP 의전관광·아트컨시어지·취업 아카데미 운영<span class="en">Founder &amp; CEO</span></td></tr>
-          <tr><td class="y" data-label="기간">2023.09–</td><td data-label="기관"><b>부산대학교 국제전문대학원</b></td><td data-label="직위 · 업무">겸임교수 — 마이스 산업·국제회의 기획<span class="en">Adjunct Professor, Graduate School of International Studies</span></td></tr>
-          <tr><td class="y" data-label="기간">2026.02–</td><td data-label="기관"><b>영산대학교 관광컨벤션학과</b></td><td data-label="직위 · 업무">겸임교수 — 영어 강의<span class="en">Adjunct Professor, Dept. of Tourism &amp; Convention (courses in English)</span></td></tr>
+          <tr><td class="y" data-label="기간" data-en-label="Period" data-en="2025.04–">2025.04–</td><td data-label="기관" data-en-label="Organisation" data-en="<b>LINSK Co., Ltd.</b>"><b>(주)린스크</b><span class="en">LINSK Co., Ltd.</span></td><td data-label="직위 · 업무" data-en-label="Role" data-en="CEO — settlement, employability and startup support for international students; international conference and event planning">대표이사 — 외국인 유학생 정착·취업·창업 지원, 국제회의·행사 기획<span class="en">CEO</span></td></tr>
+          <tr><td class="y" data-label="기간" data-en-label="Period" data-en="2013.11–2025.03">2013.11–2025.03</td><td data-label="기관" data-en-label="Organisation" data-en="<b>Namoo Convention</b>"><b>나무컨벤션</b><span class="en">Namoo Convention</span></td><td data-label="직위 · 업무" data-en-label="Role" data-en="Founder &amp; CEO — international conferences, forums, debates and photo exhibitions; VIP protocol tourism, art concierge, employment academy">대표 — 국제회의·포럼·토론회·사진전 기획, VIP 의전관광·아트컨시어지·취업 아카데미 운영<span class="en">Founder &amp; CEO</span></td></tr>
+          <tr><td class="y" data-label="기간" data-en-label="Period" data-en="2023.09–">2023.09–</td><td data-label="기관" data-en-label="Organisation" data-en="<b>Pusan National University</b><span class='en'>Graduate School of International Studies</span>"><b>부산대학교 국제전문대학원</b></td><td data-label="직위 · 업무" data-en-label="Role" data-en="Adjunct Professor — MICE industry and international conference planning">겸임교수 — 마이스 산업·국제회의 기획<span class="en">Adjunct Professor, Graduate School of International Studies</span></td></tr>
+          <tr><td class="y" data-label="기간" data-en-label="Period" data-en="2026.02–">2026.02–</td><td data-label="기관" data-en-label="Organisation" data-en="<b>Youngsan University</b><span class='en'>Dept. of Tourism &amp; Convention</span>"><b>영산대학교 관광컨벤션학과</b></td><td data-label="직위 · 업무" data-en-label="Role" data-en="Adjunct Professor — courses taught in English">겸임교수 — 영어 강의<span class="en">Adjunct Professor, Dept. of Tourism &amp; Convention (courses in English)</span></td></tr>
         </tbody>
       </table>
     </div>
 
-    <h3 style="font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:36px 0 12px">강연·자문 주제 · Lecture &amp; advisory topics</h3>
+    <h3 style="font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:36px 0 12px" data-en="Lecture &amp; advisory topics">강연·자문 주제 · Lecture &amp; advisory topics</h3>
     <div class="tablewrap">
       <table>
-        <thead><tr><th>주제</th><th>내용</th><th>대상</th></tr></thead>
+        <thead><tr><th data-en="Topic">주제</th><th data-en="What it covers">내용</th><th data-en="Audience">대상</th></tr></thead>
         <tbody>
-          <tr><td data-label="주제"><b>AI 시대의 이벤트 기획과 운영</b><span class="en">Event planning in the AI era</span></td><td data-label="내용">생성형 AI가 기획·홍보·현장운영·평가를 어떻게 바꾸는지, 사람이 남겨야 할 판단은 무엇인지</td><td data-label="대상">기업 교육·공무원·협회·대학</td></tr>
-          <tr><td data-label="주제"><b>언택트에서 다시 대면으로</b><span class="en">Redesigning meetings</span></td><td data-label="내용">화상시스템을 붙인다고 회의가 되지 않는다 — 발표·질의·네트워킹을 각각 다시 설계하는 법</td><td data-label="대상">컨벤션뷰로·지자체·PCO·대학</td></tr>
-          <tr><td data-label="주제"><b>외국인 유학생 정주</b><span class="en">International student settlement</span></td><td data-label="내용">채용박람회는 하루, 정착은 3년 — 비자·이력서·주거·금융의 실제 병목과 기업·대학·지자체의 역할</td><td data-label="대상">대학 국제처·지자체·기업 인사</td></tr>
-          <tr><td data-label="주제"><b>지역 행사가 도시 브랜드가 되는 조건</b><span class="en">Events as city brand assets</span></td><td data-label="내용">행사를 ‘소비’가 아니라 ‘자산’으로 만드는 설계 — 유니크베뉴·지역상권·콘텐츠의 연결</td><td data-label="대상">지자체·관광공사·문화재단</td></tr>
-          <tr><td data-label="주제"><b>외국인 소비자로 해외시장 검증하기</b><span class="en">Global market validation</span></td><td data-label="내용">한국에 사는 외국인을 ‘테스트 마켓’으로 쓰는 실험 설계와 한계</td><td data-label="대상">스타트업·중소기업·액셀러레이터</td></tr>
-          <tr><td data-label="주제"><b>기획자에서 발행인으로</b><span class="en">From planner to publisher</span></td><td data-label="내용">현장 경험을 논문·책·뉴스레터로 전환해 신뢰 자산으로 만드는 실무</td><td data-label="대상">창작자·컨설턴트·1인기업</td></tr>
+          <tr><td data-label="주제" data-en-label="Topic" data-en="<b>Event planning in the AI era</b>"><b>AI 시대의 이벤트 기획과 운영</b><span class="en">Event planning in the AI era</span></td><td data-label="내용" data-en-label="What it covers" data-en="How generative AI is changing planning, promotion, on-site operations and evaluation — and which judgements people must keep.">생성형 AI가 기획·홍보·현장운영·평가를 어떻게 바꾸는지, 사람이 남겨야 할 판단은 무엇인지</td><td data-label="대상" data-en-label="Audience" data-en="Corporate training, public officials, associations, universities">기업 교육·공무원·협회·대학</td></tr>
+          <tr><td data-label="주제" data-en-label="Topic" data-en="<b>Redesigning meetings</b>"><b>언택트에서 다시 대면으로</b><span class="en">Redesigning meetings</span></td><td data-label="내용" data-en-label="What it covers" data-en="Bolting on a video system does not make a meeting — how to redesign the presentation, the Q&amp;A and the networking separately.">화상시스템을 붙인다고 회의가 되지 않는다 — 발표·질의·네트워킹을 각각 다시 설계하는 법</td><td data-label="대상" data-en-label="Audience" data-en="Convention bureaus, local governments, PCOs, universities">컨벤션뷰로·지자체·PCO·대학</td></tr>
+          <tr><td data-label="주제" data-en-label="Topic" data-en="<b>International student settlement</b>"><b>외국인 유학생 정주</b><span class="en">International student settlement</span></td><td data-label="내용" data-en-label="What it covers" data-en="A job fair is one day; settlement is three years — the real bottlenecks in visas, résumés, housing and finance, and the part companies, universities and local governments play.">채용박람회는 하루, 정착은 3년 — 비자·이력서·주거·금융의 실제 병목과 기업·대학·지자체의 역할</td><td data-label="대상" data-en-label="Audience" data-en="University international offices, local governments, HR teams">대학 국제처·지자체·기업 인사</td></tr>
+          <tr><td data-label="주제" data-en-label="Topic" data-en="<b>Events as city brand assets</b>"><b>지역 행사가 도시 브랜드가 되는 조건</b><span class="en">Events as city brand assets</span></td><td data-label="내용" data-en-label="What it covers" data-en="Designing an event as an asset rather than a spend — unique venues, local commerce and content, connected.">행사를 ‘소비’가 아니라 ‘자산’으로 만드는 설계 — 유니크베뉴·지역상권·콘텐츠의 연결</td><td data-label="대상" data-en-label="Audience" data-en="Local governments, tourism organisations, cultural foundations">지자체·관광공사·문화재단</td></tr>
+          <tr><td data-label="주제" data-en-label="Topic" data-en="<b>Global market validation</b>"><b>외국인 소비자로 해외시장 검증하기</b><span class="en">Global market validation</span></td><td data-label="내용" data-en-label="What it covers" data-en="Designing an experiment that uses foreign residents in Korea as a test market — and its limits.">한국에 사는 외국인을 ‘테스트 마켓’으로 쓰는 실험 설계와 한계</td><td data-label="대상" data-en-label="Audience" data-en="Startups, SMEs, accelerators">스타트업·중소기업·액셀러레이터</td></tr>
+          <tr><td data-label="주제" data-en-label="Topic" data-en="<b>From planner to publisher</b>"><b>기획자에서 발행인으로</b><span class="en">From planner to publisher</span></td><td data-label="내용" data-en-label="What it covers" data-en="Turning field experience into papers, books and newsletters, and into an asset of trust.">현장 경험을 논문·책·뉴스레터로 전환해 신뢰 자산으로 만드는 실무</td><td data-label="대상" data-en-label="Audience" data-en="Creators, consultants, one-person businesses">창작자·컨설턴트·1인기업</td></tr>
         </tbody>
       </table>
     </div>
-    <p class="note">▸ 형태: 60분 강연(강연 45 + 질의 15) / 90분 워크숍 / 3시간 반나절 과정. 온라인 가능. 영어 강의 가능.</p>
-    <p class="note">▸ 트랙별 상세 소개·교재·출강 안내: <a class="link" href="https://books.linsk.co.kr/lecture/">남지혜 강의·특강 페이지 →</a></p>
+    <p class="note" data-en="▸ Formats: 60-minute lecture (45 minutes plus 15 minutes of Q&amp;A) / 90-minute workshop / 3-hour half-day session. Online available. Lectures can be given in English.">▸ 형태: 60분 강연(강연 45 + 질의 15) / 90분 워크숍 / 3시간 반나절 과정. 온라인 가능. 영어 강의 가능.</p>
+    <p class="note" data-en="▸ Tracks, teaching materials and booking: <a class='link' href='https://books.linsk.co.kr/lecture/'>Jihye Nam's lecture page →</a>">▸ 트랙별 상세 소개·교재·출강 안내: <a class="link" href="https://books.linsk.co.kr/lecture/">남지혜 강의·특강 페이지 →</a></p>
 
-    <h3 style="font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:34px 0 12px">연구 · Research</h3>
-    <p class="deck" style="margin-bottom:14px">
+    <h3 style="font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:34px 0 12px" data-en="Research">연구 · Research</h3>
+    <p class="deck" style="margin-bottom:14px" data-en="Nam, J. (2020). “COVID-19: A Structural Analysis of the MICE Industry and Measures to Revitalize Untact Conventions.” <em>Journal of Northeast Asia Tourism Research</em>, 16(4), 199–219. KCI-listed. <a class='link' href='https://doi.org/10.35173/natr.16.4.10'>doi.org/10.35173/natr.16.4.10</a>">
       남지혜 (2020). 「코로나 19, 마이스 산업의 구조적 분석과 언택트 컨벤션의 활성화 방안」. 《동북아관광연구》 16(4), 199–219. KCI 등재. DOI 10.35173/natr.16.4.10
       <span class="en">Nam, J. (2020). “COVID-19, a Structural Analysis of the MICE Industry and Measures to Revitalize Untact Conventions.” <em>Journal of Northeast Asia Tourism Research</em>, 16(4), 199–219. KCI-listed. <a class="link" href="https://doi.org/10.35173/natr.16.4.10">doi.org/10.35173/natr.16.4.10</a></span>
     </p>
-    <p class="note">▸ 연구 주제: 마이스 산업 구조와 정책 · 언택트·하이브리드 컨벤션 · 외국인 유학생 정주 · 행사를 통한 도시브랜딩 · 외국인 소비자를 활용한 시장 검증</p>
+    <p class="note" data-en="▸ Research areas: MICE industry structure and policy · untact and hybrid conventions · international student settlement · city branding through events · market validation with foreign residents">▸ 연구 주제: 마이스 산업 구조와 정책 · 언택트·하이브리드 컨벤션 · 외국인 유학생 정주 · 행사를 통한 도시브랜딩 · 외국인 소비자를 활용한 시장 검증</p>
   </div>
 </section>
 
@@ -735,54 +749,57 @@ th{background:#FAF7F1}
   <div class="wrap">
     <div class="shead">
       <span class="num">03</span>
-      <h2>출판 · 저서<em>Publishing &amp; books</em></h2>
+      <h2 data-en="Publishing &amp; books">출판 · 저서<em>Publishing &amp; books</em></h2>
     </div>
-    <p class="deck">
-      출판 브랜드 <strong>린스크북스</strong>(신고 제2026-000017호)의 발행인으로 직접 책을 만듭니다. 아래 발행 상태는 2026년 11월 28일 기준이며, 예정작은 예정으로 표기합니다.
-      <span class="en">Publisher of LINSK Books (publisher registration No. 2026-000017). Statuses below are as of 28 November 2026; forthcoming titles are marked as forthcoming.</span>
+    <p class="deck" data-en="Publisher of LINSK Books (publisher registration No. 2026-000017). The statuses below are as of 1 December 2026; a title still in production is marked as such.">
+      출판 브랜드 <strong>린스크북스</strong>(신고 제2026-000017호)의 발행인으로 직접 책을 만듭니다. 아래 발행 상태는 2026년 12월 1일 기준이며, 아직 제작 중인 책은 제작 중으로 표기합니다.
+      <span class="en">Publisher of LINSK Books (publisher registration No. 2026-000017). The statuses below are as of 1 December 2026; a title still in production is marked as such.</span>
     </p>
     <ul class="books">
       <li class="book">
         <div>
           <h3>《내 안에 피어나는 꽃을 믿어》</h3>
-          <p class="sub">그림에세이 · Still Blooming / I Believe in the Flower Blooming Inside Me</p>
+          <p class="sub" data-en="Illustrated essay · Still Blooming / I Believe in the Flower Blooming Inside Me">그림에세이 · Still Blooming / I Believe in the Flower Blooming Inside Me</p>
           <dl>
-            <dt>발행</dt><dd>2026년 10월 31일 (린스크북스)</dd>
-            <dt>형태</dt><dd>그림에세이 32편 · 174쪽 · 148×210mm</dd>
+            <dt data-en="Published">발행</dt><dd data-en="31 October 2026 (LINSK Books)">2026년 10월 31일 (린스크북스)</dd>
+            <dt data-en="Format">형태</dt><dd data-en="32 illustrated essays · 174 pages · 148×210mm">그림에세이 32편 · 174쪽 · 148×210mm</dd>
             <dt>ISBN</dt><dd>979-11-220005-0-4</dd>
-            <dt>정가</dt><dd>32,000원</dd>
+            <dt data-en="Price">정가</dt><dd data-en="KRW 32,000">32,000원</dd>
           </dl>
         </div>
-        <span class="badge done">발행 완료</span>
+        <span class="badge done" data-en="Published">발행 완료</span>
       </li>
       <li class="book">
         <div>
           <h3>《AI 시대의 이벤트 기획과 운영》</h3>
-          <p class="sub">실무서 · Event Planning and Operations in the Age of AI</p>
+          <p class="sub" data-en="Practice handbook · Korean edition · Event Planning and Operations in the Age of AI">실무서 · 국문판 · Event Planning and Operations in the Age of AI</p>
           <dl>
-            <dt>발행</dt><dd><b>2026년 12월 1일 발행 예정</b> (ISBN 접수 완료)</dd>
-            <dt>형태</dt><dd>185쪽 · 152×225mm</dd>
-            <dt>ISBN</dt><dd>종이 979-11-220005-1-1 · 전자 979-11-220005-3-5</dd>
-            <dt>정가</dt><dd>종이 28,000원 · 전자 19,000원</dd>
+            <dt data-en="Published">발행</dt><dd data-en="<b>Published 1 December 2026</b> (LINSK Books) — on sale as a Kyobo POD edition (S000222103417)">2026년 12월 1일 발행 (린스크북스) — 교보문고 POD 판매 중 (S000222103417)</dd>
+            <dt data-en="Format">형태</dt><dd data-en="185 pages · 152×225mm">185쪽 · 152×225mm</dd>
+            <dt>ISBN</dt><dd data-en="Print 979-11-220005-1-1 · E-book 979-11-220005-3-5">종이 979-11-220005-1-1 · 전자 979-11-220005-3-5</dd>
+            <dt data-en="Price">정가</dt><dd data-en="Print KRW 28,000 · E-book KRW 19,000">종이 28,000원 · 전자 19,000원</dd>
+            <dt data-en="Buy">구매</dt><dd data-en="<a class='link' href='https://product.kyobobook.co.kr/detail/S000222103417'>Kyobo Book Centre — product page →</a>">교보문고 상세·구매 페이지 → <a class="link" href="https://product.kyobobook.co.kr/detail/S000222103417">S000222103417</a></dd>
           </dl>
         </div>
-        <span class="badge soon">12.01 발행 예정</span>
+        <span class="badge done" data-en="Published">발행 완료</span>
       </li>
       <li class="book">
         <div>
           <h3>Event Planning and Operations in the Age of AI</h3>
-          <p class="sub">영문판 · LINSK Books</p>
+          <p class="sub" data-en="English edition · LINSK Books — paperback and Kindle on Amazon KDP">영문판 · LINSK Books — 아마존 KDP 페이퍼백·킨들</p>
           <dl>
-            <dt>형태</dt><dd>232쪽 · 6×9in</dd>
-            <dt>ISBN</dt><dd>종이 979-11-220005-2-8 · 전자 979-11-220005-4-2</dd>
-            <dt>정가</dt><dd>종이 32,000원 · 전자 22,000원</dd>
-            <dt>해외판</dt><dd>아마존 KDP 페이퍼백 $39.99 — <b>심사 중</b></dd>
+            <dt data-en="Published">발행</dt><dd data-en="<b>Live on Amazon KDP</b> — published 25 November 2026">아마존 KDP <b>판매 중</b> — 2026년 11월 25일 발행</dd>
+            <dt data-en="Format">형태</dt><dd data-en="232 pages · 6×9in">232쪽 · 6×9in</dd>
+            <dt>ISBN</dt><dd data-en="Korean-territory print 979-11-220005-2-8 · E-book 979-11-220005-4-2 · Amazon 979-8145738483">국내판 종이 979-11-220005-2-8 · 전자 979-11-220005-4-2 · 아마존 979-8145738483</dd>
+            <dt data-en="Price">정가</dt><dd data-en="Korean-territory print KRW 32,000 · E-book KRW 22,000 · Amazon paperback $39.99 · Kindle $19.99">국내판 종이 32,000원 · 전자 22,000원 · 아마존 페이퍼백 $39.99 · 킨들 $19.99</dd>
+            <dt data-en="Buy">구매</dt><dd data-en="<a class='link' href='https://www.amazon.com/dp/B0HT2JT6T2'>Amazon — paperback →</a> · <a class='link' href='https://www.amazon.com/dp/B0HBZT41QT'>Kindle →</a>">아마존 페이퍼백 → · 킨들 →</dd>
+            <dt data-en="Korean edition">국내판</dt><dd data-en="Kyobo POD application filed; awaiting production approval, not yet on sale in Korea">교보문고 POD 제작 신청 완료 — 승인 대기, 국내 판매 개시 전</dd>
           </dl>
         </div>
-        <span class="badge rev">KDP 심사 중</span>
+        <span class="badge done" data-en="Live · Published">Live · 발행 완료</span>
       </li>
     </ul>
-    <p class="note">▸ 유통: 종이책은 소량 유통대행을 통한 국내 서점 공급, 영문판은 아마존 KDP 심사 중입니다. “전국 서점·아마존에서 판매 중”으로 표기하지 않습니다.<br />
+    <p class="note" data-en="▸ Distribution: the Korean print edition is on sale through Kyobo Book Centre POD (printed to order); the English edition is on sale on Amazon as a paperback and a Kindle edition. The Kyobo POD English edition is awaiting production approval.<br />▸ Publishing service: manuscript to book with ISBN, editing, design and POD — Standard KRW 1,500,000 · Premium KRW 2,000,000 (VAT excluded), confirmed after consultation on length and print run.">▸ 유통: 국문 종이책은 교보문고 POD(주문 후 제작)로 판매 중이고, 영문판은 아마존에서 페이퍼백과 킨들로 판매 중입니다. 교보문고 POD 영문판은 제작 승인을 기다리고 있습니다.<br />
       ▸ 출판 서비스: 원고를 ISBN·편집·디자인·POD로 책으로 만드는 출판 대행 — 스탠다드 150만 원 · 프리미엄 200만 원(VAT 별도), 쪽수·부수에 따라 상담 후 확정.</p>
   </div>
 </section>
@@ -792,9 +809,9 @@ th{background:#FAF7F1}
   <div class="wrap">
     <div class="shead">
       <span class="num">04</span>
-      <h2>공식 문의처<em>Contact</em></h2>
+      <h2 data-en="Contact">공식 문의처<em>Contact</em></h2>
     </div>
-    <p class="deck">
+    <p class="deck" data-en="For lectures, advisory work, event planning, publishing and press requests, please use the channels below. Interview and contribution requests come through the same channel.">
       강연·자문·행사 기획·출판 문의는 아래로 연락 주십시오. 인터뷰·기고 요청도 같은 창구로 받습니다.
       <span class="en">For lectures, advisory work, event planning, publishing and press requests, please use the channels below.</span>
     </p>
@@ -802,26 +819,26 @@ th{background:#FAF7F1}
       <li>
         <div class="k">Email</div>
         <div class="v"><a href="mailto:info@linsk.co.kr">info@linsk.co.kr</a></div>
-        <div class="n">강연·자문·행사·출판·인터뷰 통합 창구</div>
+        <div class="n" data-en="One channel for lectures, advisory work, events, publishing and interviews">강연·자문·행사·출판·인터뷰 통합 창구</div>
       </li>
       <li>
         <div class="k">Web</div>
         <div class="v"><a href="https://linsk.co.kr/Contact">linsk.co.kr/Contact</a></div>
-        <div class="n">문의 폼 (아카데미·행사·기타)</div>
+        <div class="n" data-en="Enquiry form (academy, events, other)">문의 폼 (아카데미·행사·기타)</div>
       </li>
       <li>
         <div class="k">Channel Talk</div>
         <div class="v"><a href="https://linsk.channel.io">linsk.channel.io</a></div>
-        <div class="n">실시간 상담</div>
+        <div class="n" data-en="Live chat">실시간 상담</div>
       </li>
       <li>
         <div class="k">Company</div>
         <div class="v"><a href="https://linsk.co.kr">linsk.co.kr</a></div>
-        <div class="n">(주)린스크 · 린스크북스</div>
+        <div class="n" data-en="LINSK Co., Ltd. · LINSK Books">(주)린스크 · 린스크북스</div>
       </li>
       <li class="wide">
         <div class="k">Office</div>
-        <div class="v">부산광역시 부산진구 동천로 116, 5층 502호 <span style="color:var(--muted);font-size:13px">(47247)</span></div>
+        <div class="v" data-en="116 Dongcheon-ro, 5F Room 502, Busanjin-gu, Busan 47247, Republic of Korea">부산광역시 부산진구 동천로 116, 5층 502호 <span style="color:var(--muted);font-size:13px">(47247)</span></div>
         <div class="n">116 Dongcheon-ro, Busanjin-gu, Busan 47247, Republic of Korea · (주)린스크 · 대표이사 남지혜 · 사업자등록번호 195-88-03676 · 법인등록번호 180111-0160923</div>
       </li>
     </ul>
@@ -833,23 +850,23 @@ th{background:#FAF7F1}
   <div class="wrap">
     <div class="shead">
       <span class="num">05</span>
-      <h2>보도 · 외부 언급<em>Press mentions</em></h2>
+      <h2 data-en="Press mentions">보도 · 외부 언급<em>Press mentions</em></h2>
     </div>
-    <p class="deck">
+    <p class="deck" data-en="Only verifiable mentions are listed. Most are event and company news; in-depth interviews are the next thing to build.">
       확인 가능한 보도만 링크합니다. 대부분 행사·법인 소식이며, 전문성 인터뷰는 앞으로 쌓아 갈 영역입니다.
       <span class="en">Only verifiable mentions are listed. Most are event and company news; in-depth interviews are the next thing to build.</span>
     </p>
     <ul class="press">
-      <li><span class="d">2024.09.01</span><span class="m">아이뉴스24<span>린스크 밋업 행사 보도 — 주최·발표자로 등장</span></span><a class="go" href="https://www.inews24.com/view/1758642">기사 →</a></li>
-      <li><span class="d">2023.09.02</span><span class="m">이지경제<span>MICE 교육과정 참가자 코멘트</span></span><a class="go" href="https://www.ezyeconomy.com/news/articleView.html?idxno=125601">기사 →</a></li>
-      <li><span class="d">2013.11.08</span><span class="m">매일경제<span>신설법인 공시</span></span><a class="go" href="https://www.mk.co.kr/news/business/5783594">기사 →</a></li>
+      <li><span class="d">2024.09.01</span><span class="m">아이뉴스24<span data-en="Coverage of a LINSK meetup — as organiser and speaker">린스크 밋업 행사 보도 — 주최·발표자로 등장</span></span><a class="go" href="https://www.inews24.com/view/1758642" data-en="Article →">기사 →</a></li>
+      <li><span class="d">2023.09.02</span><span class="m">이지경제<span data-en="Participant comment on a MICE training course">MICE 교육과정 참가자 코멘트</span></span><a class="go" href="https://www.ezyeconomy.com/news/articleView.html?idxno=125601" data-en="Article →">기사 →</a></li>
+      <li><span class="d">2013.11.08</span><span class="m">매일경제<span data-en="New company registration notice">신설법인 공시</span></span><a class="go" href="https://www.mk.co.kr/news/business/5783594" data-en="Article →">기사 →</a></li>
     </ul>
 
-    <h3 style="font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:34px 0 12px">전시 · 활동 · Exhibitions</h3>
+    <h3 style="font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:34px 0 12px" data-en="Exhibitions">전시 · 활동 · Exhibitions</h3>
     <ul class="press">
-      <li><span class="d">2025.06</span><span class="m">부산디자인페스티벌<span>LazyPour·La Muse du Vin 협업 와인 라벨 전시·판매</span></span></li>
-      <li><span class="d">2025.09</span><span class="m">단체전 《밤에는 작가》<span>참여</span></span></li>
-      <li><span class="d">2026~</span><span class="m">개인전 《Still Blooming》<span>부산 벡스코역 H갤러리 — 준비 중 (일정 확정 전)</span></span></li>
+      <li><span class="d">2025.06</span><span class="m">부산디자인페스티벌<span data-en="Wine-label collaboration with LazyPour and La Muse du Vin — exhibited and sold">LazyPour·La Muse du Vin 협업 와인 라벨 전시·판매</span></span></li>
+      <li><span class="d">2025.09</span><span class="m">단체전 《밤에는 작가》<span data-en="Participant">참여</span></span></li>
+      <li><span class="d">2026~</span><span class="m">개인전 《Still Blooming》<span data-en="H Gallery, BEXCO Station, Busan — in preparation (dates not yet fixed)">부산 벡스코역 H갤러리 — 준비 중 (일정 확정 전)</span></span></li>
     </ul>
   </div>
 </section>
@@ -859,35 +876,25 @@ th{background:#FAF7F1}
   <div class="wrap">
     <div class="shead">
       <span class="num">06</span>
-      <h2>자주 묻는 질문<em>FAQ</em></h2>
+      <h2 data-en="FAQ">자주 묻는 질문<em>FAQ</em></h2>
     </div>
     <div class="faq">
       <details open>
-        <summary>남지혜는 누구인가요?</summary>
-        <p>부산의 (주)린스크 대표이사이자 린스크북스 발행인입니다. 2013년 나무컨벤션을 세워 10년 넘게 국제회의와 포럼을 기획했고, 2022년 부산대학교 국제전문대학원에서 국제학 박사 학위를 받았습니다. 2023년부터 부산대학교 국제전문대학원에서, 2026년부터 영산대학교 관광컨벤션학과에서 마이스·컨벤션을 가르칩니다.</p>
+        <summary data-en="Who is Jihye Nam?">남지혜는 누구인가요?</summary>
+        <p data-en="Jihye Nam, PhD, is the CEO of LINSK Co., Ltd. in Busan and the publisher of LINSK Books. She founded Namoo Convention in 2013 and has planned international conferences and forums for more than ten years, and she received her PhD in International Studies from Pusan National University in 2022. She has taught at the Pusan National University Graduate School of International Studies since 2023 and at Youngsan University's Department of Tourism and Convention since 2026.">부산의 (주)린스크 대표이사이자 린스크북스 발행인입니다. 2013년 나무컨벤션을 세워 10년 넘게 국제회의와 포럼을 기획했고, 2022년 부산대학교 국제전문대학원에서 국제학 박사 학위를 받았습니다. 2023년부터 부산대학교 국제전문대학원에서, 2026년부터 영산대학교 관광컨벤션학과에서 마이스·컨벤션을 가르칩니다.</p>
       </details>
       <details>
-        <summary>(주)린스크는 무슨 일을 하나요?</summary>
-        <p>부산에서 외국인 유학생의 정착·취업·창업을 교육과 행사로 설계하는 회사입니다. 취업 아카데미, 역량 강화 교육, 창업 교육, 지역 기업 토크 콘서트, 유학생 페어·채용상담회, B2B 프로그램 설계, 린스크북스 출판을 운영합니다.</p>
+        <summary data-en="What does LINSK Co., Ltd. do?">(주)린스크는 무슨 일을 하나요?</summary>
+        <p data-en="LINSK designs settlement, employability and startup programmes for international students in Busan through education and events. It runs an employment academy, skills training, startup education, talk concerts with local companies, international student fairs and job counselling sessions, B2B programme design, and publishing through LINSK Books.">부산에서 외국인 유학생의 정착·취업·창업을 교육과 행사로 설계하는 회사입니다. 취업 아카데미, 역량 강화 교육, 창업 교육, 지역 기업 토크 콘서트, 유학생 페어·채용상담회, B2B 프로그램 설계, 린스크북스 출판을 운영합니다.</p>
       </details>
       <details>
-        <summary>어떤 책을 냈나요?</summary>
-        <p>그림에세이 《내 안에 피어나는 꽃을 믿어》를 2026년 10월 31일 발행했습니다(ISBN 979-11-220005-0-4). 실무서 《AI 시대의 이벤트 기획과 운영》은 2026년 12월 1일 발행 예정이며(ISBN 979-11-220005-1-1), 영문판은 아마존 KDP 심사 중입니다(ISBN 979-11-220005-2-8). 2020년 KCI 등재 논문 「코로나 19, 마이스 산업의 구조적 분석과 언택트 컨벤션의 활성화 방안」을 썼습니다.</p>
+        <summary data-en="What books has she published?">어떤 책을 냈나요?</summary>
+        <p data-en="She published the illustrated essay Still Blooming (I Believe in the Flower Blooming Inside Me) on 31 October 2026 (ISBN 979-11-220005-0-4). The practice handbook Event Planning and Operations in the Age of AI was published in Korean on 1 December 2026 and is on sale as a Kyobo POD edition (ISBN 979-11-220005-1-1). The English edition is live on Amazon KDP as a paperback ($39.99) and a Kindle edition ($19.99) (ISBN 979-8145738483). In 2020 she published the KCI-listed paper “COVID-19: A Structural Analysis of the MICE Industry and Measures to Revitalize Untact Conventions.”">그림에세이 《내 안에 피어나는 꽃을 믿어》를 2026년 10월 31일 발행했습니다(ISBN 979-11-220005-0-4). 실무서 《AI 시대의 이벤트 기획과 운영》은 2026년 12월 1일 국문판을 발행했고 교보문고 POD로 판매 중입니다(ISBN 979-11-220005-1-1). 영문판 Event Planning and Operations in the Age of AI는 아마존에서 페이퍼백($39.99)과 킨들($19.99)로 판매 중입니다(ISBN 979-8145738483). 2020년 KCI 등재 논문 「코로나 19, 마이스 산업의 구조적 분석과 언택트 컨벤션의 활성화 방안」을 썼습니다.</p>
       </details>
       <details>
-        <summary>강연·자문·행사·출판 문의는 어디로 하나요?</summary>
-        <p>info@linsk.co.kr 로 문의하시면 됩니다. 웹 문의 페이지는 linsk.co.kr/Contact, 채널톡은 linsk.channel.io 입니다. 사업장은 부산광역시 부산진구 동천로 116, 5층 502호입니다. 온라인 강연과 영어 강의도 가능합니다.</p>
+        <summary data-en="Where do I send an enquiry?">강연·자문·행사·출판 문의는 어디로 하나요?</summary>
+        <p data-en="Write to info@linsk.co.kr. The web enquiry page is linsk.co.kr/Contact and Channel Talk is linsk.channel.io. The office is at 116 Dongcheon-ro, 5F Room 502, Busanjin-gu, Busan. Lectures can also be given online and in English.">info@linsk.co.kr 로 문의하시면 됩니다. 웹 문의 페이지는 linsk.co.kr/Contact, 채널톡은 linsk.channel.io 입니다. 사업장은 부산광역시 부산진구 동천로 116, 5층 502호입니다. 온라인 강연과 영어 강의도 가능합니다.</p>
       </details>
-    </div>
-
-    <div class="verify">
-      <strong>이 페이지의 원칙</strong>
-      <ul>
-        <li>확인할 수 있는 기록만 담았습니다. 확인되지 않은 수상 이력·학회 직함은 넣지 않았습니다.</li>
-        <li>발행 예정 도서는 ‘발행 예정’으로, 심사 중인 판본은 ‘심사 중’으로 표기했습니다.</li>
-        <li>주소는 현 사업장(부산광역시 부산진구 동천로 116, 5층 502호) 하나만 사용합니다. 옛 주소는 어디에도 남기지 않았습니다.</li>
-        <li>학위·경력·발행 정보는 2026년 11월 28일 기준으로 확인했습니다. 이후 변동은 이 페이지에 반영합니다.</li>
-      </ul>
     </div>
   </div>
 </section>
@@ -899,23 +906,23 @@ th{background:#FAF7F1}
     <div class="lx-ft-top">
       <div>
         <p class="lx-ft-word">LINSK <em>Books</em></p>
-        <p class="lx-ft-sub">남지혜 공식 실적 · (주)린스크 대표이사 · 린스크북스 발행인</p>
+        <p class="lx-ft-sub" data-en="Jihye Nam, official record · CEO, LINSK Co., Ltd. · Publisher, LINSK Books">남지혜 공식 실적 · (주)린스크 대표이사 · 린스크북스 발행인</p>
       </div>
-      <nav class="lx-ft-links" aria-label="바닥글 메뉴">
-        <a href="https://books.linsk.co.kr/">린스크북스</a>
-        <a href="https://books.linsk.co.kr/magazine/">매거진</a>
-        <a href="https://books.linsk.co.kr/lecture/">강연·특강</a>
-        <a href="https://books.linsk.co.kr/publish/">출판 서비스</a>
+      <nav class="lx-ft-links" aria-label="바닥글 메뉴" data-en-aria="Footer">
+        <a href="https://books.linsk.co.kr/" data-en="LINSK Books">린스크북스</a>
+        <a href="https://books.linsk.co.kr/magazine/" data-en="Magazine">매거진</a>
+        <a href="https://books.linsk.co.kr/lecture/" data-en="Lectures">강연·특강</a>
+        <a href="https://books.linsk.co.kr/publish/" data-en="Publishing service">출판 서비스</a>
         <a href="https://books.linsk.co.kr/pco/">PCO</a>
-        <a href="https://blog.naver.com/namoostudy">네이버 블로그</a>
+        <a href="https://blog.naver.com/namoostudy" data-en="Naver Blog">네이버 블로그</a>
         <a href="https://brunch.co.kr/@njh1211">브런치</a>
         <a href="https://busanglobal.substack.com">Substack 《Busan Global》</a>
         <a href="https://www.linkedin.com/in/jihye-nam-699bb593">LinkedIn</a>
       </nav>
     </div>
     <div class="lx-ft-bot">
-      <span>© 2026 LINSK Co., Ltd. · LINSK BOOKS · Jihye Nam. All rights reserved. 무단 전재·재배포·AI 학습 및 상업적 무단 도용 금지 · <a href="/rights/">Copyright &amp; IP Policy</a></span>
-      <span>부산광역시 부산진구 동천로 116, 5층 502호 <span class="pink">·</span> <a href="mailto:info@linsk.co.kr">info@linsk.co.kr</a></span>
+      <span data-en="© 2026 LINSK Co., Ltd. · LINSK BOOKS · Jihye Nam. All rights reserved. No reproduction, redistribution, AI training or commercial copying without permission · <a href='/rights/'>Copyright &amp; IP Policy</a>">© 2026 LINSK Co., Ltd. · LINSK BOOKS · Jihye Nam. All rights reserved. 무단 전재·재배포·AI 학습 및 상업적 무단 도용 금지 · <a href="/rights/">Copyright &amp; IP Policy</a></span>
+      <span data-en="116 Dongcheon-ro, 5F Room 502, Busanjin-gu, Busan <span class='pink'>·</span> <a href='mailto:info@linsk.co.kr'>info@linsk.co.kr</a>">부산광역시 부산진구 동천로 116, 5층 502호 <span class="pink">·</span> <a href="mailto:info@linsk.co.kr">info@linsk.co.kr</a></span>
     </div>
   </div>
 </footer>
@@ -927,6 +934,99 @@ th{background:#FAF7F1}
   function close(){ opened.forEach(function(x){ x.open=false; }); opened=[]; }
   window.addEventListener('beforeprint',open);
   window.addEventListener('afterprint',close);
+})();
+</script>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ---------- KR / EN ---------- */
+  var KEY = 'linsk-track-record-lang';
+  var META = {
+    en: {
+      title: 'Jihye Nam, Ph.D. — Official Record | LINSK Co., Ltd.',
+      desc: 'The official record of Jihye Nam, PhD — CEO of LINSK Co., Ltd., publisher of LINSK Books and adjunct professor at Pusan National University and Youngsan University. Services and programmes, academics, lectures and research, books, and official contact.',
+      ogTitle: 'Jihye Nam, Ph.D. — Official Record | LINSK',
+      ogDesc: 'She plans international conferences and turns that practice into research and books. Services and programmes / academics, lectures and research / publishing / contact.'
+    }
+  };
+
+  var i;
+  var textPairs = [];
+  var nodes = document.querySelectorAll('[data-en]');
+  for (i = 0; i < nodes.length; i++) {
+    textPairs.push({ el: nodes[i], ko: nodes[i].innerHTML });
+  }
+  var attrPairs = [];
+  var altNodes = document.querySelectorAll('[data-en-alt]');
+  for (i = 0; i < altNodes.length; i++) {
+    attrPairs.push({ el: altNodes[i], name: 'alt', ko: altNodes[i].getAttribute('alt'), en: altNodes[i].getAttribute('data-en-alt') });
+  }
+  var ariaNodes = document.querySelectorAll('[data-en-aria]');
+  for (i = 0; i < ariaNodes.length; i++) {
+    attrPairs.push({ el: ariaNodes[i], name: 'aria-label', ko: ariaNodes[i].getAttribute('aria-label'), en: ariaNodes[i].getAttribute('data-en-aria') });
+  }
+  var labelNodes = document.querySelectorAll('[data-en-label]');
+  for (i = 0; i < labelNodes.length; i++) {
+    attrPairs.push({ el: labelNodes[i], name: 'data-label', ko: labelNodes[i].getAttribute('data-label'), en: labelNodes[i].getAttribute('data-en-label') });
+  }
+
+  var titleKo = document.title;
+  var descMeta = document.querySelector('meta[name="description"]');
+  var ogTitle = document.querySelector('meta[property="og:title"]');
+  var ogDesc = document.querySelector('meta[property="og:description"]');
+  var ogLocale = document.querySelector('meta[property="og:locale"]');
+  var descKo = descMeta ? descMeta.getAttribute('content') : '';
+  var ogTitleKo = ogTitle ? ogTitle.getAttribute('content') : '';
+  var ogDescKo = ogDesc ? ogDesc.getAttribute('content') : '';
+
+  function applyLang(lang) {
+    var en = (lang === 'en');
+    if (!en) lang = 'ko';
+    document.documentElement.setAttribute('lang', lang);
+    document.documentElement.setAttribute('data-lang', lang);
+
+    var j, k;
+    for (j = 0; j < textPairs.length; j++) {
+      textPairs[j].el.innerHTML = en ? textPairs[j].el.getAttribute('data-en') : textPairs[j].ko;
+    }
+    for (k = 0; k < attrPairs.length; k++) {
+      var pair = attrPairs[k];
+      var val = en ? pair.en : pair.ko;
+      if (val !== null && pair.el.getAttribute(pair.name) !== val) pair.el.setAttribute(pair.name, val);
+    }
+
+    document.title = en ? META.en.title : titleKo;
+    if (descMeta) descMeta.setAttribute('content', en ? META.en.desc : descKo);
+    if (ogTitle) ogTitle.setAttribute('content', en ? META.en.ogTitle : ogTitleKo);
+    if (ogDesc) ogDesc.setAttribute('content', en ? META.en.ogDesc : ogDescKo);
+    if (ogLocale) ogLocale.setAttribute('content', en ? 'en_US' : 'ko_KR');
+
+    var btns = document.querySelectorAll('.lang-btn');
+    for (var m = 0; m < btns.length; m++) {
+      var on = btns[m].getAttribute('data-lang') === lang;
+      btns[m].classList.toggle('on', on);
+      btns[m].setAttribute('aria-pressed', on ? 'true' : 'false');
+    }
+
+    try { localStorage.setItem(KEY, lang); } catch (e) {}
+    try { history.replaceState(null, '', location.pathname + (en ? '?lang=en' : '') + location.hash); } catch (e) {}
+  }
+
+  var langBtns = document.querySelectorAll('.lang-btn');
+  for (var n = 0; n < langBtns.length; n++) {
+    langBtns[n].addEventListener('click', function () { applyLang(this.getAttribute('data-lang')); });
+  }
+
+  var initial = null;
+  var fromUrl = /[?&]lang=(ko|en)\b/.exec(location.search);
+  if (fromUrl) {
+    initial = fromUrl[1];
+  } else {
+    try { initial = localStorage.getItem(KEY); } catch (e) {}
+  }
+  if (initial === 'en') applyLang('en');
 })();
 </script>
 </body>
