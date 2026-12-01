@@ -75,6 +75,7 @@
   --sh:0 1px 0 rgba(11,14,20,.03), 0 14px 34px -22px rgba(11,14,20,.35);
 }
 body[data-mode="reviewer"]{--acc:#FF6B00;--acc-2:#F97316;--acc-soft:#FFF1E4}
+[id]{scroll-margin-top:130px}
 
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
@@ -274,8 +275,7 @@ html[lang="en"] .hero h1{font-size:clamp(28px,3.6vw,48px);letter-spacing:-.028em
 /* 탭 */
 .tabbar{
   position:sticky;top:66px;z-index:60;
-  background:rgba(251,250,247,.95);
-  -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
+  background:var(--paper);
   border-bottom:1px solid var(--line);margin-top:36px;
 }
 .tabs{display:flex;gap:8px;padding:10px 0;overflow-x:auto;scrollbar-width:none}
@@ -563,6 +563,7 @@ h3.blk .tt{display:block}
   .role{padding:20px}
   .role h3{font-size:19px}
   .tabbar{top:58px}
+  [id]{scroll-margin-top:112px}
   .panel{padding-top:44px}
   .grid3,.types,.benefits,.split,.steps{grid-template-columns:1fr}
   .step{border-right:0;border-bottom:1px solid var(--line)}
