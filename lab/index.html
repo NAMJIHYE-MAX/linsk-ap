@@ -682,8 +682,35 @@ section[id]{scroll-margin-top:92px}
 .book-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
 .book-note{margin-top:16px;padding-top:12px;border-top:1px dashed var(--line-2);font-size:11.5px;line-height:1.75;color:var(--muted)}
 
-/* 하단 4열 */
-.ftr-top{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:36px}
+/* 매거진 《LINSK GLOBAL》 */
+.mag-feature{
+  display:grid;grid-template-columns:.4fr .6fr;gap:40px;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:34px;margin-bottom:24px;
+}
+.mag-cover{
+  position:relative;overflow:hidden;background:var(--ink);color:#fff;border-radius:2px;
+  aspect-ratio:3/4;padding:24px 22px;display:flex;flex-direction:column;justify-content:space-between;
+  box-shadow:0 18px 40px rgba(21,24,29,.2);
+}
+.mag-cover::after{
+  content:"";position:absolute;right:-46px;bottom:-46px;width:170px;height:170px;border-radius:50%;
+  background:radial-gradient(circle at 32% 28%,rgba(255,30,138,.55),rgba(255,30,138,0) 70%);
+}
+.mag-cover .mc-top{display:flex;justify-content:space-between;gap:8px;font-size:9px;font-weight:700;letter-spacing:.18em;color:#9AA3AE}
+.mag-cover .mc-no{display:block;font-family:var(--serif);font-size:56px;font-weight:700;line-height:1;color:var(--pink)}
+.mag-cover .mc-title{display:block;font-family:var(--serif);font-size:29px;font-weight:700;line-height:1.08;letter-spacing:-.01em;margin-top:8px}
+.mag-cover .mc-title em{font-style:normal;color:var(--sky)}
+.mag-cover .mc-bot b{display:block;font-family:var(--serif);font-size:13px;font-weight:700;color:#fff;margin-bottom:4px}
+.mag-cover .mc-bot span{display:block;font-size:9px;letter-spacing:.1em;color:#9AA3AE;line-height:1.6}
+.mag-body h3{font-family:var(--serif);font-size:clamp(19px,2.2vw,24px);font-weight:700;color:var(--ink);line-height:1.42;letter-spacing:-.03em;margin-bottom:8px}
+.mag-body > p:not(.book-sub):not(.book-note){font-size:13.5px;font-weight:300;line-height:1.85;color:var(--body)}
+.mag-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.mag-tags span{font-size:11px;font-weight:600;color:var(--ink-soft);border:1px solid var(--line-2);border-radius:999px;padding:4px 10px;letter-spacing:-.01em}
+.mag-tags span:nth-child(1){color:var(--pink-deep);border-color:rgba(255,30,138,.45);background:var(--pink-soft)}
+.mag-tags span:nth-child(2){color:var(--sky-deep);border-color:rgba(0,174,239,.45);background:var(--sky-soft)}
+
+/* 하단 5열 */
+.ftr-top{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr 1fr;gap:30px}
 
 
 .track-sub{margin-top:22px;padding:18px 20px;background:#fff;border:1px solid var(--line);border-left:3px solid var(--pink);border-radius:var(--r)}
@@ -696,8 +723,9 @@ section[id]{scroll-margin-top:92px}
 .track-boundary{margin-top:12px;padding-top:12px;border-top:1px dashed var(--line-2);font-size:12px;line-height:1.75;color:var(--muted)}
 .track-boundary b{color:var(--ink-soft)}
 @media (max-width:1040px){
-  .book-feature{grid-template-columns:1fr;gap:28px;padding:28px}
+  .book-feature,.mag-feature{grid-template-columns:1fr;gap:28px;padding:28px}
   .book-covers{max-width:420px}
+  .mag-cover{max-width:320px}
 }
 @media (max-width:900px){
   .nav{top:70px;max-height:calc(100vh - 70px);padding:8px 20px 16px}
@@ -709,8 +737,11 @@ section[id]{scroll-margin-top:92px}
   .ftr-top{grid-template-columns:1fr 1fr}
 }
 @media (max-width:600px){
-  .book-feature{padding:20px}
+  .book-feature,.mag-feature{padding:20px}
   .book-covers{max-width:100%;gap:10px}
+  .mag-cover{max-width:100%;padding:20px 18px}
+  .mag-cover .mc-no{font-size:46px}
+  .mag-cover .mc-title{font-size:25px}
   .book-spec .row{grid-template-columns:1fr;gap:2px;padding:9px 0}
   .oc-facts li{grid-template-columns:66px 1fr}
   .principles li{grid-template-columns:24px 1fr;gap:8px}
@@ -753,6 +784,7 @@ section[id]{scroll-margin-top:92px}
       <a href="#publications"><b>08</b><span data-ko="전문서적 및 출판물" data-en="Books &amp; publications">전문서적 및 출판물</span></a>
       <a href="#press"><b>09</b><span data-ko="보도자료·공지" data-en="Press &amp; notices">보도자료·공지</span></a>
       <a href="#contact"><b>10</b><span data-ko="공동연구 및 연구용역 문의" data-en="Contact">공동연구 및 연구용역 문의</span></a>
+      <a href="https://books.linsk.co.kr/magazine/" target="_blank" rel="noopener"><b>11</b><span data-ko="매거진 《LINSK GLOBAL》" data-en="Magazine · LINSK GLOBAL">매거진 《LINSK GLOBAL》</span></a>
     </nav>
     <div class="hdr-right">
       <div class="lang" role="group" aria-label="Language / 언어">
@@ -780,6 +812,7 @@ section[id]{scroll-margin-top:92px}
         <div class="hero-cta">
           <a class="btn btn-pink" href="#research" data-ko="3대 연구영역 보기" data-en="Explore our research">3대 연구영역 보기</a>
           <a class="btn btn-line" href="#publications" data-ko="대표 전문서적" data-en="Featured book">대표 전문서적</a>
+          <a class="btn btn-ghost" href="https://books.linsk.co.kr/magazine/" target="_blank" rel="noopener" data-ko="매거진 《LINSK GLOBAL》" data-en="Magazine · LINSK GLOBAL">매거진 《LINSK GLOBAL》</a>
         </div>
         <div class="tagrow">
           <span class="tag strong" data-ko="글로벌 인재·국제교류" data-en="Global talent &amp; exchange">글로벌 인재·국제교류</span>
@@ -913,7 +946,7 @@ section[id]{scroll-margin-top:92px}
     <div class="about-grid">
       <div class="about-copy rv">
         <p data-ko="연구의 재료는 현장입니다. 부산에서 국제행사를 기획해 온 PCO 10년의 실무 기록, 출판사 린스크북스에서 국문판과 영문판을 함께 만든 편집·출판 경험, 국내외여행업을 운영하며 관광 상품을 설계해 온 경험이 연구의 출발점입니다. 별도 법인을 세우지 않고 ㈜린스크 안에서 연구합니다." data-en="The raw material of our research is the field: a decade of PCO practice planning international events in Busan, the editorial and publishing experience of producing Korean and English editions at LINSK Books, and the experience of designing travel products under a licensed domestic and international travel business. We do not create a separate legal entity; the institute works inside LINSK Co., Ltd.">연구의 재료는 현장입니다. 부산에서 국제행사를 기획해 온 PCO 10년의 실무 기록, 출판사 린스크북스에서 국문판과 영문판을 함께 만든 편집·출판 경험, 국내외여행업을 운영하며 관광 상품을 설계해 온 경험이 연구의 출발점입니다. 별도 법인을 세우지 않고 ㈜린스크 안에서 연구합니다.</p>
-        <p data-ko="방법은 네 단계입니다. 유학생과 시니어 기업가, 지역 사업자를 먼저 만나 묻고, 공개 통계와 정책 문서로 그 목소리의 위치를 확인하고, 작은 프로그램으로 제안을 굴려 본 뒤, 리포트와 뉴스레터·책으로 공개합니다. 결과는 읽히는 형태로 남깁니다." data-en="Our method has four stages: we first meet international students, senior entrepreneurs and local businesses and ask; we locate those voices against public statistics and policy documents; we test proposals at small scale; and we publish them as reports, a newsletter and books. Results are left in a form people actually read.">방법은 네 단계입니다. 유학생과 시니어 기업가, 지역 사업자를 먼저 만나 묻고, 공개 통계와 정책 문서로 그 목소리의 위치를 확인하고, 작은 프로그램으로 제안을 굴려 본 뒤, 리포트와 뉴스레터·책으로 공개합니다. 결과는 읽히는 형태로 남깁니다.</p>
+        <p data-ko="방법은 네 단계입니다. 유학생과 시니어 기업가, 지역 사업자를 먼저 만나 묻고, 공개 통계와 정책 문서로 그 목소리의 위치를 확인하고, 작은 프로그램으로 제안을 굴려 본 뒤, 리포트와 매거진·뉴스레터·책으로 공개합니다. 결과는 읽히는 형태로 남깁니다." data-en="Our method has four stages: we first meet international students, senior entrepreneurs and local businesses and ask; we locate those voices against public statistics and policy documents; we test proposals at small scale; and we publish them as reports, a magazine, a newsletter and books. Results are left in a form people actually read.">방법은 네 단계입니다. 유학생과 시니어 기업가, 지역 사업자를 먼저 만나 묻고, 공개 통계와 정책 문서로 그 목소리의 위치를 확인하고, 작은 프로그램으로 제안을 굴려 본 뒤, 리포트와 매거진·뉴스레터·책으로 공개합니다. 결과는 읽히는 형태로 남깁니다.</p>
 
         <div class="disclaimer">
           <span class="badge" data-ko="지위" data-en="Status">지위</span>
@@ -1365,7 +1398,65 @@ section[id]{scroll-margin-top:92px}
     <div class="sec-head rv">
       <p class="eyebrow" data-ko="Publications" data-en="Publications">Publications</p>
       <h2 id="pub-h" data-ko="전문서적 및 출판물" data-en="Professional books and publications">전문서적 및 출판물</h2>
-      <p data-ko="연구소장의 전문서적과 출판물, 뉴스레터를 모았습니다. 연구소 출범 이전에 낸 저술은 <b>[연구소장 개인 전문저서]</b>로 구분해 표기하며, 연구소의 법인 성과와 합산하지 않습니다." data-en="The director's professional titles, publications and newsletter. Books published before the institute's launch are marked <b>[Director's professional title]</b> and are not combined with the institute's corporate output.">연구소장의 전문서적과 출판물, 뉴스레터를 모았습니다. 연구소 출범 이전에 낸 저술은 <b>[연구소장 개인 전문저서]</b>로 구분해 표기하며, 연구소의 법인 성과와 합산하지 않습니다.</p>
+      <p data-ko="연구소장의 전문서적과 출판물, 뉴스레터를 모았습니다. 연구소가 발행하는 매거진 《LINSK GLOBAL》도 함께 실었습니다. 연구소 출범 이전에 낸 저술은 <b>[연구소장 개인 전문저서]</b>로 구분해 표기하며, 연구소의 법인 성과와 합산하지 않습니다." data-en="The magazine LINSK GLOBAL, published by the institute, together with the director's professional titles, publications and newsletter. Books published before the institute's launch are marked <b>[Director's professional title]</b> and are not combined with the institute's corporate output.">연구소장의 전문서적과 출판물, 뉴스레터를 모았습니다. 연구소가 발행하는 매거진 《LINSK GLOBAL》도 함께 실었습니다. 연구소 출범 이전에 낸 저술은 <b>[연구소장 개인 전문저서]</b>로 구분해 표기하며, 연구소의 법인 성과와 합산하지 않습니다.</p>
+    </div>
+
+    <div class="mag-feature rv" aria-labelledby="mag-h">
+      <div class="mag-cover" role="img" aria-label="《LINSK GLOBAL》 Vol.01 표지 / Vol.01 cover">
+        <div class="mc-top"><span>LINSK · BUSAN</span><span>VOL. 01</span></div>
+        <div class="mc-mid">
+          <span class="mc-no">01</span>
+          <span class="mc-title">LINSK<br><em>GLOBAL</em></span>
+        </div>
+        <div class="mc-bot">
+          <b data-ko="부산에서 세계로" data-en="Busan · Global">부산에서 세계로</b>
+          <span>Busan · HER · Masters · Artists</span>
+          <span data-ko="2026. 11 창간 · 국문·영문" data-en="Launched Nov 2026 · KR / EN">2026. 11 창간 · 국문·영문</span>
+        </div>
+      </div>
+      <div class="mag-body">
+        <div class="oc-tags">
+          <span class="out-kind badge-corp" data-ko="연구소 발행 매체" data-en="Published by the institute">연구소 발행 매체</span>
+          <span class="out-kind plain" data-ko="Vol.01 · 2026. 11" data-en="Vol.01 · Nov 2026">Vol.01 · 2026. 11</span>
+        </div>
+        <h3 id="mag-h" data-ko="《LINSK GLOBAL》 — 연구소가 발행하는 인터뷰 매거진" data-en="LINSK GLOBAL — the institute’s interview magazine">《LINSK GLOBAL》 — 연구소가 발행하는 인터뷰 매거진</h3>
+        <p class="book-sub" data-ko="부산에서 세계로 · 웹진 · Vol.01 · 국문·영문" data-en="Busan to the world · web magazine · Vol.01 · Korean and English">부산에서 세계로 · 웹진 · Vol.01 · 국문·영문</p>
+        <p data-ko="글로벌해양·AI융합연구소가 발행하는 인터뷰 매거진입니다. 부산에 사는 세계를 네 코너 — ① 유학생·글로벌(Busan) ② 여성 창업가(HER) ③ 전문가·리더(MASTERS) ④ 아트·작가(ARTISTS) — 로 나누어 인터뷰와 리서치를 싣고, 같은 글을 서브스택 뉴스레터 《Busan Global》로도 발행합니다. 유학생 정주 연구처럼 연구소가 현장에서 먼저 만난 목소리가 이 매거진에 실립니다." data-en="The interview magazine published by the Global Marine &amp; AI Convergence Institute. It divides the world living in Busan into four corners — ① international and global (Busan), ② women founders (HER), ③ experts and leaders (MASTERS), ④ artists and makers (ARTISTS) — and carries interviews and research, publishing the same pieces in the Substack newsletter Busan Global. The field voices our research meets first, as in the international-student settlement study, appear here.">글로벌해양·AI융합연구소가 발행하는 인터뷰 매거진입니다. 부산에 사는 세계를 네 코너 — ① 유학생·글로벌(Busan) ② 여성 창업가(HER) ③ 전문가·리더(MASTERS) ④ 아트·작가(ARTISTS) — 로 나누어 인터뷰와 리서치를 싣고, 같은 글을 서브스택 뉴스레터 《Busan Global》로도 발행합니다. 유학생 정주 연구처럼 연구소가 현장에서 먼저 만난 목소리가 이 매거진에 실립니다.</p>
+        <div class="mag-tags">
+          <span data-ko="① 유학생·글로벌 (Busan)" data-en="① International &amp; global (Busan)">① 유학생·글로벌 (Busan)</span>
+          <span data-ko="② 여성 창업가 (HER)" data-en="② Women founders (HER)">② 여성 창업가 (HER)</span>
+          <span data-ko="③ 전문가·리더 (MASTERS)" data-en="③ Experts &amp; leaders (MASTERS)">③ 전문가·리더 (MASTERS)</span>
+          <span data-ko="④ 아트·작가 (ARTISTS)" data-en="④ Artists &amp; makers (ARTISTS)">④ 아트·작가 (ARTISTS)</span>
+        </div>
+        <dl class="book-spec">
+          <div class="row">
+            <dt data-ko="발행" data-en="Publisher">발행</dt>
+            <dd data-ko="글로벌해양·AI융합연구소 (㈜린스크 부설)" data-en="Global Marine &amp; AI Convergence Institute (an institute of LINSK Co., Ltd.)">글로벌해양·AI융합연구소 (㈜린스크 부설)</dd>
+          </div>
+          <div class="row">
+            <dt data-ko="국장" data-en="Editor-in-Chief">국장</dt>
+            <dd data-ko="남지혜 박사" data-en="Jihye Nam, Ph.D.">남지혜 박사</dd>
+          </div>
+          <div class="row">
+            <dt data-ko="창간" data-en="First issue">창간</dt>
+            <dd data-ko="Vol.01 · 2026. 11" data-en="Vol.01 · November 2026">Vol.01 · 2026. 11</dd>
+          </div>
+          <div class="row">
+            <dt data-ko="형식" data-en="Format">형식</dt>
+            <dd data-ko="웹진 + 서브스택 뉴스레터 《Busan Global》" data-en="Web magazine plus the Substack newsletter Busan Global">웹진 + 서브스택 뉴스레터 《Busan Global》</dd>
+          </div>
+          <div class="row">
+            <dt data-ko="언어" data-en="Language">언어</dt>
+            <dd data-ko="국문 · 영문" data-en="Korean · English">국문 · 영문</dd>
+          </div>
+        </dl>
+        <div class="book-actions">
+          <a class="btn btn-pink btn-sm" href="https://books.linsk.co.kr/magazine/" data-ko="매거진 보기" data-en="Read the magazine">매거진 보기</a>
+          <a class="btn btn-line btn-sm" href="https://busanglobal.substack.com/subscribe" target="_blank" rel="noopener" data-ko="뉴스레터 구독" data-en="Subscribe to the newsletter">뉴스레터 구독</a>
+          <a class="btn btn-ghost btn-sm" href="https://form.naver.com/response/1MMPoFg9m0O" target="_blank" rel="noopener" data-ko="유학생 인터뷰 신청" data-en="Interview form (Busan)">유학생 인터뷰 신청</a>
+        </div>
+        <p class="book-note" data-ko="이 매거진은 연구소가 발행하며, 인터뷰는 응답자가 직접 쓴 답변과 게재 동의를 받은 범위 안에서만 싣습니다." data-en="The magazine is published by the institute, and interviews run only from the answers the interviewees wrote themselves and within the consent they gave.">이 매거진은 연구소가 발행하며, 인터뷰는 응답자가 직접 쓴 답변과 게재 동의를 받은 범위 안에서만 싣습니다.</p>
+      </div>
     </div>
 
     <div class="book-feature rv">
@@ -1431,11 +1522,12 @@ section[id]{scroll-margin-top:92px}
         </div>
         <h3 data-ko="《Busan Global — 부산에 사는 세계》" data-en="Busan Global">《Busan Global — 부산에 사는 세계》</h3>
         <p class="sub" data-ko="서브스택 연재 · 2026-11-25" data-en="Substack · 2026-11-25">서브스택 연재 · 2026-11-25</p>
-        <p data-ko="부산에 사는 외국인과 유학생의 이야기, 지역 비자와 정착 정보를 한·영으로 전하는 뉴스레터입니다. 2026년 11월 창간호를 냈고 연재 중이며, 연간 리포트의 초고이자 현장 기록으로 씁니다." data-en="A Korean–English newsletter on the lives of international residents and students in Busan, regional visas and settlement information. The first issue was published in November 2026 and the series continues; it serves as the field record and draft of the annual report.">부산에 사는 외국인과 유학생의 이야기, 지역 비자와 정착 정보를 한·영으로 전하는 뉴스레터입니다. 2026년 11월 창간호를 냈고 연재 중이며, 연간 리포트의 초고이자 현장 기록으로 씁니다.</p>
+        <p data-ko="부산에 사는 외국인과 유학생의 이야기, 지역 비자와 정착 정보를 한·영으로 전하는 뉴스레터입니다. 2026년 11월 창간호를 냈고 연재 중이며, 연간 리포트의 초고이자 현장 기록으로 씁니다. 같은 글을 웹진 《LINSK GLOBAL》로도 발행합니다." data-en="A Korean–English newsletter on the lives of international residents and students in Busan, regional visas and settlement information. The first issue was published in November 2026 and the series continues; it serves as the field record and draft of the annual report. The same pieces run in the LINSK GLOBAL web magazine.">부산에 사는 외국인과 유학생의 이야기, 지역 비자와 정착 정보를 한·영으로 전하는 뉴스레터입니다. 2026년 11월 창간호를 냈고 연재 중이며, 연간 리포트의 초고이자 현장 기록으로 씁니다. 같은 글을 웹진 《LINSK GLOBAL》로도 발행합니다.</p>
         <details class="oc-more">
           <summary data-ko="항목 정보" data-en="Item details">항목 정보</summary>
           <ul class="oc-facts"><li><span class="k" data-ko="저자" data-en="Author">저자</span><span class="v" data-ko="남지혜" data-en="Jihye Nam">남지혜</span></li><li><span class="k" data-ko="발행기관" data-en="Publisher">발행기관</span><span class="v" data-ko="서브스택 연재" data-en="Substack">서브스택 연재</span></li><li><span class="k" data-ko="연구소 소속" data-en="Affiliation">연구소 소속</span><span class="v" data-ko="연구소장 개인 저술 — 2026. 11 창간" data-en="Director&#x27;s own publication — launched November 2026">연구소장 개인 저술 — 2026. 11 창간</span></li><li><span class="k" data-ko="연구영역" data-en="Track">연구영역</span><span class="v" data-ko="TRACK 01 · 글로벌 인재 및 국제교류" data-en="Track 01 · Global talent and exchange">TRACK 01 · 글로벌 인재 및 국제교류</span></li><li><span class="k" data-ko="발행일" data-en="Published">발행일</span><span class="v" data-ko="2026-11-25" data-en="2026-11-25">2026-11-25</span></li><li><span class="k" data-ko="상태" data-en="Status">상태</span><span class="v" data-ko="발간 완료" data-en="Published">발간 완료</span></li><li><span class="k" data-ko="구분" data-en="Ownership">구분</span><span class="v" data-ko="연구소장 개인 저술" data-en="Director&#x27;s own publication">연구소장 개인 저술</span></li><li><span class="k" data-ko="DOI·링크" data-en="DOI / links">DOI·링크</span><span class="v" data-ko="—" data-en="—">—</span></li><li><span class="k" data-ko="PDF" data-en="PDF">PDF</span><span class="v" data-ko="—" data-en="—">—</span></li></ul>
         </details>
+<p class="meta oc-links"><a href="https://books.linsk.co.kr/magazine/" target="_blank" rel="noopener" data-ko="웹진 《LINSK GLOBAL》 보기" data-en="Read the LINSK GLOBAL web magazine">웹진 《LINSK GLOBAL》 보기</a> · <a href="https://busanglobal.substack.com/subscribe" target="_blank" rel="noopener" data-ko="뉴스레터 구독" data-en="Subscribe to the newsletter">뉴스레터 구독</a></p>
 
       </article>
       <article class="out-card arc-card rv" data-cat="publications">
@@ -1570,6 +1662,12 @@ section[id]{scroll-margin-top:92px}
         <a href="#patents" data-ko="특허 및 기술개발" data-en="Patents">특허 및 기술개발</a>
         <a href="#publications" data-ko="전문서적 및 출판물" data-en="Books &amp; publications">전문서적 및 출판물</a>
         <a href="#press" data-ko="보도자료·공지" data-en="Press &amp; notices">보도자료·공지</a>
+      </div>
+      <div class="ftr-col">
+        <h4 data-ko="매거진" data-en="Magazine">매거진</h4>
+        <a href="https://books.linsk.co.kr/magazine/" target="_blank" rel="noopener" data-ko="《LINSK GLOBAL》 Vol.01" data-en="LINSK GLOBAL Vol.01">《LINSK GLOBAL》 Vol.01</a>
+        <a href="https://busanglobal.substack.com/subscribe" target="_blank" rel="noopener" data-ko="뉴스레터 구독 (Busan Global)" data-en="Newsletter (Busan Global)">뉴스레터 구독 (Busan Global)</a>
+        <a href="https://form.naver.com/response/1MMPoFg9m0O" target="_blank" rel="noopener" data-ko="유학생 인터뷰 신청 (Busan)" data-en="Interview form (Busan)">유학생 인터뷰 신청 (Busan)</a>
       </div>
       <div class="ftr-col">
         <h4 data-ko="모법인" data-en="Parent company">모법인</h4>
