@@ -1,7 +1,7 @@
 {
   "schema": "ifus-archive/1",
   "updated": "2026-11-30",
-  "notice": "공개 가능한 항목만 등록합니다. 미발표 논문 원고, 투고 전 데이터, 특허 출원 전 기술자료, 개인정보(연락처·주민번호 등), 임대자산 규모·임차인 정보, 주식회사 혜도씨엔씨 및 ㈜린스크의 법인 재무정보는 이 파일에 넣지 않습니다.",
+  "notice": "공개 가능한 항목만 등록합니다. 미발표 논문 원고, 투고 전 데이터, 특허 출원 전 기술자료, 개인정보(연락처·주민번호 등), 임대자산 규모·임차인 정보, 주식회사 혜도씨앤씨 및 ㈜린스크의 법인 재무정보는 이 파일에 넣지 않습니다.",
   "fields": [
     "title_ko",
     "title_en",
@@ -209,11 +209,11 @@
       "title_ko": "미래도시전략연구소, 2026년 12월 1일 공식 출범",
       "title_en": "Institute for Future Urban Strategy officially launches on 1 December 2026",
       "author": "미래도시전략연구소 (Institute for Future Urban Strategy, IFUS)",
-      "affiliation": "주식회사 혜도씨엔씨 부설 연구소",
-      "publisher": "주식회사 혜도씨엔씨",
+      "affiliation": "주식회사 혜도씨앤씨 부설 연구소",
+      "publisher": "주식회사 혜도씨앤씨",
       "area": "전 연구영역 · TRACK 01–04",
       "date": "2026-12-01",
-      "abstract_ko": "2026년 12월 1일 주식회사 혜도씨엔씨 부설 사내 연구소로 공식 출범했습니다. TRACK 01 미래도시 및 도시전략 · TRACK 02 부동산 및 AI 프롭테크 · TRACK 03 경제·자본·임팩트 투자 · TRACK 04 기업경영 및 사회혁신의 네 연구영역으로 연구를 시작합니다. 2027년 과제는 착수 예정인 기획 과제이며, 외부 협약·연구용역 수주 실적은 없습니다. 본 연구소는 정부 공식 인정 기업부설연구소가 아니며, 이 항목은 언론 배포 실적이 아닌 연구소 자체 출범 공지입니다.",
+      "abstract_ko": "2026년 12월 1일 주식회사 혜도씨앤씨 부설 사내 연구소로 공식 출범했습니다. TRACK 01 미래도시 및 도시전략 · TRACK 02 부동산 및 AI 프롭테크 · TRACK 03 경제·자본·임팩트 투자 · TRACK 04 기업경영 및 사회혁신의 네 연구영역으로 연구를 시작합니다. 2027년 과제는 착수 예정인 기획 과제이며, 외부 협약·연구용역 수주 실적은 없습니다. 본 연구소는 정부 공식 인정 기업부설연구소가 아니며, 이 항목은 언론 배포 실적이 아닌 연구소 자체 출범 공지입니다.",
       "abstract_en": "The institute officially launched on 1 December 2026 as an in-house research body of HYEDO C&C Co., Ltd., across four tracks: future cities and urban strategy; real estate and AI proptech; economy, capital and impact investment; and business management and social innovation. Its 2027 projects are planned, not yet commissioned, and it holds no external agreement or commissioned study. It is not a government-certified corporate research institute, and this item is the institute's own launch notice, not a record of media distribution.",
       "doi": "",
       "link": "",
