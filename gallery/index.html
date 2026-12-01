@@ -995,6 +995,7 @@ button{font:inherit;color:inherit}
 .top3[hidden]{display:none}
 .top3-back{position:absolute;inset:0;background:rgba(14,17,22,.34);backdrop-filter:blur(3px)}
 .top3-card{position:relative;width:min(690px,100%);max-height:calc(100dvh - 44px);overflow:auto;background:#fff;border-radius:24px;padding:36px 34px 24px;box-shadow:0 44px 90px -34px rgba(14,17,22,.6);animation:top3in .26s cubic-bezier(.2,.7,.3,1)}
+.top3-card:focus{outline:none}
 @keyframes top3in{from{opacity:0;transform:translateY(16px) scale(.985)}to{opacity:1;transform:none}}
 .top3-x{position:absolute;top:14px;right:14px;width:34px;height:34px;border-radius:50%;border:0;background:var(--soft);color:var(--ink);font-size:15px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center}
 .top3-x:hover{background:#EDF1F7}
@@ -1355,7 +1356,7 @@ input.err,select.err,textarea.err{border-color:var(--pink);background:var(--pink
   <!-- ── 인기 Top 3 (첫 방문 팝업) ─────── -->
   <div class="top3" id="top3" hidden>
     <div class="top3-back" data-top3-close></div>
-    <div class="top3-card" role="dialog" aria-modal="true" aria-labelledby="top3Title" aria-describedby="top3Desc">
+    <div class="top3-card" role="dialog" aria-modal="true" aria-labelledby="top3Title" aria-describedby="top3Desc" tabindex="-1">
       <button class="top3-x" type="button" data-top3-close aria-label="닫기">✕</button>
       <p class="top3-k">LOVE BLOSSUM · BEST 3</p>
       <h2 id="top3Title">지금 이 순간 가장 인기 있는 작품 Top 3</h2>
@@ -2867,8 +2868,8 @@ input.err,select.err,textarea.err{border-color:var(--pink);background:var(--pink
       lastFocus = document.activeElement;
       modal.hidden = false;
       document.body.classList.add('top3-open');
-      var x = modal.querySelector('.top3-x');
-      if (x) { try { x.focus({ preventScroll: true }); } catch (e) {} }
+      var card = modal.querySelector('.top3-card');
+      if (card) { try { card.focus({ preventScroll: true }); } catch (e) {} }
     }
 
     function close() {
