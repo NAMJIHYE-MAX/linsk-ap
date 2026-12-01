@@ -74,6 +74,10 @@
 .lab-money td{padding:6px 3px; border-bottom:1px solid #FFEAF3; font-weight:800; text-align:right; color:var(--ink);}
 .lab-money td:first-child{text-align:left; font-weight:900;}
 .lab-money tfoot td{font-weight:900; color:var(--acc); border-bottom:0;}
+.lab-money th:first-child,.lab-money td:first-child{width:32%;}
+.lab-money th:nth-child(2),.lab-money td:nth-child(2){width:24%;}
+.lab-money th:nth-child(3),.lab-money td:nth-child(3){width:24%;}
+.lab-money th:nth-child(4),.lab-money td:nth-child(4){width:20%;}
 .lab-money input{width:100%; min-width:0; font-family:inherit; font-size:9.5px; font-weight:800; text-align:right;
   padding:5px 6px; border-radius:8px; border:1px solid var(--line); background:#fff;}
 
