@@ -253,26 +253,6 @@ h1.mast em{font-style:normal;color:var(--pink)}
 .strip-in .n em{font-style:normal;color:var(--pink);font-size:14px;margin-left:2px}
 .strip-in .t{font-size:11.5px;color:var(--muted);margin-top:5px;letter-spacing:-.01em}
 
-/* ================= 강연·특강 바로가기 ================= */
-.lband{background:#fff;padding:28px 0 2px}
-.lband-in{display:flex;align-items:center;gap:20px;flex-wrap:wrap;
-  border:1px solid var(--line);border-left:3px solid var(--pink);border-radius:3px;
-  background:linear-gradient(100deg,#FFF7FB 0%,#fff 58%);
-  padding:18px 22px;transition:border-color .18s,box-shadow .18s,transform .18s}
-.lband-in:hover{border-color:var(--pink);transform:translateY(-2px);box-shadow:0 16px 34px rgba(255,30,138,.12)}
-.lband-k{flex:none;font-size:9.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;
-  color:var(--pink);border:1px solid rgba(255,30,138,.35);border-radius:2px;padding:5px 8px;line-height:1}
-.lband-txt{display:flex;flex-direction:column;gap:4px;min-width:0}
-.lband-txt strong{font-family:var(--serif);font-weight:700;font-size:clamp(15px,1.8vw,18.5px);
-  color:var(--ink);letter-spacing:-.02em;line-height:1.32}
-.lband-txt strong em{font-style:normal;color:var(--pink)}
-.lband-txt span{font-size:12.5px;color:var(--muted);line-height:1.6}
-.lband-go{flex:none;margin-left:auto;display:inline-flex;align-items:center;gap:7px;
-  background:var(--pink);color:#fff;font-size:12.5px;font-weight:700;letter-spacing:-.01em;
-  padding:11px 16px;border-radius:var(--r);box-shadow:0 8px 20px rgba(255,30,138,.2);transition:background .18s}
-.lband-in:hover .lband-go{background:var(--pink-deep)}
-.lband-go .arw{font-size:12px}
-@media(max-width:760px){.lband-go{margin-left:0;width:100%;justify-content:center}}
 @media(max-width:820px){
   .strip-in{grid-template-columns:1fr 1fr}
   .strip-in > div{padding:18px 14px}
@@ -655,20 +635,6 @@ h1.mast em{font-style:normal;color:var(--pink)}
     </div>
   </div>
 </div>
-
-<!-- ============ 강연·특강 ============ -->
-<section class="lband" aria-label="남지혜 강연·특강">
-  <div class="wrap">
-    <a class="lband-in" href="https://books.linsk.co.kr/lecture/" target="_blank" rel="noopener">
-      <span class="lband-k" aria-hidden="true">Lectures</span>
-      <span class="lband-txt">
-        <strong data-en="Lectures by Jihye Nam, Ph.D. — <em>four tracks</em>">남지혜 박사 강연·특강 — <em>네 갈래</em>의 특강 트랙</strong>
-        <span data-en="MICE and events, global talent, AI and publishing, city branding — for universities, public agencies and companies.">마이스·이벤트 실무, 글로컬 인재, AI와 출판, 도시브랜딩 — 대학·공공기관·기업 출강.</span>
-      </span>
-      <span class="lband-go" data-en="See the lecture page <span class=&quot;arw&quot; aria-hidden=&quot;true&quot;>→</span>">강의 페이지 보기 <span class="arw" aria-hidden="true">→</span></span>
-    </a>
-  </div>
-</section>
 
 <!-- ============ 대표 도서 ============ -->
 <section class="sec" id="featured">

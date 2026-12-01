@@ -349,6 +349,40 @@ details.syl summary .en{margin-left:auto;font-size:10px;font-weight:500;letter-s
 .refund td.sky{color:var(--sky-deep);font-weight:700}
 @media(max-width:900px){.info-grid{grid-template-columns:1fr;gap:20px}}
 
+/* ============ lectures band ============ */
+.lect{background:var(--ink);color:#fff;padding:clamp(30px,4vw,44px) 0}
+.lect-in{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 236px;gap:34px;align-items:center;
+  padding:clamp(24px,3.2vw,34px) clamp(22px,3.2vw,36px);border:1px solid rgba(255,255,255,.13);
+  border-left:3px solid var(--pink);border-radius:var(--r);overflow:hidden;
+  background:radial-gradient(560px 240px at 92% -30%, rgba(255,30,138,.26), rgba(255,30,138,0) 70%),
+             radial-gradient(520px 260px at 2% 130%, rgba(0,174,239,.20), rgba(0,174,239,0) 72%)}
+.lect-k{display:inline-flex;align-items:center;gap:10px;font-size:9.5px;font-weight:700;letter-spacing:.18em;
+  text-transform:uppercase;color:#FF8FC3;margin-bottom:12px}
+.lect-k span{padding:4px 8px;border:1px solid rgba(255,255,255,.3);border-radius:2px;color:#fff;letter-spacing:.2em}
+.lect h2{font-family:var(--serif);font-weight:700;font-size:clamp(21px,2.6vw,28px);letter-spacing:-.025em;
+  line-height:1.36;color:#fff}
+.lect h2 em{font-style:normal;color:#FF5FA8}
+.lect-sub{font-size:13.5px;line-height:1.8;color:rgba(255,255,255,.72);font-weight:300;margin-top:10px;max-width:600px}
+.lect-sub b{color:#fff;font-weight:500}
+.lect-tracks{display:grid;grid-template-columns:1fr 1fr;gap:8px 22px;margin-top:16px}
+.lect-tracks li{display:flex;gap:9px;align-items:baseline;padding-top:7px;border-top:1px solid rgba(255,255,255,.13);
+  font-size:12.5px;color:rgba(255,255,255,.86);line-height:1.55}
+.lect-tracks b{font-family:var(--serif);font-size:11px;color:var(--sky);font-weight:700;flex:none}
+.lect-cta{display:flex;flex-direction:column;align-items:flex-start;gap:12px;
+  border-left:1px solid rgba(255,255,255,.13);padding-left:clamp(18px,2vw,26px)}
+.lect-fmt{font-size:11.5px;line-height:1.7;color:rgba(255,255,255,.6)}
+.lect-go{display:inline-flex;align-items:center;gap:8px;background:var(--pink);color:#fff;font-size:13px;font-weight:700;
+  letter-spacing:-.01em;padding:13px 20px;border-radius:var(--r);box-shadow:0 10px 24px rgba(255,30,138,.32);transition:.15s}
+.lect-go:hover{background:var(--pink-deep);transform:translateY(-2px)}
+.lect-mail{font-size:11px;color:rgba(255,255,255,.5)}
+.lect-mail a{color:rgba(255,255,255,.82);border-bottom:1px solid rgba(255,255,255,.3);padding-bottom:1px}
+@media(max-width:900px){
+  .lect-in{grid-template-columns:1fr;gap:22px}
+  .lect-tracks{grid-template-columns:1fr;gap:0}
+  .lect-cta{border-left:0;padding-left:0;border-top:1px solid rgba(255,255,255,.13);padding-top:20px;align-items:stretch}
+  .lect-go{justify-content:center}
+}
+
 /* ============ footer ============ */
 .ft{background:var(--ink);color:#C9CED6;padding:44px 0 34px;margin-top:0}
 .ft-in{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}
@@ -684,6 +718,30 @@ details.syl summary .en{margin-left:auto;font-size:10px;font-weight:500;letter-s
         </details>
       </article>
 
+    </div>
+  </div>
+</section>
+
+<!-- ================= LECTURES · 강연·특강 ================= -->
+<section class="lect" aria-labelledby="lect-title">
+  <div class="wrap">
+    <div class="lect-in">
+      <div>
+        <p class="lect-k"><span>Lectures</span>강연 · 특강</p>
+        <h2 id="lect-title">남지혜 박사 <em>강연·특강</em></h2>
+        <p class="lect-sub">과정으로 배우는 것과 별개로, 대학·공공기관·지자체·기업에 직접 나가 강의합니다. 교재 《AI 시대의 이벤트 기획과 운영》을 바탕으로 한 <b>네 갈래의 특강 트랙</b>.</p>
+        <ul class="lect-tracks">
+          <li><b>01</b><span>AI 시대의 이벤트 기획과 MICE 실무</span></li>
+          <li><b>02</b><span>글로벌 인재와 외국인 유학생 정주·취업</span></li>
+          <li><b>03</b><span>AI 1인 기업과 글로벌 디지털 출판</span></li>
+          <li><b>04</b><span>지역 브랜드와 경험 설계</span></li>
+        </ul>
+      </div>
+      <div class="lect-cta">
+        <p class="lect-fmt">60~90분 특강 · 2~4시간 워크숍<br>북토크 · 패널</p>
+        <a class="lect-go" href="https://books.linsk.co.kr/lecture/">강연 페이지 보기 <span aria-hidden="true">→</span></a>
+        <p class="lect-mail">출강 문의 <a href="mailto:info@linsk.co.kr">info@linsk.co.kr</a></p>
+      </div>
     </div>
   </div>
 </section>
