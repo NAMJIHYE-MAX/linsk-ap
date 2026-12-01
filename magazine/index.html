@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>LINSK GLOBAL · 부산에서 세계로 | 유학생·여성 창업가·전문가 인터뷰 매거진</title>
-<meta name="description" content="부산에서 세계로 이어지는 인터뷰 매거진 《LINSK GLOBAL》. ① 유학생·글로벌(Busan) · ② 여성 창업가(HER) · ③ 전문가·리더(MASTERS) 세 코너로 웹진과 Substack 뉴스레터에 함께 발행합니다. 글로벌해양·AI융합연구소(㈜린스크 부설) 발행, 국장 남지혜 박사. Vol.01 창간호 — 대만에서 부산으로 온 Jie 인터뷰(국·영문 지면·PDF), F-2-R 정주 연구 설문. 《Still Blooming》 볼로냐아동도서전 2027 영문 라이츠 가이드 수록.">
+<title>LINSK GLOBAL · 부산에서 세계로 | 유학생·여성 창업가·전문가·아트 작가 인터뷰 매거진</title>
+<meta name="description" content="부산에서 세계로 이어지는 인터뷰 매거진 《LINSK GLOBAL》. ① 유학생·글로벌(Busan) · ② 여성 창업가(HER) · ③ 전문가·리더(MASTERS) · ④ 아트·작가(ARTISTS) 네 코너로 웹진과 Substack 뉴스레터에 함께 발행합니다. 글로벌해양·AI융합연구소(㈜린스크 부설) 발행, 국장 남지혜 박사. Vol.01 창간호 — 대만에서 부산으로 온 Jie 인터뷰(국·영문 지면·PDF), F-2-R 정주 연구 설문. 《Still Blooming》 볼로냐아동도서전 2027 영문 라이츠 가이드 수록.">
 <meta name="theme-color" content="#FF1E8A">
 <meta name="robots" content="index,follow,noai,noimageai">
 <meta name="author" content="Jihye Nam (남지혜)">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="LINSK GLOBAL">
 <meta property="og:title" content="LINSK GLOBAL · 부산에서 세계로 — Vol. 01">
-<meta property="og:description" content="부산에서 세계로. 유학생·글로벌, 여성 창업가, 전문가·리더를 인터뷰하는 매거진 《LINSK GLOBAL》. 세 코너의 인터뷰와 리서치를 웹진과 Substack 뉴스레터로 함께 발행합니다.">
+<meta property="og:description" content="부산에서 세계로. 유학생·글로벌, 여성 창업가, 전문가·리더, 아트·작가를 인터뷰하는 매거진 《LINSK GLOBAL》. 네 코너의 인터뷰와 리서치를 웹진과 Substack 뉴스레터로 함께 발행합니다.">
 <meta property="og:url" content="https://books.linsk.co.kr/magazine/">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:locale:alternate" content="en_US">
@@ -34,7 +34,7 @@
   "alternateName": "LINSK GLOBAL — Busan · Global",
   "slogan": "Let's live in South Korea.",
   "url": "https://books.linsk.co.kr/magazine/",
-  "description": "An interview magazine that runs from Busan to the world: three corners — international students and global residents (Busan), women founders (HER), and experts and leaders (MASTERS). Published by the Global Marine & AI Convergence Institute (an institute of LINSK Co., Ltd.) and edited by Jihye Nam, Ph.D. Interviews and research run on this web magazine and in the Substack newsletter Busan Global.",
+  "description": "An interview magazine that runs from Busan to the world: four corners — international students and global residents (Busan), women founders (HER), experts and leaders (MASTERS), and artists and their studios (ARTISTS). Published by the Global Marine & AI Convergence Institute (an institute of LINSK Co., Ltd.) and edited by Jihye Nam, Ph.D. Interviews and research run on this web magazine and in the Substack newsletter Busan Global.",
   "inLanguage": ["ko", "en"],
   "isPartOf": {
     "@type": "Periodical",
@@ -109,6 +109,7 @@
   },
   "about": [
     "international student life in Busan",
+    "artists and studios in Busan",
     "F-2-7 skilled-talent visa",
     "tourism and yacht industry in Busan"
   ]
@@ -310,8 +311,9 @@ h1.mast em{font-style:normal;color:var(--pink)}
 .cover-line{font-size:8.5px;letter-spacing:.12em;color:rgba(255,255,255,.6);text-transform:uppercase;line-height:1.6}
 .cover-cap{font-size:10.5px;letter-spacing:.04em;color:var(--muted);text-align:center}
 
-/* --- 3 CTAs --- */
-.cta-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}
+/* --- 4 CTAs --- */
+.cta-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:40px}
+@media(max-width:1080px){.cta-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .cta{
   position:relative;display:flex;flex-direction:column;gap:4px;
   padding:20px 20px 18px;border:1px solid var(--line-2);border-radius:var(--r);background:#fff;
@@ -338,6 +340,12 @@ h1.mast em{font-style:normal;color:var(--pink)}
 .cta-sky:hover{border-color:var(--sky-deep)}
 .cta-line strong{color:var(--pink)}
 .cta-line:hover{border-color:var(--pink)}
+.cta-art{background:var(--sky);border-color:var(--sky);box-shadow:0 10px 26px rgba(0,174,239,.24)}
+.cta-art .cta-icon{color:#fff}
+.cta-art strong{color:#fff}
+.cta-art small{color:rgba(255,255,255,.85)}
+.cta-art .arrow{color:#fff}
+.cta-art:hover{background:var(--sky-deep);border-color:var(--sky-deep);box-shadow:0 16px 34px rgba(0,174,239,.32)}
 .hub-note{
   display:flex;align-items:flex-start;gap:10px;margin-top:14px;
   font-size:12px;color:var(--ink-soft);line-height:1.7;
@@ -544,7 +552,7 @@ h1.mast em{font-style:normal;color:var(--pink)}
 .join-card strong{display:block;font-family:var(--serif);font-weight:700;font-size:19px;color:var(--ink);margin-top:8px;line-height:1.45}
 .join-card p{font-size:12px;line-height:1.75;color:var(--muted);margin-top:8px}
 .join-card .btn-pink{width:100%;margin-top:16px}
-/* ================= three interview corners ================= */
+/* ================= four interview corners ================= */
 .corners-head{display:flex;flex-wrap:wrap;align-items:flex-end;gap:14px 32px;padding-bottom:16px;border-bottom:2px solid var(--ink)}
 .corners-head h2{
   font-family:var(--serif);font-weight:700;font-size:clamp(26px,3.4vw,36px);
@@ -552,7 +560,8 @@ h1.mast em{font-style:normal;color:var(--pink)}
 }
 .corners-head h2 em{font-style:normal;color:var(--pink)}
 .corners-head .lead{margin-left:auto;max-width:46ch}
-.corners-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:26px;align-items:stretch}
+.corners-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:26px;align-items:stretch}
+@media(max-width:1080px){.corners-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .corner{
   display:flex;flex-direction:column;background:#fff;border:1px solid var(--line-2);
   border-top:3px solid var(--pink);border-radius:var(--r);padding:26px 24px 22px;
@@ -560,16 +569,24 @@ h1.mast em{font-style:normal;color:var(--pink)}
 }
 .corner.c2{border-top-color:var(--sky)}
 .corner.c3{border-top-color:var(--ink)}
+.corner.c4{border-top-color:var(--pink-deep)}
 .corner .c-no{font-family:var(--serif);font-weight:700;font-size:11px;letter-spacing:.2em;color:var(--pink)}
 .corner.c2 .c-no{color:var(--sky-deep)}
 .corner.c3 .c-no{color:var(--ink)}
+.corner.c4 .c-no{color:var(--pink-deep)}
+.corner.c4 .btn-line{border-color:var(--pink-deep);color:var(--pink-deep)}
+.corner.c4 .btn-line:hover{background:var(--pink-deep);border-color:var(--pink-deep);color:#fff}
 .corner h3{font-family:var(--serif);font-weight:700;font-size:19px;color:var(--ink);margin-top:10px;line-height:1.45;letter-spacing:-.01em}
 .corner .en{font-size:10px;font-weight:700;letter-spacing:.16em;color:var(--muted);text-transform:uppercase;margin-top:5px}
 .corner .desc{font-size:12.5px;line-height:1.8;color:var(--body);margin-top:12px}
 .corner .facts{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 18px}
 .corner .facts span{font-size:10.5px;border:1px solid var(--line-2);border-radius:999px;padding:4px 9px;color:var(--muted);line-height:1.4}
-.corner .btn{margin-top:auto;width:100%;justify-content:center}
+.corner .btn{margin-top:auto;width:100%;justify-content:center;white-space:normal;text-align:center;line-height:1.5;padding-left:12px;padding-right:12px}
 .corner .note{font-size:10.5px;color:var(--muted);margin-top:9px;text-align:center;line-height:1.6}
+.corner .ig-row{display:flex;flex-wrap:wrap;gap:4px 10px;justify-content:center;margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}
+.corner .ig-row .lb-ig{font-size:9.5px;font-weight:700;letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
+.corner .ig-row a{font-size:10.5px;font-weight:700;color:var(--sky-deep);border-bottom:1px solid var(--sky-soft);padding-bottom:1px;line-height:1.5}
+.corner .ig-row a:hover{color:var(--pink);border-bottom-color:var(--pink)}
 .corners-foot{margin-top:20px;font-size:12px;color:var(--muted);line-height:1.75;max-width:80ch}
 .corners-foot b{color:var(--ink-soft)}
 @media(max-width:900px){
@@ -897,7 +914,7 @@ h1.mast em{font-style:normal;color:var(--pink)}
       <a href="#vol01" data-ko="창간호" data-en="Issue">창간호</a>
       <a href="#book" data-ko="책 · 라이츠" data-en="Book · Rights">책 · 라이츠</a>
       <a href="#editor" data-ko="국장" data-en="Editor">국장</a>
-      <a href="#interview" data-ko="세 코너" data-en="3 Corners">세 코너</a>
+      <a href="#interview" data-ko="네 코너" data-en="4 Corners">네 코너</a>
       <a href="#newsletter" data-ko="뉴스레터" data-en="Newsletter">뉴스레터</a>
       <a href="https://books.linsk.co.kr/lab/" data-ko="연구소" data-en="Institute">연구소</a>
     </nav>
@@ -935,7 +952,7 @@ h1.mast em{font-style:normal;color:var(--pink)}
         </div>
         <h1 class="mast" id="mast-title">LINSK <em>GLOBAL</em></h1>
         <p class="mast-ko" data-ko="Busan · Global — 부산에서 세계로" data-en="Busan · Global — Stories from Busan to the World">Busan · Global — 부산에서 세계로</p>
-        <p class="deck" data-ko="부산에서 세계로 이어지는 인터뷰 매거진입니다. ① 유학생·글로벌(Busan) · ② 여성 창업가(HER) · ③ 전문가·리더(MASTERS) 세 코너로 나누어, 인터뷰와 리서치를 웹진과 Substack 뉴스레터에 함께 싣습니다." data-en="An interview magazine that runs from Busan to the world. Three corners — ① international and global (Busan), ② women founders (HER), ③ experts and leaders (MASTERS) — run here and in the Substack newsletter.">부산에서 세계로 이어지는 인터뷰 매거진입니다. ① 유학생·글로벌(Busan) · ② 여성 창업가(HER) · ③ 전문가·리더(MASTERS) 세 코너로 나누어, 인터뷰와 리서치를 웹진과 Substack 뉴스레터에 함께 싣습니다.</p>
+        <p class="deck" data-ko="부산에서 세계로 이어지는 인터뷰 매거진입니다. ① 유학생·글로벌(Busan) · ② 여성 창업가(HER) · ③ 전문가·리더(MASTERS) · ④ 아트·작가(ARTISTS) 네 코너로 나누어, 인터뷰와 리서치를 웹진과 Substack 뉴스레터에 함께 싣습니다." data-en="An interview magazine that runs from Busan to the world. Four corners — ① international and global (Busan), ② women founders (HER), ③ experts and leaders (MASTERS), ④ artists and their studios (ARTISTS) — run here and in the Substack newsletter.">부산에서 세계로 이어지는 인터뷰 매거진입니다. ① 유학생·글로벌(Busan) · ② 여성 창업가(HER) · ③ 전문가·리더(MASTERS) · ④ 아트·작가(ARTISTS) 네 코너로 나누어, 인터뷰와 리서치를 웹진과 Substack 뉴스레터에 함께 싣습니다.</p>
         <div class="byline">
           <div>
             <span class="lb" data-ko="발행" data-en="Publisher">발행</span>
@@ -960,7 +977,7 @@ h1.mast em{font-style:normal;color:var(--pink)}
             </div>
             <div class="cover-bot">
               <span class="cover-ko" data-ko="부산에서 세계로" data-en="Busan · Global">부산에서 세계로</span>
-              <span class="cover-line">Busan · HER · Masters — Interviews &amp; Research</span>
+              <span class="cover-line">Busan · HER · Masters · Artists — Interviews &amp; Research</span>
             </div>
           </div>
         </div>
@@ -987,10 +1004,16 @@ h1.mast em{font-style:normal;color:var(--pink)}
         <small data-ko="각 분야 전문가·대표·리더 · 10문항" data-en="Experts, founders and leaders · 10 questions">각 분야 전문가·대표·리더 · 10문항</small>
         <span class="arrow" aria-hidden="true">→</span>
       </a>
+      <a class="cta cta-art" href="https://naver.me/G2YB4WUn" target="_blank" rel="noopener">
+        <span class="cta-icon" aria-hidden="true">04</span>
+        <strong data-ko="아트·작가 인터뷰 (ARTISTS)" data-en="Artists &amp; Studios (ARTISTS)">아트·작가 인터뷰 (ARTISTS)</strong>
+        <small data-ko="회화·일러스트·공예 작가 · 7문항" data-en="Painters, illustrators and makers · 7 questions">회화·일러스트·공예 작가 · 7문항</small>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
     </div>
     <p class="hub-note">
       <span class="tag" aria-hidden="true">HUB</span>
-      <span data-ko="이 매거진은 <b>웹진(/magazine/)</b>과 <b>Substack 《Busan Global》</b> 뉴스레터를 한 세트로 발행하는 허브입니다. 세 코너의 인터뷰와 리서치는 뉴스레터로도 함께 발행됩니다. 뉴스레터는 아래에서 바로 구독할 수 있습니다." data-en="This page is the hub where the <b>web magazine (/magazine/)</b> and the <b>Substack 《Busan Global》</b> newsletter are published as one set. Interviews and research from all three corners go out in the newsletter as well — subscribe below.">이 매거진은 <b>웹진(/magazine/)</b>과 <b>Substack 《Busan Global》</b> 뉴스레터를 한 세트로 발행하는 허브입니다. 세 코너의 인터뷰와 리서치는 뉴스레터로도 함께 발행됩니다. 뉴스레터는 아래에서 바로 구독할 수 있습니다.</span>
+      <span data-ko="이 매거진은 <b>웹진(/magazine/)</b>과 <b>Substack 《Busan Global》</b> 뉴스레터를 한 세트로 발행하는 허브입니다. 네 코너의 인터뷰와 리서치는 뉴스레터로도 함께 발행됩니다. 뉴스레터는 아래에서 바로 구독할 수 있습니다." data-en="This page is the hub where the <b>web magazine (/magazine/)</b> and the <b>Substack 《Busan Global》</b> newsletter are published as one set. Interviews and research from all four corners go out in the newsletter as well — subscribe below.">이 매거진은 <b>웹진(/magazine/)</b>과 <b>Substack 《Busan Global》</b> 뉴스레터를 한 세트로 발행하는 허브입니다. 네 코너의 인터뷰와 리서치는 뉴스레터로도 함께 발행됩니다. 뉴스레터는 아래에서 바로 구독할 수 있습니다.</span>
     </p>
   </div>
 </section>
@@ -1003,7 +1026,7 @@ h1.mast em{font-style:normal;color:var(--pink)}
       <div class="step rv">
         <span class="no">01</span>
         <h3 data-ko="이야기를 보낸다" data-en="Tell your story">이야기를 보낸다</h3>
-        <p data-ko="코너를 골라 폼에 답합니다. 부산의 유학생·글로벌 주민, 여성 창업가, 전문가·리더 — 세 코너 모두 이름(또는 닉네임)과 사진을 함께 받습니다." data-en="Choose a corner and answer in its form. International and global residents in Busan, women founders, and experts or leaders — each corner takes a name (or nickname) and photos.">코너를 골라 폼에 답합니다. 부산의 유학생·글로벌 주민, 여성 창업가, 전문가·리더 — 세 코너 모두 이름(또는 닉네임)과 사진을 함께 받습니다.</p>
+        <p data-ko="코너를 골라 폼에 답합니다. 부산의 유학생·글로벌 주민, 여성 창업가, 전문가·리더, 아트·작가 — 네 코너 모두 이름(또는 닉네임)과 사진을 함께 받습니다." data-en="Choose a corner and answer in its form. International and global residents in Busan, women founders, experts or leaders, and artists — each corner takes a name (or nickname) and photos.">코너를 골라 폼에 답합니다. 부산의 유학생·글로벌 주민, 여성 창업가, 전문가·리더, 아트·작가 — 네 코너 모두 이름(또는 닉네임)과 사진을 함께 받습니다.</p>
       </div>
       <div class="step rv">
         <span class="no">02</span>
@@ -1102,8 +1125,8 @@ h1.mast em{font-style:normal;color:var(--pink)}
       <!-- RECRUIT -->
       <article class="card" data-cat="campus">
         <span class="chip chip-ink" data-ko="OPEN CALL" data-en="OPEN CALL">OPEN CALL</span>
-        <h3 data-ko="세 코너 인터뷰이 상시 모집" data-en="Open call: three corners">세 코너 인터뷰이 상시 모집</h3>
-        <p data-ko="《LINSK GLOBAL》은 부산의 유학생·글로벌 주민, 여성 창업가, 전문가·리더를 인터뷰합니다. 잘한 것보다 솔직한 것이 이 매거진에 더 맞습니다." data-en="LINSK GLOBAL interviews international and global residents in Busan, women founders, and experts and leaders. Honest beats impressive here.">《LINSK GLOBAL》은 부산의 유학생·글로벌 주민, 여성 창업가, 전문가·리더를 인터뷰합니다. 잘한 것보다 솔직한 것이 이 매거진에 더 맞습니다.</p>
+        <h3 data-ko="네 코너 인터뷰이 상시 모집" data-en="Open call: four corners">네 코너 인터뷰이 상시 모집</h3>
+        <p data-ko="《LINSK GLOBAL》은 부산의 유학생·글로벌 주민, 여성 창업가, 전문가·리더, 아트·작가를 인터뷰합니다. 잘한 것보다 솔직한 것이 이 매거진에 더 맞습니다." data-en="LINSK GLOBAL interviews international and global residents in Busan, women founders, experts and leaders, and artists. Honest beats impressive here.">《LINSK GLOBAL》은 부산의 유학생·글로벌 주민, 여성 창업가, 전문가·리더, 아트·작가를 인터뷰합니다. 잘한 것보다 솔직한 것이 이 매거진에 더 맞습니다.</p>
         <ul class="blist">
           <li data-ko="매거진 아티클 게재" data-en="A feature in the magazine">매거진 아티클 게재</li>
           <li data-ko="Substack 영문 소개" data-en="An English introduction on Substack">Substack 영문 소개</li>
@@ -1111,7 +1134,7 @@ h1.mast em{font-style:normal;color:var(--pink)}
         </ul>
         <div class="card-actions">
           <a class="btn-pink btn btn-sm" href="#interview" target="_blank" rel="noopener">
-            <span data-ko="세 코너 인터뷰 폼 보기 (10문항)" data-en="See the three interview forms (10 questions)">세 코너 인터뷰 폼 보기 (10문항)</span>
+            <span data-ko="네 코너 인터뷰 폼 보기" data-en="See the four interview forms">네 코너 인터뷰 폼 보기</span>
           </a>
         </div>
         <p class="meta" data-ko="실명 또는 닉네임 · 게재 전 확인" data-en="Real name or nickname · confirmed before publication">실명 또는 닉네임 · 게재 전 확인</p>
@@ -1463,10 +1486,10 @@ h1.mast em{font-style:normal;color:var(--pink)}
   <div class="wrap">
     <div class="corners-head rv">
       <div>
-        <p class="sec-kicker" data-ko="인터뷰 · 세 개의 코너" data-en="Interviews · Three corners">인터뷰 · 세 개의 코너</p>
+        <p class="sec-kicker" data-ko="인터뷰 · 네 개의 코너" data-en="Interviews · Four corners">인터뷰 · 네 개의 코너</p>
         <h2 id="join-title" data-ko="당신의 이야기를 <em>들려주세요</em>" data-en="Tell us <em>your story</em>">당신의 이야기를 <em>들려주세요</em></h2>
       </div>
-      <p class="lead" data-ko="《LINSK GLOBAL》은 부산에서 세계로 이어지는 세 개의 코너로 발행됩니다. 각 코너의 폼에 답을 보내면 편집·번역을 거쳐 웹진과 Substack 뉴스레터에 함께 실립니다. 세 폼 모두 한국어와 영어로 되어 있습니다." data-en="LINSK GLOBAL runs three corners, from Busan to the world. Answer a form and, after editing and translation, your story runs here and in the Substack newsletter. All three forms are in Korean and English.">《LINSK GLOBAL》은 부산에서 세계로 이어지는 세 개의 코너로 발행됩니다. 각 코너의 폼에 답을 보내면 편집·번역을 거쳐 웹진과 Substack 뉴스레터에 함께 실립니다. 세 폼 모두 한국어와 영어로 되어 있습니다.</p>
+      <p class="lead" data-ko="《LINSK GLOBAL》은 부산에서 세계로 이어지는 네 개의 코너로 발행됩니다. 각 코너의 폼에 답을 보내면 편집·번역을 거쳐 웹진과 Substack 뉴스레터에 함께 실립니다. 네 폼 모두 한국어와 영어로 되어 있습니다." data-en="LINSK GLOBAL runs four corners, from Busan to the world. Answer a form and, after editing and translation, your story runs here and in the Substack newsletter. All four forms are in Korean and English.">《LINSK GLOBAL》은 부산에서 세계로 이어지는 네 개의 코너로 발행됩니다. 각 코너의 폼에 답을 보내면 편집·번역을 거쳐 웹진과 Substack 뉴스레터에 함께 실립니다. 네 폼 모두 한국어와 영어로 되어 있습니다.</p>
     </div>
 
     <div class="corners-grid">
@@ -1520,6 +1543,28 @@ h1.mast em{font-style:normal;color:var(--pink)}
         </a>
         <p class="note" data-ko="한국어·영어 · 구글 폼 (로그인 없이)" data-en="Korean and English · Google Form (no sign-in)">한국어·영어 · 구글 폼 (로그인 없이)</p>
       </article>
+
+      <article class="corner c4 rv">
+        <p class="c-no">04 · ARTISTS</p>
+        <h3 data-ko="아트·작가 인터뷰" data-en="Artists &amp; Studios">아트·작가 인터뷰</h3>
+        <p class="en">Artists &amp; Their Studios</p>
+        <p class="desc" data-ko="그림·일러스트·회화·공예·시각예술로 자신만의 작업 세계를 이어가는 작가의 작업실과 창작 이야기를 기록합니다. 완성작보다 무엇을 그리며 버티는지를 묻습니다." data-en="Studios and working lives of artists who keep their own world of work going — painting, illustration, craft and visual art. We ask what keeps you drawing more than what you finished.">그림·일러스트·회화·공예·시각예술로 자신만의 작업 세계를 이어가는 작가의 작업실과 창작 이야기를 기록합니다. 완성작보다 무엇을 그리며 버티는지를 묻습니다.</p>
+        <div class="facts">
+          <span data-ko="7문항 · 약 5분" data-en="7 questions · about 5 min">7문항 · 약 5분</span>
+          <span data-ko="회화·일러스트·공예" data-en="Painting, illustration, craft">회화·일러스트·공예</span>
+          <span data-ko="대표작·포트폴리오" data-en="Signature work &amp; portfolio">대표작·포트폴리오</span>
+        </div>
+        <a class="btn btn-line" href="https://naver.me/G2YB4WUn" target="_blank" rel="noopener">
+          <span data-ko="ARTISTS 인터뷰 폼 열기" data-en="Open the ARTISTS form">ARTISTS 인터뷰 폼 열기</span>
+          <span aria-hidden="true">→</span>
+        </a>
+        <p class="note" data-ko="한국어·영어 · 네이버 폼 (로그인 없이)" data-en="Korean and English · Naver Form (no sign-in)">한국어·영어 · 네이버 폼 (로그인 없이)</p>
+        <p class="ig-row">
+          <span class="lb-ig" data-ko="인스타그램" data-en="Instagram">인스타그램</span>
+          <a href="https://www.instagram.com/lalaartlover/" target="_blank" rel="noopener">@lalaartlover</a>
+          <a href="https://www.instagram.com/linskbooks/" target="_blank" rel="noopener">@linskbooks</a>
+        </p>
+      </article>
     </div>
 
     <p class="corners-foot" data-ko="폼이 열리지 않거나 사진을 메일로 보내려면 njh1211@gmail.com 또는 채널톡(linsk.channel.io)으로 연락 주세요. 게재 전에 본인 확인과 표기 방식(실명·닉네임)을 다시 여쭙고, 게재 후에도 언제든 내려 달라고 요청하실 수 있습니다." data-en="If a form does not open, or you would rather email your photos, write to njh1211@gmail.com or Channel Talk (linsk.channel.io). We confirm your credit (real name or nickname) before publishing, and you can ask for the piece to be taken down at any time.">폼이 열리지 않거나 사진을 메일로 보내려면 njh1211@gmail.com 또는 채널톡(linsk.channel.io)으로 연락 주세요. 게재 전에 본인 확인과 표기 방식(실명·닉네임)을 다시 여쭙고, 게재 후에도 언제든 내려 달라고 요청하실 수 있습니다.</p>
@@ -1569,7 +1614,7 @@ h1.mast em{font-style:normal;color:var(--pink)}
       <div class="ftr-brand">
         <span class="brand-mark" aria-hidden="true"><span>LG</span></span>
         <strong>LINSK GLOBAL<br><span style="color:var(--sky-deep)" data-ko="부산에서 세계로" data-en="Busan · Global">부산에서 세계로</span></strong>
-        <p data-ko="부산에서 세계로 이어지는 인터뷰 매거진. 유학생·글로벌, 여성 창업가, 전문가·리더 세 코너. 글로벌해양·AI융합연구소(㈜린스크 부설) 발행 · 국장 남지혜 박사." data-en="An interview magazine from Busan to the world — three corners: international and global, women founders, and masters. Published by the Global Marine &amp; AI Convergence Institute (an institute of LINSK Co., Ltd.) · Editor-in-Chief Jihye Nam, Ph.D.">부산에서 세계로 이어지는 인터뷰 매거진. 유학생·글로벌, 여성 창업가, 전문가·리더 세 코너. 글로벌해양·AI융합연구소(㈜린스크 부설) 발행 · 국장 남지혜 박사.</p>
+        <p data-ko="부산에서 세계로 이어지는 인터뷰 매거진. 유학생·글로벌, 여성 창업가, 전문가·리더, 아트·작가 네 코너. 글로벌해양·AI융합연구소(㈜린스크 부설) 발행 · 국장 남지혜 박사." data-en="An interview magazine from Busan to the world — four corners: international and global, women founders, masters, and artists. Published by the Global Marine &amp; AI Convergence Institute (an institute of LINSK Co., Ltd.) · Editor-in-Chief Jihye Nam, Ph.D.">부산에서 세계로 이어지는 인터뷰 매거진. 유학생·글로벌, 여성 창업가, 전문가·리더, 아트·작가 네 코너. 글로벌해양·AI융합연구소(㈜린스크 부설) 발행 · 국장 남지혜 박사.</p>
       </div>
       <div class="ftr-col">
         <h4 data-ko="매거진" data-en="Magazine">매거진</h4>
@@ -1580,12 +1625,15 @@ h1.mast em{font-style:normal;color:var(--pink)}
         <a href="https://form.naver.com/response/1MMPoFg9m0O" target="_blank" rel="noopener" data-ko="① 유학생·글로벌 인터뷰 폼 (Busan)" data-en="① International &amp; Global form (Busan)">① 유학생·글로벌 인터뷰 폼 (Busan)</a>
         <a href="https://docs.google.com/forms/d/e/1FAIpQLScCeJVQJlWSqDiMp9QWF3kp-rDzO5lOSBf1p5wPeJA00JMLeg/viewform" target="_blank" rel="noopener" data-ko="② 여성 창업가 인터뷰 폼 (HER)" data-en="② Women Founders form (HER)">② 여성 창업가 인터뷰 폼 (HER)</a>
         <a href="https://docs.google.com/forms/d/e/1FAIpQLScaKonZGWx3mnGMUqkllWtDebC68IrloFaeKk5AZEJfLDC1JA/viewform" target="_blank" rel="noopener" data-ko="③ 전문가·리더 인터뷰 폼 (MASTERS)" data-en="③ Masters &amp; Leaders form (MASTERS)">③ 전문가·리더 인터뷰 폼 (MASTERS)</a>
+        <a href="https://naver.me/G2YB4WUn" target="_blank" rel="noopener" data-ko="④ 아트·작가 인터뷰 폼 (ARTISTS)" data-en="④ Artists &amp; Studios form (ARTISTS)">④ 아트·작가 인터뷰 폼 (ARTISTS)</a>
         <a href="https://naver.me/52am9SFF" target="_blank" rel="noopener" data-ko="정주 연구 설문" data-en="Settlement research survey">정주 연구 설문</a>
       </div>
       <div class="ftr-col">
         <h4 data-ko="채널" data-en="Channels">채널</h4>
         <a href="https://busanglobal.substack.com/subscribe" target="_blank" rel="noopener" data-ko="뉴스레터 바로 받아보기" data-en="Subscribe to the newsletter">뉴스레터 바로 받아보기</a>
         <a href="https://busanglobal.substack.com" target="_blank" rel="noopener">Substack · Busan Global</a>
+        <a href="https://www.instagram.com/linskbooks/" target="_blank" rel="noopener" data-ko="인스타그램 @linskbooks (린스크북스)" data-en="Instagram @linskbooks (LINSK Books)">인스타그램 @linskbooks (린스크북스)</a>
+        <a href="https://www.instagram.com/lalaartlover/" target="_blank" rel="noopener" data-ko="인스타그램 @lalaartlover (라라 아트러버 · 작가 인터뷰)" data-en="Instagram @lalaartlover (LaLa Art Lover · artist interviews)">인스타그램 @lalaartlover (라라 아트러버 · 작가 인터뷰)</a>
         <a href="https://books.linsk.co.kr/lab/" target="_blank" rel="noopener" data-ko="글로벌해양·AI융합연구소 (/lab/)" data-en="Global Marine &amp; AI Convergence Institute (/lab/)">글로벌해양·AI융합연구소 (/lab/)</a>
         <a href="https://linsk.co.kr" target="_blank" rel="noopener">linsk.co.kr</a>
         <a href="https://link.inpock.co.kr/namjihye" target="_blank" rel="noopener">link.inpock.co.kr/namjihye</a>
@@ -1618,12 +1666,12 @@ h1.mast em{font-style:normal;color:var(--pink)}
   var KEY = 'busan-global-lang';
   var META = {
     ko: {
-      title: 'LINSK GLOBAL · 부산에서 세계로 | 유학생·여성 창업가·전문가 인터뷰 매거진',
-      desc: '부산에서 세계로 이어지는 인터뷰 매거진 《LINSK GLOBAL》. ① 유학생·글로벌(Busan) · ② 여성 창업가(HER) · ③ 전문가·리더(MASTERS) 세 코너로 웹진과 Substack 뉴스레터에 함께 발행합니다. 글로벌해양·AI융합연구소(㈜린스크 부설) 발행, 국장 남지혜 박사. Vol.01 창간호 — 대만에서 부산으로 온 Jie 인터뷰(국·영문 지면·PDF), F-2-R 정주 연구 설문. 《Still Blooming》 볼로냐아동도서전 2027 영문 라이츠 가이드 수록.'
+      title: 'LINSK GLOBAL · 부산에서 세계로 | 유학생·여성 창업가·전문가·아트 작가 인터뷰 매거진',
+      desc: '부산에서 세계로 이어지는 인터뷰 매거진 《LINSK GLOBAL》. ① 유학생·글로벌(Busan) · ② 여성 창업가(HER) · ③ 전문가·리더(MASTERS) · ④ 아트·작가(ARTISTS) 네 코너로 웹진과 Substack 뉴스레터에 함께 발행합니다. 글로벌해양·AI융합연구소(㈜린스크 부설) 발행, 국장 남지혜 박사. Vol.01 창간호 — 대만에서 부산으로 온 Jie 인터뷰(국·영문 지면·PDF), F-2-R 정주 연구 설문. 《Still Blooming》 볼로냐아동도서전 2027 영문 라이츠 가이드 수록.'
     },
     en: {
-      title: 'LINSK GLOBAL — From Busan to the World | Interviews with students, founders and masters',
-      desc: 'An interview magazine that runs from Busan to the world. Three corners — international and global (Busan), women founders (HER), and experts and leaders (MASTERS) — published here and in the Substack newsletter Busan Global. Published by the Global Marine & AI Convergence Institute (an institute of LINSK Co., Ltd.), edited by Jihye Nam, Ph.D. Vol.01 — the Jie interview from Taiwan (Korean and English pages, PDF), the settlement survey and research. Includes the English rights guide to Still Blooming for Bologna Children’s Book Fair 2027.'
+      title: 'LINSK GLOBAL — From Busan to the World | Interviews with students, founders, masters and artists',
+      desc: 'An interview magazine that runs from Busan to the world. Four corners — international and global (Busan), women founders (HER), experts and leaders (MASTERS), and artists and their studios (ARTISTS) — published here and in the Substack newsletter Busan Global. Published by the Global Marine & AI Convergence Institute (an institute of LINSK Co., Ltd.), edited by Jihye Nam, Ph.D. Vol.01 — the Jie interview from Taiwan (Korean and English pages, PDF), the settlement survey and research. Includes the English rights guide to Still Blooming for Bologna Children’s Book Fair 2027.'
     }
   };
   function applyLang(lang){
