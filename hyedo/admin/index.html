@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>미래도시전략연구소 · 아카이브 편집기 (비공개 도구)</title>
+<title>미래도시연구소 · 아카이브 편집기 (비공개 도구)</title>
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="referrer" content="no-referrer">
 <style>
@@ -50,8 +50,8 @@ td .t{font-weight:600;color:var(--navy)}
 <body>
 <header class="top">
   <div class="in">
-    <h1>미래도시전략연구소 · 아카이브 편집기</h1>
-    <span>IFUS Archive Editor · 공개용 JSON만 다루는 내부 도구 · 검색 비노출(noindex)</span>
+    <h1>미래도시연구소 · 아카이브 편집기</h1>
+    <span>FUI Archive Editor · 공개용 JSON만 다루는 내부 도구 · 검색 비노출(noindex)</span>
   </div>
 </header>
 
@@ -168,7 +168,7 @@ td .t{font-weight:600;color:var(--navy)}
   function newId(){
     var d = new Date();
     var p = function(n){ return (n < 10 ? '0' : '') + n; };
-    return 'ifus-' + d.getFullYear() + p(d.getMonth()+1) + p(d.getDate()) + '-' + Math.random().toString(36).slice(2, 7);
+    return 'fui-' + d.getFullYear() + p(d.getMonth()+1) + p(d.getDate()) + '-' + Math.random().toString(36).slice(2, 7);
   }
 
   function render(){
@@ -293,7 +293,7 @@ td .t{font-weight:600;color:var(--navy)}
     var d = new Date();
     var p = function(n){ return (n < 10 ? '0' : '') + n; };
     var out = {
-      schema: 'ifus-archive/1',
+      schema: 'fui-archive/1',
       updated: d.getFullYear() + '-' + p(d.getMonth()+1) + '-' + p(d.getDate()),
       notice: NOTICE,
       fields: FIELDS,

@@ -2655,9 +2655,9 @@
      focus:'종합건설업 등록기준(자본금·기술인력·시설)과 건설공제조합·시평 숫자를 기준으로 확인하고, 확인되지 않은 실적·출자좌수는 "확인 후 기입"으로 남겨.',
      tab:'work', tabLabel:'작업실'},
 
-    {id:'institute', corp:'cnc', em:'🍊', name:'🍊 감 · 연구소', short:'연구소', fruit:'감', role:'혜도씨앤씨 · 도시미래연구소',
+    {id:'institute', corp:'cnc', em:'🍊', name:'🍊 감 · 연구소', short:'연구소', fruit:'감', role:'혜도씨앤씨 · 미래도시연구소',
      state:'출범 준비 중', stateKind:'ok', bubble:'12월 출범 준비', bub:'bub-left', pos:{x:41.54,y:86.91}, posF:{x:41.54,y:85.46},
-     duty:'혜도 도시미래연구소(HYEDO Institute for Urban Futures) 실무 — 연구과제·인터뷰 기록·6종 증빙·학술 일정·연구용역 공고',
+     duty:'혜도 미래도시연구소(HYEDO · Future Urban Institute, FUI) 실무 — 연구과제·인터뷰 기록·6종 증빙·학술 일정·연구용역 공고',
      now:'<b>2026.12 연구소 출범</b> · 6종 증빙 양식 · 영도 《영블루밸리》 12/10 마감',
      tasks:['연구 6종 증빙(계획서·인터뷰·일지·증빙·중간·최종보고서) 양식 확정','영도구 《영블루밸리》 연구용역 1.78억 — 12/10 마감·자격 조건 확인','창업자 남상우 1호 연구 인터뷰 일지 정리','연구윤리·IRB·학술대회 일정 캘린더에 올리기'],
      who:['🥝 키위 · 논문','🍐 배 · 서류','🥜 땅콩 · 세무'],
@@ -2736,7 +2736,7 @@
   /* ── 4개 법인 배지 · 필터 ── */
   var CORPS = {
     con:   {name:'혜도건설', color:'#E8833A', ink:'#8A4416', scope:'종합건설업 — 면허·기술인력·공제조합·시평 · 도급·기성 서류 (대표 남상우)'},
-    cnc:   {name:'혜도씨앤씨', color:'#8E6BE8', ink:'#43299B', scope:'부동산 임대(오피스텔 27실·상가 5) · 도시미래연구소 · 4사 경영지원(세무·계약·홍보·디자인)'},
+    cnc:   {name:'혜도씨앤씨', color:'#8E6BE8', ink:'#43299B', scope:'부동산 임대(오피스텔 27실·상가 5) · 미래도시연구소 · 4사 경영지원(세무·계약·홍보·디자인)'},
     linsk: {name:'린스크', color:'#E8247E', ink:'#A20F5C', scope:'출판 린스크북스 · PCO · 평생교육 · 유학생'},
     geist: {name:'가이스트', color:'#12A8C8', ink:'#06617A', scope:'AI·기술개발 (대표 김동욱)'},
     group: {name:'그룹 공통', color:'#C79A22', ink:'#71530A', scope:'4개 법인 공통 — 총괄·회계·법무·전략·구분회계'}
@@ -2789,7 +2789,7 @@
      ds:'내 스케줄·4대 프로젝트·실행·위임 보드'},
     {k:'estate',       em:'🏢', nm:'임대·회계 관리',    fd:'부동산·임대', corp:'cnc',   u:'../estate/',
      ds:'오피스텔 27실·상가 임대현황, 통장 대조, 세금 캘린더'},
-    {k:'hyedo',        em:'🏛️', nm:'미래도시전략연구소',    fd:'부동산·연구', corp:'cnc',   u:'../hyedo/',
+    {k:'hyedo',        em:'🏛️', nm:'미래도시연구소 (FUI)',    fd:'부동산·연구', corp:'cnc',   u:'../hyedo/',
      ds:'도시·부동산·임팩트 투자·기업경영 4트랙 연구소 소개와 아카이브'},
     {k:'bid',          em:'🏗️', nm:'혜도건설 입찰',    fd:'부동산·건설', corp:'cnc',   u:'../bid/',
      ds:'맞춤공고 대시보드·투찰가 시뮬레이터·적격심사 점검'},
@@ -4747,7 +4747,7 @@
   var TK = 'linsk_ai_tasks_v1', LK = 'linsk_ai_links_v1';
   var CORPS = {group:'그룹 공통', cnc:'혜도씨앤씨', con:'혜도건설', linsk:'린스크', geist:'가이스트'};
   var CORP_ORDER = ['group','cnc','con','linsk','geist'];
-  var EXTRA_BRANDS = ['린스크북스','도시미래연구소'];
+  var EXTRA_BRANDS = ['린스크북스','미래도시연구소'];
   var AIS = ['Gemini','ChatGPT','Claude','피클'];
   var AICLS = {Gemini:'g', ChatGPT:'c', Claude:'k', '피클':'p'};
   var STATUSES = ['대기','진행 중','승인 대기','완료','보류'];
@@ -5310,7 +5310,7 @@
   render();
 })();
 </script>
-<script src="live.js?v=6"></script>
-<script src="lab.js?v=2"></script>
+<script src="live.js?v=7"></script>
+<script src="lab.js?v=3"></script>
 </body>
 </html>

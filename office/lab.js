@@ -10,7 +10,7 @@
 
   var DRIVE = {
     hyedo: {
-      name: "㈜혜도씨앤씨 미래도시전략연구소",
+      name: "㈜혜도씨앤씨 미래도시연구소 (FUI)",
       root: "1KRyLYkY3_s-t14yvO0QHWaA7h6mPnRDr",
       sub: {
         "00_원본_보존": "1WBbGHd2jHLhuATGZrIdYfqRmeAHNGR9Y",
@@ -391,9 +391,9 @@
       '<div class="lab" data-cur="' + DB.active + '">' +
       '<div class="lab-hero">' +
       '<h2>두 연구소 관리</h2>' +
-      '<p class="lab-sub">㈜혜도씨앤씨 미래도시전략연구소 · ㈜린스크 해양MICE·AI연구소를 법인별로 분리해 관리합니다.</p>' +
+      '<p class="lab-sub">㈜혜도씨앤씨 미래도시연구소(FUI) · ㈜린스크 해양MICE·AI연구소를 법인별로 분리해 관리합니다.</p>' +
       '<div class="lab-switch" role="group" aria-label="연구소 선택">' +
-      '<button type="button" data-lab="hyedo" aria-pressed="' + (DB.active === "hyedo") + '"><b>혜도 미래도시전략</b><span>도시·부동산·자본 · 소장 김동욱</span></button>' +
+      '<button type="button" data-lab="hyedo" aria-pressed="' + (DB.active === "hyedo") + '"><b>혜도 미래도시연구소</b><span>도시·부동산·자본 · 소장 김동욱</span></button>' +
       '<button type="button" data-lab="linsk" aria-pressed="' + (DB.active === "linsk") + '"><b>린스크 해양MICE·AI</b><span>해양관광·MICE·AI · 소장 남지혜</span></button>' +
       '</div>' +
       '<span class="lab-flag">' + esc(D.name) + "</span>" +
