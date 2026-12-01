@@ -293,6 +293,9 @@ h2{font-family:var(--serif);font-size:clamp(1.65rem,2.7vw,2.35rem);line-height:1
 .res-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
 .res-card{background:#fff;padding:30px 28px 32px;position:relative;transition:background .22s ease}
 .res-card:hover{background:var(--soft-2)}
+.res-photo{margin:-30px -28px 22px;overflow:hidden;border-bottom:1px solid var(--line);background:var(--navy)}
+.res-photo img{display:block;width:100%;aspect-ratio:16/9;height:auto;object-fit:cover;transition:transform .6s ease}
+.res-card:hover .res-photo img{transform:scale(1.035)}
 .res-card .num{font-size:11px;letter-spacing:.14em;color:#9AA9B7;font-weight:600}
 .res-card .ico{width:38px;height:38px;border:1px solid var(--line);border-radius:2px;display:flex;align-items:center;justify-content:center;margin:18px 0 18px;color:var(--green);transition:background .22s,color .22s,border-color .22s}
 .res-card:hover .ico{background:var(--green);color:#fff;border-color:var(--green)}
@@ -628,7 +631,6 @@ h2,h3,.hero h1{letter-spacing:-.02em}
 .hero h1{font-weight:700}
 .foot-grid{column-gap:40px}
 .people-grid{grid-template-columns:minmax(0,1fr)}
-.people-grid > .lx-who{margin-top:34px;padding-top:34px;border-top:1px solid var(--line)}
 </style>
 <link rel="stylesheet" href="/assets/ip-protect.css">
 <script src="/assets/ip-protect.js" defer></script>
@@ -676,7 +678,7 @@ h2,h3,.hero h1{letter-spacing:-.02em}
 
     <nav class="nav" id="nav" aria-label="주요 메뉴">
       <a href="#about" data-ko="연구소 소개" data-en="About">연구소 소개</a>
-      <a href="#people" data-ko="연구소장 및 연구진" data-en="Director &amp; Team">연구소장 및 연구진</a>
+      <a href="#people" data-ko="연구소장" data-en="Director">연구소장</a>
       <a href="#research" data-ko="연구영역" data-en="Research Areas">연구영역</a>
       <a href="#projects" data-ko="연구과제" data-en="Projects">연구과제</a>
       <a href="#papers" data-ko="학술논문" data-en="Academic Papers">학술논문</a>
@@ -754,7 +756,7 @@ h2,h3,.hero h1{letter-spacing:-.02em}
         <div class="about-body">
           <p data-ko="도시 문제는 한 분야의 언어로 풀리지 않습니다. 부동산 시장의 숫자, 외국인이 정착하는 동네의 조건, 도시 브랜드가 만들어지는 방식, 국제 교류가 남기는 관계는 서로 맞물려 있습니다. 연구소는 이 맞물림을 하나의 연구 단위로 봅니다." data-en="Urban problems are not solved in the language of one field. Real estate numbers, the conditions of the neighbourhood where a foreign resident settles, the way a city brand is made, and the relationships that international exchange leaves behind are interlocked. We treat that interlocking as a single unit of research.">도시 문제는 한 분야의 언어로 풀리지 않습니다. 부동산 시장의 숫자, 외국인이 정착하는 동네의 조건, 도시 브랜드가 만들어지는 방식, 국제 교류가 남기는 관계는 서로 맞물려 있습니다. 연구소는 이 맞물림을 하나의 연구 단위로 봅니다.</p>
           <p data-ko="방법은 현장에서 시작합니다. 유학생·이주민·임차인·소규모 자산가처럼 정책의 사각에 놓인 사람들의 조건을 먼저 확인하고, 설문과 인터뷰, 공개 데이터, 정책 문서를 함께 검토합니다. 결론은 읽히는 보고서와 정책 브리프, 그리고 필요하면 논문으로 공개합니다." data-en="Our method starts in the field. We first examine the conditions of people often left at the edge of policy — international students, migrants, tenants, small-scale asset holders — and read survey and interview data together with public statistics and policy documents. Findings are published as readable reports, policy briefs and, where appropriate, journal articles.">방법은 현장에서 시작합니다. 유학생·이주민·임차인·소규모 자산가처럼 정책의 사각에 놓인 사람들의 조건을 먼저 확인하고, 설문과 인터뷰, 공개 데이터, 정책 문서를 함께 검토합니다. 결론은 읽히는 보고서와 정책 브리프, 그리고 필요하면 논문으로 공개합니다.</p>
-          <p data-ko="연구의 중심에는 <strong>김동욱 박사(연구소장)</strong>의 사회적 가치·임팩트 투자·소셜 비즈니스 전문성이 있습니다. 사회적기업가육성팀을 이끌었고 (사)유누스코리아 이사장으로 일해 온 경험을 바탕으로, 사회적 가치와 재무적 수익을 함께 보는 연구를 지향합니다. 연구소는 <strong>주식회사 혜도씨엔씨 부설</strong> 사내 연구소로 출범하며, 별도 법인을 세우지 않습니다. 주식회사 혜도씨엔씨의 인력과 사업 경험을 토대로 하되, 소장·공동연구원의 개인 연구와 법인 연구, 그리고 ㈜린스크의 연구는 각각 구분해 공개합니다." data-en="At the centre of the institute is <strong>Dong-Uk Kim, Ph.D. (Institute Director)</strong> and his expertise in social value, impact investment and social business. Drawing on his experience leading a social-entrepreneur development team and chairing Yunus Korea, the institute aims at research that holds social value and financial return together. It launches as an <strong>in-house research body of HYEDO C&amp;C Co., Ltd.</strong>, without a separate legal entity, and builds on the company's people and business experience while keeping personal research, corporate research, and LINSK's research each separately identified.">연구의 중심에는 <strong>김동욱 박사(연구소장)</strong>의 사회적 가치·임팩트 투자·소셜 비즈니스 전문성이 있습니다. 사회적기업가육성팀을 이끌었고 (사)유누스코리아 이사장으로 일해 온 경험을 바탕으로, 사회적 가치와 재무적 수익을 함께 보는 연구를 지향합니다. 연구소는 <strong>주식회사 혜도씨엔씨 부설</strong> 사내 연구소로 출범하며, 별도 법인을 세우지 않습니다. 주식회사 혜도씨엔씨의 인력과 사업 경험을 토대로 하되, 소장·공동연구원의 개인 연구와 법인 연구, 그리고 ㈜린스크의 연구는 각각 구분해 공개합니다.</p>
+          <p data-ko="연구의 중심에는 <strong>김동욱 박사(연구소장)</strong>의 사회적 가치·임팩트 투자·소셜 비즈니스 전문성이 있습니다. 사회적기업가육성팀을 이끌었고 (사)유누스코리아 이사장으로 일해 온 경험을 바탕으로, 사회적 가치와 재무적 수익을 함께 보는 연구를 지향합니다. 연구소는 <strong>주식회사 혜도씨엔씨 부설</strong> 사내 연구소로 출범하며, 별도 법인을 세우지 않습니다. 주식회사 혜도씨엔씨의 인력과 사업 경험을 토대로 하되, 소장의 개인 연구와 법인 연구, 그리고 ㈜린스크의 연구는 각각 구분해 공개합니다." data-en="At the centre of the institute is <strong>Dong-Uk Kim, Ph.D. (Institute Director)</strong> and his expertise in social value, impact investment and social business. Drawing on his experience leading a social-entrepreneur development team and chairing Yunus Korea, the institute aims at research that holds social value and financial return together. It launches as an <strong>in-house research body of HYEDO C&amp;C Co., Ltd.</strong>, without a separate legal entity, and builds on the company's people and business experience while keeping personal research, corporate research, and LINSK's research each separately identified.">연구의 중심에는 <strong>김동욱 박사(연구소장)</strong>의 사회적 가치·임팩트 투자·소셜 비즈니스 전문성이 있습니다. 사회적기업가육성팀을 이끌었고 (사)유누스코리아 이사장으로 일해 온 경험을 바탕으로, 사회적 가치와 재무적 수익을 함께 보는 연구를 지향합니다. 연구소는 <strong>주식회사 혜도씨엔씨 부설</strong> 사내 연구소로 출범하며, 별도 법인을 세우지 않습니다. 주식회사 혜도씨엔씨의 인력과 사업 경험을 토대로 하되, 소장의 개인 연구와 법인 연구, 그리고 ㈜린스크의 연구는 각각 구분해 공개합니다.</p>
 
           <div class="pillars">
             <div>
@@ -785,8 +787,6 @@ h2,h3,.hero h1{letter-spacing:-.02em}
               <div class="row"><dt data-ko="출범일" data-en="Launch date">출범일</dt><dd data-ko="2026년 12월 1일" data-en="1 December 2026">2026년 12월 1일</dd></div>
               <div class="row"><dt data-ko="연구소장" data-en="Institute Director">연구소장</dt><dd data-ko="김동욱 박사" data-en="Dong-Uk Kim, Ph.D.">김동욱 박사</dd></div>
               <div class="row"><dt data-ko="공동연구·사업화 총괄" data-en="Joint Research &amp; Commercialization">공동연구·사업화 총괄</dt><dd data-ko="김동욱 박사" data-en="Dong-Uk Kim, Ph.D.">김동욱 박사</dd></div>
-              <div class="row"><dt data-ko="대표이사 (주식회사 혜도씨엔씨)" data-en="CEO, HYEDO C&amp;C Co., Ltd.">대표이사 (주식회사 혜도씨엔씨)</dt><dd data-ko="남지혜 박사" data-en="Jihye Nam, Ph.D.">남지혜 박사</dd></div>
-              <div class="row"><dt data-ko="정부 인정" data-en="Certification">정부 인정</dt><dd data-ko="미인정 — 정부 공식 인정 기업부설연구소가 아닙니다" data-en="Not certified — not a government-certified corporate research institute">미인정 — 정부 공식 인정 기업부설연구소가 아닙니다</dd></div>
               <div class="row"><dt data-ko="연구영역" data-en="Research">연구영역</dt><dd data-ko="TRACK 01 미래도시 및 도시전략 · TRACK 02 부동산 및 AI 프롭테크 · TRACK 03 경제·자본·임팩트 투자 · TRACK 04 기업경영 및 사회혁신" data-en="TRACK 01 Future cities &amp; urban strategy · TRACK 02 Real estate &amp; AI proptech · TRACK 03 Economy, capital &amp; impact investment · TRACK 04 Business management &amp; social innovation">TRACK 01 미래도시 및 도시전략 · TRACK 02 부동산 및 AI 프롭테크 · TRACK 03 경제·자본·임팩트 투자 · TRACK 04 기업경영 및 사회혁신</dd></div>
               <div class="row"><dt data-ko="소재지" data-en="Location">소재지</dt><dd data-ko="부산광역시 부산진구 서면로68번길 13, 3층(부전동)" data-en="3F, 13, Seomyeon-ro 68beon-gil, Busanjin-gu, Busan, Republic of Korea">부산광역시 부산진구 서면로68번길 13, 3층(부전동)</dd></div>
             </dl>
@@ -795,8 +795,8 @@ h2,h3,.hero h1{letter-spacing:-.02em}
           <div class="notice">
             <b data-ko="운영 · 보안 · 표기 원칙" data-en="Operating, security and labelling principles">운영 · 보안 · 표기 원칙</b>
             <ul class="princ-list">
-              <li data-ko="2026년 12월 1일 공식 출범. 주식회사 혜도씨엔씨의 사내 연구소입니다. 정부 공식 인정 기업부설연구소가 아니며, 그 밖의 정부 인정·지원 대상으로 표기하지 않습니다." data-en="Official launch: 1 December 2026 — an in-house research body of HYEDO C&amp;C Co., Ltd. It is not a government-certified corporate research institute and is not described as holding any government certification or support status.">2026년 12월 1일 공식 출범. 주식회사 혜도씨엔씨의 사내 연구소입니다. 정부 공식 인정 기업부설연구소가 아니며, 그 밖의 정부 인정·지원 대상으로 표기하지 않습니다.</li>
-              <li data-ko="소장·공동연구원의 개인 학술논문·저서와 이전 경력은 [개인 연구]로, 주식회사 혜도씨엔씨가 수행한 연구는 [법인 연구]로 구분해 표기합니다." data-en="The director's and joint researcher's own papers, books and earlier career are marked [Personal research]; work carried out by HYEDO C&amp;C Co., Ltd. is marked [Corporate research].">소장·공동연구원의 개인 학술논문·저서와 이전 경력은 [개인 연구]로, 주식회사 혜도씨엔씨가 수행한 연구는 [법인 연구]로 구분해 표기합니다.</li>
+              <li data-ko="2026년 12월 1일 공식 출범. 주식회사 혜도씨엔씨의 부설 사내 연구소로, 연구 기획·운영과 공동연구·사업화를 연구소장이 총괄합니다." data-en="Official launch: 1 December 2026. An in-house research institute of HYEDO C&amp;C Co., Ltd., with the institute director leading research planning, operations, joint research and commercialisation.">2026년 12월 1일 공식 출범. 주식회사 혜도씨엔씨의 부설 사내 연구소로, 연구 기획·운영과 공동연구·사업화를 연구소장이 총괄합니다.</li>
+              <li data-ko="소장의 개인 학술논문·저서와 이전 경력은 [개인 연구]로, 주식회사 혜도씨엔씨가 수행한 연구는 [법인 연구]로 구분해 표기합니다." data-en="The director's own papers, books and earlier career are marked [Personal research]; work carried out by HYEDO C&amp;C Co., Ltd. is marked [Corporate research].">소장의 개인 학술논문·저서와 이전 경력은 [개인 연구]로, 주식회사 혜도씨엔씨가 수행한 연구는 [법인 연구]로 구분해 표기합니다.</li>
               <li data-ko="실제로 체결된 협약·수주·연구 실적만 공개합니다. 확정되지 않은 실적과 기획 단계 과제는 ‘기획’ 또는 ‘준비 중’으로만 표기합니다." data-en="Only agreements, commissions and research actually completed are published. Unconfirmed results and planned projects are marked only as planned or in preparation.">실제로 체결된 협약·수주·연구 실적만 공개합니다. 확정되지 않은 실적과 기획 단계 과제는 ‘기획’ 또는 ‘준비 중’으로만 표기합니다.</li>
               <li data-ko="미발표 논문 원고, 특허 출원 전 기술자료, 개인정보(연락처·임차인 정보 등)는 공개하지 않습니다." data-en="Unpublished manuscripts, technical material filed before patent application, and personal information (contact details, tenant information and the like) are not disclosed.">미발표 논문 원고, 특허 출원 전 기술자료, 개인정보(연락처·임차인 정보 등)는 공개하지 않습니다.</li>
               <li data-ko="주식회사 혜도씨엔씨와 ㈜린스크는 별도 법인으로, 연구비·인력·연구 성과를 각각 독립 관리하며 두 법인의 성과를 합산해 표기하지 않습니다." data-en="HYEDO C&amp;C Co., Ltd. and LINSK Co., Ltd. are separate companies; research funding, personnel and output are managed independently for each, and the two are never added together.">주식회사 혜도씨엔씨와 ㈜린스크는 별도 법인으로, 연구비·인력·연구 성과를 각각 독립 관리하며 두 법인의 성과를 합산해 표기하지 않습니다.</li>
@@ -814,17 +814,16 @@ h2,h3,.hero h1{letter-spacing:-.02em}
         <div class="sec-num">02</div>
         <div>
           <p class="eyebrow">People</p>
-          <h2 id="people-h" data-ko="연구소장 및 연구진" data-en="Institute Director &amp; Team">연구소장 및 연구진</h2>
-          <p class="sec-lead" data-ko="연구소장이 연구 기획과 운영, 공동연구·사업화 총괄을 맡고, 연구소를 부설한 주식회사 혜도씨엔씨 대표이사가 공동연구와 자문을 맡습니다. 두 사람 모두 개인 연구와 법인 연구를 구분해 표기합니다." data-en="The institute director leads research planning, operations and joint research, while the CEO of HYEDO C&amp;C, the company that hosts the institute, takes part in joint research and advisory work. Personal research and corporate research are kept separately identified for both.">연구소장이 연구 기획과 운영, 공동연구·사업화 총괄을 맡고, 연구소를 부설한 주식회사 혜도씨엔씨 대표이사가 공동연구와 자문을 맡습니다. 두 사람 모두 개인 연구와 법인 연구를 구분해 표기합니다.</p>
+          <h2 id="people-h" data-ko="연구소장" data-en="Institute Director">연구소장</h2>
+          <p class="sec-lead" data-ko="연구소장이 연구 기획과 운영, 공동연구·사업화 총괄을 맡습니다. 개인 연구와 법인 연구를 구분해 표기합니다." data-en="The institute director leads research planning, operations and joint research, and oversees commercialisation. Personal research and corporate research are kept separately identified.">연구소장이 연구 기획과 운영, 공동연구·사업화 총괄을 맡습니다. 개인 연구와 법인 연구를 구분해 표기합니다.</p>
         </div>
       </div>
 
       <div class="people-grid">
         <article class="person">
           <div class="person-main">
-            <aside class="person-photo noimg">
-              <p class="mono-eyebrow">SOCIAL IMPACT &amp; SOCIAL BUSINESS</p>
-              <div class="mono" aria-hidden="true">DK</div>
+            <aside class="person-photo">
+              <img src="assets/director-kimdonguk.jpg" width="900" height="1233" alt="김동욱 박사 프로필 사진">
               <div class="photo-cap">
                 <p class="person-role" data-ko="연구소장 · Institute Director" data-en="Institute Director">연구소장 · Institute Director</p>
                 <h3 data-ko="김동욱 박사" data-en="Dong-Uk Kim, Ph.D.">김동욱 박사</h3>
@@ -852,29 +851,6 @@ h2,h3,.hero h1{letter-spacing:-.02em}
         </article>
       </div>
 
-      <div class="lx-who" id="who">
-        <figure class="lx-who-photo">
-          <img src="assets/jihye-nam.jpg" width="880" height="1100" alt="남지혜 박사 프로필 사진">
-          <figcaption><b data-ko="남지혜" data-en="Jihye Nam">남지혜</b> · <span data-ko="부산, 2026" data-en="Busan, 2026">부산, 2026</span></figcaption>
-        </figure>
-        <div class="lx-who-body">
-          <p class="lx-kicker" data-ko="PROFILE · 대표이사 · 공동연구원" data-en="PROFILE · CEO &amp; JOINT RESEARCHER">PROFILE · 대표이사 · 공동연구원</p>
-          <p class="lx-who-name"><span data-ko="남지혜 박사" data-en="Jihye Nam, Ph.D.">남지혜 박사</span> <em data-ko="Jihye Nam, Ph.D." data-en="남지혜 박사">Jihye Nam, Ph.D.</em></p>
-          <p class="lx-who-role" data-ko="주식회사 혜도씨엔씨 대표이사 · 공동연구원 및 자문" data-en="CEO, HYEDO C&amp;C Co., Ltd. · Joint Researcher &amp; Advisory">주식회사 혜도씨엔씨 대표이사 · 공동연구원 및 자문</p>
-          <p class="lx-who-note" data-ko="연구소를 부설한 주식회사 혜도씨엔씨의 대표이사로, 연구소의 공동연구와 자문을 맡습니다. 국제학 박사로 도시·주거·국제협력 연구와 기획을 함께 해 왔고, 부산대학교 국제전문대학원과 영산대학교 호텔컨벤션학과에서 겸임교수로 강의하고 있습니다. 10년 차 PCO로 국제회의·도시 이벤트를 기획·운영했으며, (주)린스크와 출판사 린스크북스를 운영하며 연구 결과를 책과 콘텐츠로 옮기는 일을 해 왔습니다." data-en="As CEO of HYEDO C&amp;C Co., Ltd., the company that hosts the institute, she takes part in its joint research and advisory work. A Ph.D. in International Studies, she has worked across research, planning and delivery in cities, housing and international cooperation, and lectures as an adjunct professor at Pusan National University's Graduate School of International Studies and at Youngsan University's Department of Hotel &amp; Convention. She spent a decade as a PCO planning and running international conferences and city events, and runs LINSK Co., Ltd. and the publisher LINSK Books, turning research into books and public content.">연구소를 부설한 주식회사 혜도씨엔씨의 대표이사로, 연구소의 공동연구와 자문을 맡습니다. 국제학 박사로 도시·주거·국제협력 연구와 기획을 함께 해 왔고, 부산대학교 국제전문대학원과 영산대학교 호텔컨벤션학과에서 겸임교수로 강의하고 있습니다. 10년 차 PCO로 국제회의·도시 이벤트를 기획·운영했으며, (주)린스크와 출판사 린스크북스를 운영하며 연구 결과를 책과 콘텐츠로 옮기는 일을 해 왔습니다.</p>
-          <dl class="lx-who-cred">
-            <div><dt data-ko="학위" data-en="Degree">학위</dt><dd data-ko="국제학 박사 (부산대학교 국제전문대학원) · 이화여자대학교 경영전문대학원 석사" data-en="PhD in International Studies (Pusan National University) · MBA, Ewha Womans University">국제학 박사 (부산대학교 국제전문대학원) · 이화여자대학교 경영전문대학원 석사</dd></div>
-            <div><dt data-ko="강의" data-en="Teaching">강의</dt><dd data-ko="부산대학교 국제전문대학원 · 영산대학교 호텔컨벤션학과 겸임교수" data-en="Adjunct Professor, Pusan National University · Department of Hotel &amp; Convention, Youngsan University">부산대학교 국제전문대학원 · 영산대학교 호텔컨벤션학과 겸임교수</dd></div>
-            <div><dt data-ko="직함" data-en="Roles">직함</dt><dd data-ko="(주)혜도씨엔씨 대표이사 · (주)린스크 대표 · 린스크북스 대표" data-en="CEO, HYEDO C&amp;C Co., Ltd. · CEO, LINSK Co., Ltd. · Publisher, LINSK BOOKS">(주)혜도씨엔씨 대표이사 · (주)린스크 대표 · 린스크북스 대표</dd></div>
-            <div><dt data-ko="경력" data-en="Experience">경력</dt><dd data-ko="10년 차 PCO · 평생교육사" data-en="Professional congress organiser, ten years · Certified lifelong educator">10년 차 PCO · 평생교육사</dd></div>
-            <div><dt data-ko="저서" data-en="Books">저서</dt><dd data-ko="그림에세이 《내 안에 피어나는 꽃을 믿어 (Still Blooming)》 저자·화가 · 《AI 시대의 이벤트 기획과 운영》" data-en="Author and artist of the illustrated essay Still Blooming · Event Planning and Operations in the Age of AI">그림에세이 《내 안에 피어나는 꽃을 믿어 (Still Blooming)》 저자·화가 · 《AI 시대의 이벤트 기획과 운영》</dd></div>
-          </dl>
-          <div class="lx-who-links">
-            <a class="lx-tlink" href="../track-record/" data-ko="남지혜 · 린스크 공식 실적 보기" data-en="See the official record">남지혜 · 린스크 공식 실적 보기 <span class="ar">→</span></a>
-            <a class="lx-tlink sky" href="https://books.linsk.co.kr/magazine/" target="_blank" rel="noopener" data-ko="《Busan Global》 매거진" data-en="Busan Global magazine">《Busan Global》 매거진</a>
-          </div>
-        </div>
-      </div>
     </div>
   </section>
 
@@ -892,8 +868,7 @@ h2,h3,.hero h1{letter-spacing:-.02em}
 
       <div class="res-grid">
         <article class="res-card">
-          <span class="num">TRACK 01</span>
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" width="20" height="20"><path d="M3 21h18M5 21V9l5-3v15M14 21V12l5-3v12" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 12h1M8 15h1M17 14h1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></div>
+          <figure class="res-photo"><img src="assets/track_01.jpg" width="1600" height="900" alt="해 질 무렵 바다와 도시 스카이라인" loading="lazy"></figure>
           <h3 data-ko="TRACK 01. 미래도시 및 도시전략" data-en="TRACK 01. Future Cities &amp; Urban Strategy">TRACK 01. 미래도시 및 도시전략</h3>
           <span class="en">Future Cities &amp; Urban Strategy</span>
           <p data-ko="도시의 자산과 정체성을 측정하고, 인구구조 변화와 지속가능성, 국제 비교를 통해 도시가 나아갈 전략을 설계합니다." data-en="Measuring a city's assets and identity, and designing where a city should go next through demographic change, sustainability and international comparison.">도시의 자산과 정체성을 측정하고, 인구구조 변화와 지속가능성, 국제 비교를 통해 도시가 나아갈 전략을 설계합니다.</p>
@@ -906,8 +881,7 @@ h2,h3,.hero h1{letter-spacing:-.02em}
         </article>
 
         <article class="res-card">
-          <span class="num">TRACK 02</span>
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" width="20" height="20"><path d="M3 10.5 12 4l9 6.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.5 9.5V20h13V9.5" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M12 16.5c1.6-1.4 2.5-2.6 2.5-3.7A2.5 2.5 0 0 0 12 10.3a2.5 2.5 0 0 0-2.5 2.5c0 1.1.9 2.3 2.5 3.7Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg></div>
+          <figure class="res-photo"><img src="assets/track_02.jpg" width="1600" height="900" alt="유리 외벽의 현대 주거 타워" loading="lazy"></figure>
           <h3 data-ko="TRACK 02. 부동산 및 AI 프롭테크" data-en="TRACK 02. Real Estate &amp; AI Proptech">TRACK 02. 부동산 및 AI 프롭테크</h3>
           <span class="en">Real Estate &amp; AI Proptech</span>
           <p data-ko="임대자산과 부동산 관리의 수익·위험 구조를 분석하고, AI 기반 관리 기술과 외국인 주거서비스의 현장 적용 가능성을 검증합니다." data-en="Analysing the return and risk structure of rental assets and property management, and testing AI-based management technology and migrant housing services in the field.">임대자산과 부동산 관리의 수익·위험 구조를 분석하고, AI 기반 관리 기술과 외국인 주거서비스의 현장 적용 가능성을 검증합니다.</p>
@@ -920,8 +894,7 @@ h2,h3,.hero h1{letter-spacing:-.02em}
         </article>
 
         <article class="res-card">
-          <span class="num">TRACK 03</span>
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" width="20" height="20"><path d="M4 20h16M7 20V11M12 20V6M17 20v-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M4 8.5 9 5l4 2.5L20 3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <figure class="res-photo"><img src="assets/track_03.jpg" width="1600" height="900" alt="금융 지구 고층 빌딩의 유리 외벽" loading="lazy"></figure>
           <h3 data-ko="TRACK 03. 경제·자본·임팩트 투자" data-en="TRACK 03. Economy, Capital &amp; Impact Investment">TRACK 03. 경제·자본·임팩트 투자</h3>
           <span class="en">Economy, Capital &amp; Impact Investment</span>
           <p data-ko="기업가치와 자본의 흐름을 분석하고, 사회적 금융과 임팩트 투자, 장기 자산배분 전략을 연구합니다." data-en="Analysing enterprise value and the flow of capital, and studying social finance, impact investment and long-term asset allocation.">기업가치와 자본의 흐름을 분석하고, 사회적 금융과 임팩트 투자, 장기 자산배분 전략을 연구합니다.</p>
@@ -934,8 +907,7 @@ h2,h3,.hero h1{letter-spacing:-.02em}
         </article>
 
         <article class="res-card">
-          <span class="num">TRACK 04</span>
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" width="20" height="20"><path d="M4 21h6M7 21V4h12" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path d="M7 4 4 8h6L7 4Z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/><path d="M13 8v4M13 12h3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><rect x="14.5" y="12" width="4" height="4" rx="0.8" stroke="currentColor" stroke-width="1.2"/><path d="M4 8h3" stroke="currentColor" stroke-width="1.2"/></svg></div>
+          <figure class="res-photo"><img src="assets/track_04.jpg" width="1600" height="900" alt="자연광이 드는 현대적인 오픈 워크스페이스" loading="lazy"></figure>
           <h3 data-ko="TRACK 04. 기업경영 및 사회혁신" data-en="TRACK 04. Business Management &amp; Social Innovation">TRACK 04. 기업경영 및 사회혁신</h3>
           <span class="en">Business Management &amp; Social Innovation</span>
           <p data-ko="중소기업과 건설기업의 성장·승계·전환 사례를 기록하고, 사회적기업과 소셜 비즈니스의 지속가능한 모델을 연구합니다." data-en="Recording how SMEs and construction firms grow, hand over and transform, and studying sustainable models for social enterprises and social business.">중소기업과 건설기업의 성장·승계·전환 사례를 기록하고, 사회적기업과 소셜 비즈니스의 지속가능한 모델을 연구합니다.</p>
@@ -1023,7 +995,7 @@ h2,h3,.hero h1{letter-spacing:-.02em}
         <div>
           <p class="eyebrow">Publications</p>
           <h2 id="pub-h" data-ko="학술논문 · 전문서적 및 출판물" data-en="Academic Papers · Books &amp; Publications">학술논문 · 전문서적 및 출판물</h2>
-          <p class="sec-lead" data-ko="발표·발간이 끝난 항목만 게재합니다. 소장과 공동연구원의 개인 연구·저서는 [개인 연구]로, 주식회사 혜도씨엔씨가 수행한 연구는 [법인 연구]로 구분하며, 발표 전 논문과 출간 전 원고는 공개하지 않습니다." data-en="Only published work is listed. The director's and joint researcher's own papers and books are marked [Personal research]; work carried out by HYEDO C&amp;C Co., Ltd. is marked [Corporate research]. Unpublished papers and pre-publication manuscripts are not disclosed.">발표·발간이 끝난 항목만 게재합니다. 소장과 공동연구원의 개인 연구·저서는 [개인 연구]로, 주식회사 혜도씨엔씨가 수행한 연구는 [법인 연구]로 구분하며, 발표 전 논문과 출간 전 원고는 공개하지 않습니다.</p>
+          <p class="sec-lead" data-ko="발표·발간이 끝난 항목만 게재합니다. 소장의 개인 연구·저서는 [개인 연구]로, 주식회사 혜도씨엔씨가 수행한 연구는 [법인 연구]로 구분하며, 발표 전 논문과 출간 전 원고는 공개하지 않습니다." data-en="Only published work is listed. The director's own papers and books are marked [Personal research]; work carried out by HYEDO C&amp;C Co., Ltd. is marked [Corporate research]. Unpublished papers and pre-publication manuscripts are not disclosed.">발표·발간이 끝난 항목만 게재합니다. 소장의 개인 연구·저서는 [개인 연구]로, 주식회사 혜도씨엔씨가 수행한 연구는 [법인 연구]로 구분하며, 발표 전 논문과 출간 전 원고는 공개하지 않습니다.</p>
         </div>
       </div>
 
@@ -1035,13 +1007,60 @@ h2,h3,.hero h1{letter-spacing:-.02em}
         <div class="pub-list" id="papersList">
           <article class="pub-item">
             <p class="pub-kind">학술논문 · 개인 연구 · 발간 완료</p>
-            <h4>「코로나19, 마이스 산업의 구조적 분석과 언택트 컨벤션의 활성화 방안」</h4>
-            <p class="pub-meta">남지혜 (Jihye Nam, Ph.D.) · 《동북아관광연구》 16(4), pp. 199–219 · 2020</p>
+            <h4>「Mapping the Discursive Positioning of Social Enterprises Across the SDGs: Evidence From International Development Cooperation」(영문 논문)</h4>
+            <p class="pub-meta">김동욱 (Dong-Uk Kim, Ph.D.) · Journal of International Development (Wiley) · Early View · 2026-11-11</p>
+            <p class="pub-abs">d-portal에 보고된 사회적기업 관련 개발협력 사업 949건을 계산적 텍스트 분석으로 검토해, 사회적기업이 SDGs 담론에서 주로 SDG 8(양질의 일자리)·SDG 1(빈곤 종식)·SDG 17(파트너십)과 함께 위치지어짐을 밝혔다.</p>
+            <p class="pub-links"><a href="https://doi.org/10.1002/jid.70128" target="_blank" rel="noopener">DOI</a></p>
           </article>
-        </div>
-        <div class="empty pub-empty" id="papersEmpty">
-          <strong data-ko="주식회사 혜도씨엔씨 법인 명의의 학술논문은 아직 없습니다" data-en="No academic papers under HYEDO C&amp;C's corporate name yet">주식회사 혜도씨엔씨 법인 명의의 학술논문은 아직 없습니다</strong>
-          <span data-ko="법인 연구로 발표된 논문이 확인되면 [법인 연구] 구분으로 이 목록에 등록합니다." data-en="Papers published as corporate research will be added to this list under [Corporate research] once confirmed.">법인 연구로 발표된 논문이 확인되면 [법인 연구] 구분으로 이 목록에 등록합니다.</span>
+          <article class="pub-item">
+            <p class="pub-kind">학술논문 · 개인 연구 · 발간 완료</p>
+            <h4>「한국 사회적기업 중간지원기관의 지속가능성 전략 연구: 유누스 스포츠 허브 사례를 중심으로」</h4>
+            <p class="pub-meta">김동욱 (Dong-Uk Kim, Ph.D.) · 사회적경제와 정책연구 (Social Economy &amp; Policy Studies) 16(1), pp. 245–275 · 2026-02-28</p>
+            <p class="pub-abs">제4차 사회적기업 기본계획 이후 중간지원기관의 구조적 불안정을 질적 사례로 분석하고, 소셜 미션의 명확화·문제설계형 프로그램·프로젝트 기반 다원적 파트너십을 지속가능성의 조건으로 제시했다.</p>
+            <p class="pub-links"><a href="https://doi.org/10.22340/seps.2026.02.16.1.245" target="_blank" rel="noopener">DOI</a></p>
+          </article>
+          <article class="pub-item">
+            <p class="pub-kind">학술논문 · 개인 연구 · 발간 완료</p>
+            <h4>「한국 사회에서 사회적기업가 보상에 대한 도덕경제적 인식 구조의 담론적 분석: 사회적기업과 사회적기업가의 개념적 혼동을 중심으로」</h4>
+            <p class="pub-meta">김동욱 (Dong-Uk Kim, Ph.D.) · 사회적가치와 기업연구 (Journal of Social Value and Enterprise) 19(1), pp. 29–52 · 2026</p>
+            <p class="pub-abs">사회적기업가의 보상이 반복적으로 도덕 논쟁으로 전환되는 구조를 도덕경제 관점에서 분석하고, 기업가를 위험 감수 주체로 재개념화하며 내부 임금 격차 가이드라인과 성과 연동형 보상체계를 제안했다.</p>
+            <p class="pub-links"><a href="https://doi.org/10.32675/ses.2026.19.1.002" target="_blank" rel="noopener">DOI</a></p>
+          </article>
+          <article class="pub-item">
+            <p class="pub-kind">학술논문 · 개인 연구 · 발간 완료</p>
+            <h4>「국제개발협력에서 한국 사회적기업 제도의 정책 전이에 관한 연구: 영국 사례와의 비교를 중심으로」</h4>
+            <p class="pub-meta">김동욱 (Dong-Uk Kim, Ph.D.) · 사회적가치와 기업연구 (Journal of Social Value and Enterprise) 18(3), pp. 3–30 · 2025</p>
+            <p class="pub-abs">한국 사회적기업 제도를 국제개발협력의 ‘정책 전이’ 전략으로 보고 영국 사례와 비교해, 법·제도, 금융 생태계, 현지 역량, 다층 거버넌스, 제도 경험 활용의 다섯 축으로 혼합적 정책 전이 모델을 제시했다.</p>
+            <p class="pub-links"><a href="https://doi.org/10.32675/ses.2025.18.3.001" target="_blank" rel="noopener">DOI</a></p>
+          </article>
+          <article class="pub-item">
+            <p class="pub-kind">학술논문 · 개인 연구 · 발간 완료</p>
+            <h4>「사회적기업의 어원과 발달 경로에 관한 비교 연구: 유럽과 미국, 그리고 한국을 중심으로」</h4>
+            <p class="pub-meta">김동욱 (Dong-Uk Kim, Ph.D.) · 한국사회복지행정학 (Journal of Korean Social Welfare Administration) 27(3), pp. 249–269 · 2025</p>
+            <p class="pub-abs">유럽·미국·한국에서 사회적기업이 어떤 어원과 경로로 발전했는지 비교하고, 한국 제도의 포용적 재설계와 개념 확장, 다차원 평가체계 구축을 제안했다.</p>
+            <p class="pub-links"><a href="https://doi.org/10.22944/kswa.2025.27.3.009" target="_blank" rel="noopener">DOI</a></p>
+          </article>
+          <article class="pub-item">
+            <p class="pub-kind">학술논문 · 개인 연구 · 발간 완료</p>
+            <h4>「국제개발협력에서 사회적기업의 유형과 특성: 사회적 목적 실현 유형을 중심으로」</h4>
+            <p class="pub-meta">김동욱 (Dong-Uk Kim, Ph.D.) · 김석수 · 사회적가치와 기업연구 (Journal of Social Value and Enterprise) 16(2), pp. 37–65 · 2023</p>
+            <p class="pub-abs">사회적기업 인증제도의 ‘사회적 목적 실현 유형’을 국제개발협력 관점에서 검토하고, 일자리 창출·사회서비스·지역사회개발 외에 인식개선과 사업참여를 더한 6가지 목적 유형을 제시했다.</p>
+            <p class="pub-links"><a href="https://doi.org/10.32675/ses.2023.16.2.002" target="_blank" rel="noopener">DOI</a></p>
+          </article>
+          <article class="pub-item">
+            <p class="pub-kind">학술논문 · 개인 연구 · 발간 완료</p>
+            <h4>「국제개발형 사회적기업 정의에 대한 학계와 현장의 예외적인 이해에 대한 연구」</h4>
+            <p class="pub-meta">김동욱 (Dong-Uk Kim, Ph.D.) · 사회적가치와 기업연구 (Journal of Social Value and Enterprise) 15(3), pp. 3–24 · 2022</p>
+            <p class="pub-abs">「사회적기업 육성법」의 협의적 정의와 국제기구·연구기관·기업가의 광의적 개념이 충돌하는 지점을 분석하고, 국제개발형 사회적기업 발굴을 위한 정책적 시사점을 제안했다.</p>
+            <p class="pub-links"><a href="https://doi.org/10.32675/ses.2022.15.3.001" target="_blank" rel="noopener">DOI</a></p>
+          </article>
+          <article class="pub-item">
+            <p class="pub-kind">학술논문 · 개인 연구 · 발간 완료</p>
+            <h4>「국제개발협력에서 한국형 사회적기업 ODA 모델에 관한 논의」</h4>
+            <p class="pub-meta">김동욱 (Dong-Uk Kim, Ph.D.) · 조흥국 · 사회적기업연구 (현 사회적가치와 기업연구) 9(2), pp. 85–110 · 2016</p>
+            <p class="pub-abs">국제개발협력에서 사회적기업이 주목받은 배경과 선진 공여국의 사회적기업 ODA 모델을 검토하고, 한국형 사회적기업 ODA 모델을 세우기 위해 논의해야 할 사안을 정리했다.</p>
+            <p class="pub-links"><a href="https://doi.org/10.32675/ses.2016.9.2.003" target="_blank" rel="noopener">DOI</a></p>
+          </article>
         </div>
       </div>
 
@@ -1055,7 +1074,7 @@ h2,h3,.hero h1{letter-spacing:-.02em}
 
       <p class="pub-note">
         <b data-ko="※" data-en="※">※</b>
-        <span data-ko="서지 정보는 ISBN 등록·발행 정보 기준입니다. 소장·공동연구원의 개인 저서와 논문은 [개인 연구]로 표기하며, 법인 연구 성과와 합산하지 않습니다. 아카이브의 전체 항목은 공개용 데이터 파일(data/archive.json)로 관리합니다." data-en="Bibliographic details follow ISBN and publication records. The director's and joint researcher's own books and papers are marked [Personal research] and are not added to corporate output. The archive is maintained as a public data file (data/archive.json).">서지 정보는 ISBN 등록·발행 정보 기준입니다. 소장·공동연구원의 개인 저서와 논문은 [개인 연구]로 표기하며, 법인 연구 성과와 합산하지 않습니다. 아카이브의 전체 항목은 공개용 데이터 파일(data/archive.json)로 관리합니다.</span>
+        <span data-ko="서지 정보는 ISBN 등록·발행 정보 기준입니다. 소장의 개인 저서와 논문은 [개인 연구]로 표기하며, 법인 연구 성과와 합산하지 않습니다. 아카이브의 전체 항목은 공개용 데이터 파일(data/archive.json)로 관리합니다." data-en="Bibliographic details follow ISBN and publication records. The director's own books and papers are marked [Personal research] and are not added to corporate output. The archive is maintained as a public data file (data/archive.json).">서지 정보는 ISBN 등록·발행 정보 기준입니다. 소장의 개인 저서와 논문은 [개인 연구]로 표기하며, 법인 연구 성과와 합산하지 않습니다. 아카이브의 전체 항목은 공개용 데이터 파일(data/archive.json)로 관리합니다.</span>
       </p>
     </div>
   </section>
@@ -1339,7 +1358,7 @@ h2,h3,.hero h1{letter-spacing:-.02em}
       </div>
       <nav class="lx-ft-links" aria-label="바닥글 메뉴">
         <a href="#about" data-ko="연구소 소개" data-en="About">연구소 소개</a>
-        <a href="#people" data-ko="연구진" data-en="Team">연구진</a>
+        <a href="#people" data-ko="연구소장" data-en="Director">연구소장</a>
         <a href="#research" data-ko="연구영역" data-en="Research areas">연구영역</a>
         <a href="#projects" data-ko="연구과제" data-en="Projects">연구과제</a>
         <a href="#papers" data-ko="학술논문" data-en="Papers">학술논문</a>
