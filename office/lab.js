@@ -173,7 +173,7 @@
     }).join("") : emptyText("등록된 과제가 없습니다. 아래에서 추가하세요.");
     return card("연구과제 등록", "과제번호·상태·진행률을 관리합니다. 2027 계획 4건은 기획 상태로 미리 넣어 두었습니다.", list,
       '<div class="lab-form">' +
-      '<input id="tNo" class="full" placeholder="과제번호 (예: HYF-2027-05)" />' +
+      '<input id="tNo" class="full" placeholder="과제번호 (예: ' + (DB.active === 'hyedo' ? 'HYF' : 'LIN') + '-2027-05)" />' +
       '<input id="tTitle" class="full" placeholder="과제명" />' +
       '<input id="tPeriod" placeholder="기간 (예: 2027 1~2분기)" />' +
       '<input id="tOut" placeholder="산출물" />' +
@@ -388,7 +388,7 @@
     if (!root) return;
     var D = DRIVE[DB.active];
     root.innerHTML =
-      '<div class="lab" data-lab="' + DB.active + '">' +
+      '<div class="lab" data-cur="' + DB.active + '">' +
       '<div class="lab-hero">' +
       '<h2>두 연구소 관리</h2>' +
       '<p class="lab-sub">㈜혜도씨앤씨 미래도시전략연구소 · ㈜린스크 해양MICE·AI연구소를 법인별로 분리해 관리합니다.</p>' +
@@ -430,7 +430,7 @@
 
   function handle(t) {
     var ids = DRIVE[DB.active] ? null : null;
-    if (t.dataset.lab) { DB.active = t.dataset.lab; save(); render(); return; }
+    if (t.dataset.lab) { if (t.tagName === "BUTTON") { DB.active = t.dataset.lab; save(); render(); } return; }
     if (t.dataset.mod) { DB.module = t.dataset.mod; save(); render(); return; }
 
     var act = t.dataset.act, id = t.dataset.id, L = lab();
