@@ -12,7 +12,6 @@ Disallow: /office/
 Disallow: /estate/
 Disallow: /life/
 Disallow: /bid/
-Disallow: /hyedo/admin/
 Disallow: /lab/admin/
 Disallow: /*?print=
 
