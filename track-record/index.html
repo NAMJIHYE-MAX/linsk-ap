@@ -351,6 +351,18 @@ section.block{padding:74px 0 10px; scroll-margin-top:84px}
 @media(max-width:860px){.cards{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.cards{grid-template-columns:1fr}}
 
+/* case notes — 문제 → 역할 → 결과 → 후속 */
+.cases{display:grid; grid-template-columns:1fr 1fr; gap:14px; margin:0 0 8px}
+.case{background:var(--card); border:1px solid var(--line); border-radius:3px; padding:22px 24px; box-shadow:0 1px 0 rgba(20,22,26,.03)}
+.case h4{font-family:var(--serif); font-size:17px; margin:0 0 3px; line-height:1.45}
+.case .meta{font-size:11.5px; color:var(--muted); letter-spacing:.02em; margin:0 0 15px}
+.case dl{margin:0; display:grid; grid-template-columns:auto 1fr; gap:9px 14px; font-size:13.5px; line-height:1.68; color:var(--ink2)}
+.case dt{font-size:10.5px; letter-spacing:.1em; text-transform:uppercase; color:var(--gold); font-weight:700; padding-top:4px; white-space:nowrap}
+.case dd{margin:0}
+.case .figs{margin:15px 0 0; padding-top:12px; border-top:1px solid var(--line); font-size:11.5px; color:var(--muted); line-height:1.65}
+.case .figs b{color:var(--ink); font-weight:700}
+@media(max-width:760px){.cases{grid-template-columns:1fr}}
+
 /* tables */
 .tablewrap{overflow-x:auto; -webkit-overflow-scrolling:touch; border:1px solid var(--line); border-radius:10px; background:#fff}
 table{border-collapse:collapse; width:100%; font-size:14px; min-width:560px}
@@ -482,6 +494,13 @@ footer .fine{font-size:11.5px; color:var(--muted); line-height:1.7}
   .cards h3 span{font-size:7pt; margin-top:2pt}
   .cards p{font-size:8pt; line-height:1.45}
   .cards p em{font-size:7pt}
+  .cases{grid-template-columns:1fr 1fr; gap:6pt}
+  .case{padding:8pt 10pt; break-inside:avoid}
+  .case h4{font-size:10.5pt}
+  .case .meta{font-size:7pt; margin-bottom:5pt}
+  .case dl{font-size:7.5pt; gap:3pt 7pt; line-height:1.45}
+  .case dt{font-size:6.5pt; padding-top:2pt}
+  .case .figs{font-size:6.5pt; margin-top:6pt; padding-top:5pt}
   .tablewrap{border:0}
   table{min-width:0; font-size:8.5pt}
   th,td{padding:5pt 7pt}
@@ -682,14 +701,14 @@ html[data-lang="en"] .lx-who-en{display:none}
             <td data-label="주최 · 주관" data-en-label="Host / organiser" data-en="Host: Namoo Convention<span class='en'>Co-organisers: Groop Korea · V-Dream</span>">주최: 나무컨벤션<span class="en">주관: 그루쉽코리아 · ㈜브이드림</span></td>
             <td data-label="규모" data-en-label="Scale" data-en="About 100 participants<span class='en'>Forum · talk concert · speed interviews</span>">100명 내외<span class="en">포럼 · 토크콘서트 · 스피드 인터뷰</span></td>
             <td data-label="역할" data-en-label="Role" data-en="CEO of Namoo Convention — opening remarks and presentation">나무컨벤션 대표 — 개회사 · 주제발표</td>
-            <td data-label="출처" data-en-label="Source" data-en="<a class='link' href='https://www.inews24.com/view/1758642' target='_blank' rel='noopener'>iNews24, 1 Sep 2024</a>"><a class="link" href="https://www.inews24.com/view/1758642" target="_blank" rel="noopener">아이뉴스24 2024.09.01</a></td>
+            <td data-label="출처" data-en-label="Source" data-en="<a class='link' href='https://www.inews24.com/view/1758642' target='_blank' rel='noopener'>iNews24, 1 Sep 2024</a><br><a class='link' href='https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&amp;key=20240930.99099008642' target='_blank' rel='noopener'>Kookje Shinmun, 30 Sep 2024</a>"><a class="link" href="https://www.inews24.com/view/1758642" target="_blank" rel="noopener">아이뉴스24 2024.09.01</a><br><a class="link" href="https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&amp;key=20240930.99099008642" target="_blank" rel="noopener">국제신문 2024.09.30</a></td>
           </tr>
           <tr>
             <td class="y" data-label="연도" data-en-label="Year" data-en="2026">2026</td>
             <td data-label="사업" data-en-label="Project" data-en="<b>Korea–Japan Youth &amp; Business Forum</b><span class='en'>Busan · Tium education hall</span>"><b>한·일 청년·기업 포럼</b><span class="en">부산 · 티움 교육장</span></td>
             <td data-label="주최 · 주관" data-en-label="Host / organiser" data-en="Host: LINSK Co., Ltd.">주최: ㈜린스크</td>
             <td data-label="규모" data-en-label="Scale" data-en="Eight months of exchange with institutions and companies in Miyagi Prefecture; three MOUs signed">미야기현 기관·기업과 8개월 교류<span class="en">MOU 3건 체결</span></td>
-            <td data-label="역할" data-en-label="Role" data-en="CEO — host and opening">대표(주최) · 개회</td>
+            <td data-label="역할" data-en-label="Role" data-en="CEO — hosted and ran the forum">대표(주최) — 행사 주최·총괄</td>
             <td data-label="출처" data-en-label="Source" data-en="<a class='link' href='https://www.ledesk.co.kr/view.php?uid=16428' target='_blank' rel='noopener'>LeDesk, 25 Aug 2026</a>"><a class="link" href="https://www.ledesk.co.kr/view.php?uid=16428" target="_blank" rel="noopener">르데스크 2026.08.25</a></td>
           </tr>
           <tr>
@@ -720,6 +739,41 @@ html[data-lang="en"] .lx-who-en{display:none}
       </table>
     </div>
     <p class="note" data-en="▸ Roles follow the record held by the author. Scale and figures are given only where public reporting confirms them; where no source confirms a figure, the cell is left without one.">▸ 역할 표기는 본인의 경력 기록을 따랐습니다. 규모·수치는 공개 보도로 확인된 것만 적었고, 보도에서 확인되지 않은 수치는 쓰지 않았습니다.</p>
+
+    <h3 style="font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:34px 0 12px" data-en="How the two flagship programmes were run">대표 사례 두 건 · How they were run</h3>
+    <div class="cases">
+      <article class="case">
+        <h4>2024 LINSK 외국인유학생–스타트업 밋업 페스타 Ch.1</h4>
+        <p class="meta" data-en="Hosted by Namoo Convention · Busan, September 2024">나무컨벤션 주최 · 부산, 2024.09</p>
+        <dl>
+          <dt data-en="Problem">문제</dt>
+          <dd data-en="International students and local companies had few places to meet. Visa, language and cultural barriers meant internships seldom turned into jobs.">유학생과 지역 기업이 만날 자리가 거의 없었습니다. 비자·언어·문화 장벽 때문에 인턴십이 채용으로 이어지지 않았습니다.</dd>
+          <dt data-en="Role">역할</dt>
+          <dd data-en="As CEO of Namoo Convention, hosted the event, gave the opening remarks and presented “Why a settlement platform for international students is needed”. Set the two-part format: forum first, then a round table and an industry–academia–government talk concert.">나무컨벤션 대표로 행사를 주최하고, 개회사와 「외국인 유학생 정착을 위한 플랫폼의 필요성」을 발표했습니다. 1부 포럼, 2부 간담회·지산학 토크콘서트로 구성을 짰습니다.</dd>
+          <dt data-en="Result">결과</dt>
+          <dd data-en="About 100 students, startup and institution staff attended. Three forum talks — the settlement platform, the role of startups in hiring foreign staff, directions for employment education — were followed by the talk concert.">유학생·스타트업·기관 관계자 100명 내외가 모였습니다. 발제 세 건(정착 플랫폼의 필요성 / 외국인 고용에서 스타트업의 역할 / 유학생 취업교육의 방향) 뒤에 지산학 토크콘서트를 열었습니다.</dd>
+          <dt data-en="Follow-up">후속</dt>
+          <dd data-en="The demand seen on site led to the founding of LINSK Co., Ltd. in April 2025, which runs settlement, employability and startup programmes and student fairs today.">현장에서 확인한 수요를 바탕으로 2025년 4월 ㈜린스크를 세웠고, 지금은 정착·취업·창업 교육과 유학생 페어로 이어지고 있습니다.</dd>
+        </dl>
+        <p class="figs" data-en="<b>Verified figures</b> host Namoo Convention · about 100 participants · forum and talk concert · iNews24, 1 Sep 2024 · Kookje Shinmun, 30 Sep 2024"><b>확인된 수치</b> 주최 나무컨벤션 · 100명 내외 · 포럼·토크콘서트 · 아이뉴스24 2024.09.01 · 국제신문 2024.09.30</p>
+      </article>
+      <article class="case">
+        <h4>2026 한·일 청년·기업 포럼</h4>
+        <p class="meta" data-en="Hosted by LINSK Co., Ltd. · Tium education hall, Busan · 25 Aug 2026">㈜린스크 주최 · 부산 티움 교육장, 2026.08.25</p>
+        <dl>
+          <dt data-en="Problem">문제</dt>
+          <dd data-en="Korean companies’ contact with Japan stopped at one-off visits and events, and relationships with local institutions rarely became business.">한국 기업의 일본 접점이 단발성 방문·행사에 그쳤고, 현지 기관과의 관계가 사업으로 이어지지 않았습니다.</dd>
+          <dt data-en="Role">역할</dt>
+          <dd data-en="As CEO of LINSK, hosted the forum. From April 2026 she took part in the proposal to Minamisanriku, Miyagi, and carried eight months of consultation with local institutions and companies.">㈜린스크 대표로 포럼을 주최했습니다. 2026년 4월 미야기현 미나미산리쿠초 교류사업 제안 단계부터 참여해 현지 기관·기업과 8개월간 협의를 이어갔습니다.</dd>
+          <dt data-en="Result">결과</dt>
+          <dd data-en="Held on 25 August 2026 at the Tium education hall in Busan. Three MOUs were signed, including LINSK with the North-East Japan Korean Residents Association and a multi-party agreement among companies. Cooperation was also built with Ishinomaki Sangyo Sosei Co., Ltd. and Ishinomaki Shinkin Bank.">2026년 8월 25일 부산 티움 교육장에서 열었고 MOU 3건을 체결했습니다. ㈜린스크–재일본동북한국인연합회 협약과 기업 간 다자 협약이 포함됩니다. 현지에서는 이시노마키산업창조(주)·이시노마키신용금고와도 협력 관계를 만들었습니다.</dd>
+          <dt data-en="Follow-up">후속</dt>
+          <dd data-en="The three MOUs are memoranda of understanding — no paid contract or transaction was concluded at the forum. Reporting says the plan is to move them into actual business and youth exchange programmes.">MOU 3건은 업무협약입니다. 이 자리에서 유료 계약이나 거래가 성사된 것은 아니며, 협약을 실제 거래와 청년 교류 프로그램으로 넓히겠다는 계획이 보도됐습니다.</dd>
+        </dl>
+        <p class="figs" data-en="<b>Verified figures</b> host LINSK Co., Ltd. · eight months of exchange · 3 MOUs (memoranda, not paid contracts) · Tium education hall, Busan · LeDesk, 25 Aug 2026"><b>확인된 수치</b> 주최 ㈜린스크 · 8개월 교류 · MOU 3건(업무협약, 유료 계약 아님) · 부산 티움 교육장 · 르데스크 2026.08.25</p>
+      </article>
+    </div>
+    <p class="note" data-en="▸ Problem and role lines follow the sources below and the author’s own record. No figure is given where reporting has none. The three MOUs are memoranda of understanding, not paid contracts.">▸ 문제·역할은 아래 출처와 본인 경력 기록을 따랐습니다. 보도에 없는 수치는 넣지 않았고, MOU 3건은 업무협약으로 유료 계약과 다릅니다.</p>
 
     <h3 style="font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:34px 0 12px" data-en="Other programmes">그 밖의 현장 경험 · Other programmes</h3>
     <div class="tablewrap">
@@ -769,11 +823,13 @@ html[data-lang="en"] .lx-who-en{display:none}
         <tbody>
           <tr><td class="y" data-label="기간" data-en-label="Period" data-en="2025.04–">2025.04–</td><td data-label="기관" data-en-label="Organisation" data-en="<b>LINSK Co., Ltd.</b>"><b>(주)린스크</b><span class="en">LINSK Co., Ltd.</span></td><td data-label="직위 · 업무" data-en-label="Role" data-en="CEO — settlement, employability and startup support for international students; international conference and event planning">대표이사 — 외국인 유학생 정착·취업·창업 지원, 국제회의·행사 기획<span class="en">CEO</span></td></tr>
           <tr><td class="y" data-label="기간" data-en-label="Period" data-en="2013.11–2025.03">2013.11–2025.03</td><td data-label="기관" data-en-label="Organisation" data-en="<b>Namoo Convention</b>"><b>나무컨벤션</b><span class="en">Namoo Convention</span></td><td data-label="직위 · 업무" data-en-label="Role" data-en="Founder &amp; CEO — international conferences, forums, debates and photo exhibitions; VIP protocol tourism, art concierge, employment academy">대표 — 국제회의·포럼·토론회·사진전 기획, VIP 의전관광·아트컨시어지·취업 아카데미 운영<span class="en">Founder &amp; CEO</span></td></tr>
-          <tr><td class="y" data-label="기간" data-en-label="Period" data-en="2023.09–">2023.09–</td><td data-label="기관" data-en-label="Organisation" data-en="<b>Pusan National University</b><span class='en'>Graduate School of International Studies</span>"><b>부산대학교 국제전문대학원</b></td><td data-label="직위 · 업무" data-en-label="Role" data-en="Adjunct Professor — MICE industry and international conference planning">겸임교수 — 마이스 산업·국제회의 기획<span class="en">Adjunct Professor, Graduate School of International Studies</span></td></tr>
+          <tr><td class="y" data-label="기간" data-en-label="Period" data-en="2023.09–">2023.09–</td><td data-label="기관" data-en-label="Organisation" data-en="<b><a class='link' href='https://ihis.pusan.ac.kr/profl/gsis/360/list.do' target='_blank' rel='noopener'>Pusan National University</a></b><span class='en'>Graduate School of International Studies</span>"><b><a class="link" href="https://ihis.pusan.ac.kr/profl/gsis/360/list.do" target="_blank" rel="noopener">부산대학교 국제전문대학원</a></b><span class="en">Pusan National University, Graduate School of International Studies</span></td><td data-label="직위 · 업무" data-en-label="Role" data-en="Adjunct Professor — Exhibition &amp; Convention Planning and Operation; International Exhibition Branding">겸임교수 — 전시컨벤션기획과운영 · 국제전시브랜딩<span class="en">Adjunct Professor, Graduate School of International Studies</span></td></tr>
           <tr><td class="y" data-label="기간" data-en-label="Period" data-en="2026.02–">2026.02–</td><td data-label="기관" data-en-label="Organisation" data-en="<b>Youngsan University</b><span class='en'>Dept. of Tourism &amp; Convention</span>"><b>영산대학교 관광컨벤션학과</b></td><td data-label="직위 · 업무" data-en-label="Role" data-en="Adjunct Professor — courses taught in English">겸임교수 — 영어 강의<span class="en">Adjunct Professor, Dept. of Tourism &amp; Convention (courses in English)</span></td></tr>
         </tbody>
       </table>
     </div>
+
+    <p class="note" data-en="▸ Faculty listing: <a class='link' href='https://ihis.pusan.ac.kr/profl/gsis/360/list.do' target='_blank' rel='noopener'>Pusan National University GSIS faculty directory →</a> (adjunct professor Nam Jihye; courses: Exhibition and Convention Planning and Operation, International Exhibition Branding)">▸ 교수진 확인: <a class="link" href="https://ihis.pusan.ac.kr/profl/gsis/360/list.do" target="_blank" rel="noopener">부산대학교 국제전문대학원 교수진 소개 →</a> (겸임교수 남지혜 · 담당과목 전시컨벤션기획과운영·국제전시브랜딩)</p>
 
     <h3 style="font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:36px 0 12px" data-en="Lecture &amp; advisory topics">강연·자문 주제 · Lecture &amp; advisory topics</h3>
     <div class="tablewrap">
@@ -974,14 +1030,15 @@ html[data-lang="en"] .lx-who-en{display:none}
       <span class="en">Only verifiable mentions are listed. Most are event and company news; in-depth interviews are the next thing to build.</span>
     </p>
     <ul class="press">
+      <li><span class="d">2026.08.25</span><span class="m" data-en="LeDesk<span>“A bridge for Korea–Japan business” — LINSK hosts the 2026 Korea–Japan Youth and Business Forum</span>">르데스크<span>「'한·일 비즈니스 가교'…린스크, '2026 한·일 청년·기업 포럼' 개최」</span></span><a class="go" href="https://www.ledesk.co.kr/view.php?uid=16428" data-en="Article →">기사 →</a></li>
+      <li><span class="d">2025.04.10</span><span class="m" data-en="Kookje Shinmun<span>Contribution: “A Taiwanese student who built her dream in Busan — J’s story”, on the barriers international students face in settling and finding work</span>">국제신문<span>기고 「부산에서 꿈을 이룬 대만 유학생, J양의 이야기」 — 유학생 정착·취업의 장벽</span></span><a class="go" href="https://v.daum.net/v/KT0s29kPWm" target="_blank" rel="noopener" data-en="Contribution →">기고 →</a></li>
+      <li><span class="d">2025.03</span><span class="m" data-en="Korea NGO Newspaper<span>“The LINSK international student–startup meetup festa closes successfully”</span>">한국NGO신문<span>「'LINSK 외국인 유학생-스타트업 밋업 페스타' 성료」</span></span><a class="go" href="https://linsk.co.kr/News" data-en="News →">소식 →</a></li>
+      <li><span class="d">2024.09.30</span><span class="m" data-en="Kookje Shinmun<span>“Namoo Convention hosts the LINSK Meetup Festa to help international students settle” — forum and round table</span>">국제신문<span>「나무컨벤션, 외국인 유학생 정착 돕는 'LINSK 밋업 페스타' 개최」 — 포럼·간담회</span></span><a class="go" href="https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&amp;key=20240930.99099008642" target="_blank" rel="noopener" data-en="Article →">기사 →</a></li>
       <li><span class="d">2024.09.01</span><span class="m" data-en="iNews24<span>A meetup festa hosted by Namoo Convention — opening and presenting as its CEO</span>">아이뉴스24<span>나무컨벤션이 주최한 밋업 페스타 — 대표로 개회·주제발표</span></span><a class="go" href="https://www.inews24.com/view/1758642" data-en="Article →">기사 →</a></li>
       <li><span class="d">2023.09.02</span><span class="m" data-en="Ezy Economy<span>Participant comment on a MICE training course</span>">이지경제<span>MICE 교육과정 참가자 코멘트</span></span><a class="go" href="https://www.ezyeconomy.com/news/articleView.html?idxno=125601" data-en="Article →">기사 →</a></li>
       <li><span class="d">2013.11.08</span><span class="m" data-en="Maeil Business Newspaper<span>New company registration notice</span>">매일경제<span>신설법인 공시</span></span><a class="go" href="https://www.mk.co.kr/news/business/5783594" data-en="Article →">기사 →</a></li>
-      <li><span class="d">2026.08.25</span><span class="m" data-en="LeDesk<span>“A bridge for Korea–Japan business” — LINSK hosts the 2026 Korea–Japan Youth and Business Forum</span>">르데스크<span>「'한·일 비즈니스 가교'…린스크, '2026 한·일 청년·기업 포럼' 개최」</span></span><a class="go" href="https://www.ledesk.co.kr/view.php?uid=16428" data-en="Article →">기사 →</a></li>
-      <li><span class="d">2025.04</span><span class="m" data-en="Kookje Shinmun<span>“A Taiwanese student who built her dream in Busan” — J's story</span>">국제신문<span>「부산에서 꿈을 이룬 대만 유학생, J양의 이야기」</span></span><a class="go" href="https://linsk.co.kr/News" data-en="News →">소식 →</a></li>
-      <li><span class="d">2025.03</span><span class="m" data-en="Korea NGO Newspaper<span>“The LINSK international student–startup meetup festa closes successfully”</span>">한국NGO신문<span>「'LINSK 외국인 유학생-스타트업 밋업 페스타' 성료」</span></span><a class="go" href="https://linsk.co.kr/News" data-en="News →">소식 →</a></li>
     </ul>
-    <p class="note" data-en="▸ The Kookje Shinmun and Korea NGO Newspaper items are dated from the LINSK news posting; the original article date and link are still being confirmed.">▸ 국제신문·한국NGO신문 두 건은 린스크 소식 게시일 기준이며, 기사 원문 날짜와 링크는 확인 중입니다.</p>
+    <p class="note" data-en="▸ The Korea NGO Newspaper item is dated from the LINSK news posting; the original article date and link are still being confirmed. The Kookje Shinmun contribution of 10 April 2025 is dated from the published column.">▸ 한국NGO신문 한 건은 린스크 소식 게시일 기준이며, 기사 원문 날짜와 링크는 확인 중입니다. 국제신문 기고는 게시된 날짜(2025.04.10)를 그대로 적었습니다.</p>
   </div>
 </section>
 
