@@ -358,7 +358,7 @@ footer .fbox{border-top:1px solid var(--line);padding-top:14px;display:flex;just
       </div>
       <div class="tfoot">
         <span>⭐ 관심 · 제외 표시는 이 브라우저(localStorage)에만 저장됩니다.</span>
-        <span>출처: 아이건설넷 맞춤입찰정보 메일 (2026-11-23 ~ 12-05 수신분)</span>
+        <span>출처: 아이건설넷 맞춤입찰정보 메일 (2026-11-23 ~ 12-06 수신분)</span>
       </div>
     </div>
 
@@ -648,7 +648,7 @@ footer .fbox{border-top:1px solid var(--line);padding-top:14px;display:flex;just
 <footer>
   <div class="fbox">
     <div>혜도건설 입찰·사정율 분석 &middot; 내부 실무용 &middot; 개인 메모는 브라우저에만 저장<br>
-    공고 원문은 아이건설넷 맞춤입찰정보 메일(2026-11-23 ~ 12-05)에서 추출했습니다. 금액·세부조건은 나라장터 공고문을 확인하십시오.</div>
+    공고 원문은 아이건설넷 맞춤입찰정보 메일(2026-11-23 ~ 12-06)에서 추출했습니다. 금액·세부조건은 나라장터 공고문을 확인하십시오.</div>
   </div>
 </footer>
 
@@ -820,6 +820,7 @@ var NOTICES = [
   {n:'정비기반시설 설치공사 용역업체 선정 입찰 공고',t:'전기/포장/토공/조경식재/조경시설물/상.하수도/보링.그라우팅.파일',c:'소방',r:'전국',a:'세경아파트 재건축정비사업조합',cl:'2026-12-17 14:00',bd:'2026-12-17 15:00',tg:'취소',m:'11/28'},
   {n:'[경남] 승강기 와이어로프 및 쉬브 교체업체 선정',t:'조경식재/승강기',c:'조경식재',r:'전국',a:'더 퀸즈 웰가 (입대의)',cl:'2026-12-17 17:00',bd:'2026-12-17 17:00',tg:'',m:'12/05'},
   {n:'[서울] 조경유지관리업체 선정 입찰공고',t:'조경식재/조경시설물/산림사업(기타)',c:'조경식재',r:'전국',a:'상도파크자이 아파트',cl:'2026-12-17 17:00',bd:'2026-12-17 17:00',tg:'',m:'12/03'},
+  {n:'[인천] 단지내 조경시설물 보수공사 사업자 선정',t:'도장/습식.방수/조경식재/조경시설물/기타공사',c:'조경식재',r:'전국',a:'청라29블럭 호반베르디움 (입대의)',cl:'2026-12-17 17:00',bd:'2026-12-17 17:00',tg:'',m:'12/06'},
   {n:'[경남] 조경유지관리업 사업자 선정 입찰공고',t:'조경식재/조경시설물/산림사업(기타)',c:'조경식재',r:'전국',a:'거제 센트럴 푸르지오',cl:'2026-12-18 10:00',bd:'2026-12-18 10:00',tg:'',m:'12/05'},
   {n:'[1-20261123-1] 중앙학술정보관 3,4층 리노베이션(건축,기계설비)',t:'건축/토건',c:'건축',r:'전국',a:'성균관대학교',cl:'2026-12-18 13:00',bd:'2026-12-18 13:00',tg:'',m:'11/24'},
   {n:'[경기] 교목 전지 작업 업체 선정',t:'조경식재',c:'조경식재',r:'전국',a:'경남아너스빌',cl:'2026-12-18 14:00',bd:'2026-12-18 14:00',tg:'',m:'12/03'},
@@ -1027,7 +1028,7 @@ function kpis(){
   var busan = open.filter(function(o){ return o.r.indexOf('부산')>=0; }).length;
   var st = NOTICES.filter(function(o){ return star.has(o.id); }).length;
   var html = ''
-   + '<div class="kpi navy"><span class="stripe"></span><div class="lb">맞춤 공고</div><div class="val">'+NOTICES.length+'<span style="font-size:12px;color:var(--faint)">건</span></div><div class="sub">11/23~12/05 수신분</div></div>'
+   + '<div class="kpi navy"><span class="stripe"></span><div class="lb">맞춤 공고</div><div class="val">'+NOTICES.length+'<span style="font-size:12px;color:var(--faint)">건</span></div><div class="sub">11/23~12/06 수신분</div></div>'
    + '<div class="kpi red"><span class="stripe"></span><div class="lb">마감 7일 이내</div><div class="val">'+d7+'<span style="font-size:12px;color:var(--faint)">건</span></div><div class="sub">오늘 기준 D-7</div></div>'
    + '<div class="kpi"><span class="stripe"></span><div class="lb">부산 지역 공고</div><div class="val">'+busan+'<span style="font-size:12px;color:var(--faint)">건</span></div><div class="sub">부산 포함 지역제한</div></div>'
    + '<div class="kpi amber"><span class="stripe"></span><div class="lb">관심 공고</div><div class="val">'+st+'<span style="font-size:12px;color:var(--faint)">건</span></div><div class="sub">내가 표시한 공고</div></div>'
