@@ -52,7 +52,8 @@ table{border-collapse:collapse;width:100%}
 .nav a{position:relative;padding:4px 0;color:var(--ink-2);white-space:nowrap}
 .nav a::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;background:var(--pink);transform:scaleX(0);transition:transform .25s}
 .nav a:hover::after{transform:scaleX(1)}
-.lang{display:flex;align-items:center;gap:2px;border:1px solid var(--line);border-radius:999px;padding:3px;background:var(--paper-2)}
+.lang{display:flex;flex:0 0 auto;align-items:center;gap:2px;border:1px solid var(--line);border-radius:999px;padding:3px;background:var(--paper-2)}
+.lang button{white-space:nowrap}
 .lang button{font-size:11px;font-weight:800;letter-spacing:.03em;padding:5px 9px;border-radius:999px;color:var(--muted);transition:.2s}
 .lang button[aria-pressed="true"]{background:var(--ink);color:#fff}
 .hd .btn{margin-left:6px}
