@@ -1228,6 +1228,7 @@ function renderCalendar(){
   start=new Date(start.getFullYear(),start.getMonth(),1);
   var today=new Date(); today.setHours(0,0,0,0);
   var html="";
+  var pastTip=current==="ko"?"지난 날짜":current==="ja"?"過去の日付":current==="zh"?"已过日期":"Past date";
   for(var m=0;m<3;m++){
     var first=new Date(start.getFullYear(),start.getMonth()+m,1);
     var days=new Date(first.getFullYear(),first.getMonth()+1,0).getDate();
@@ -1242,7 +1243,7 @@ function renderCalendar(){
     for(var day=1;day<=days;day++){
       var cur=new Date(first.getFullYear(),first.getMonth(),day);
       var cls=cur<today?"past":"free";
-      html+='<b class="'+cls+'" title="'+(cur<today?MSG[current].saved:"")+'">'+day+'</b>';
+      html+='<b class="'+cls+'" title="'+(cur<today?pastTip:"")+'">'+day+'</b>';
     }
     html+='</div></div>';
   }
