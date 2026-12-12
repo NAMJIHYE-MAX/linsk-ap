@@ -739,6 +739,21 @@ a.go{display:inline-flex;align-items:center;justify-content:center}
 .gd.feat h3{font-size:21px}
 .gd.feat p{font-size:12.8px}
 
+/* ---------- field notes (on-site photos & video) ---------- */
+.field{margin-top:34px;border-top:1px solid var(--line);padding-top:24px}
+.field-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;margin-bottom:14px}
+.field-h{font-size:17px;font-weight:800;letter-spacing:-.02em;color:var(--ink)}
+.field-sub{font-size:12px;color:var(--ink-2);line-height:1.5}
+.field-video{margin:0;border-radius:var(--r);overflow:hidden;background:#0B1220;border:1px solid var(--line)}
+.field-video video{display:block;width:100%;aspect-ratio:16/9;height:auto;background:#0B1220}
+.field-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:10px}
+.field-item{margin:0;position:relative;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:var(--mist)}
+.field-item img{display:block;width:100%;height:100%;aspect-ratio:4/3;object-fit:cover}
+.field-item figcaption{position:absolute;left:0;right:0;bottom:0;padding:20px 10px 8px;font-size:10.5px;line-height:1.45;font-weight:600;color:#fff;
+  background:linear-gradient(to top,rgba(6,12,24,.86),rgba(6,12,24,0))}
+.field-note{margin-top:12px;font-size:11.5px;color:var(--ink-3);line-height:1.6}
+@media(min-width:760px){.field-grid{grid-template-columns:repeat(4,1fr)}}
+
 /* ==========================================================================
    company & partners
    ========================================================================== */
@@ -1114,6 +1129,39 @@ a.go{display:inline-flex;align-items:center;justify-content:center}
           </div>
         </article>
 
+      </div>
+
+      <div class="field rv" id="field">
+        <div class="field-head">
+          <span class="field-h"><span class="ko">현장 기록</span><span class="en">From the field</span></span>
+          <span class="field-sub"><span class="ko">직접 운영한 캠프·투어·행사의 현장입니다.</span><span class="en">Camps, tours and events we ran ourselves.</span></span>
+        </div>
+        <figure class="field-video">
+          <video controls muted playsinline preload="metadata" poster="assets/tour/kcareer-seminar-2025-20s-poster.jpg" width="1280" height="720">
+            <source src="assets/tour/kcareer-seminar-2025-20s.mp4" type="video/mp4">
+            <span class="ko">브라우저가 영상을 재생하지 못합니다. 영상은 경주 K-Career 취업캠프 세미나장 전경(0:20)입니다.</span>
+            <span class="en">Your browser cannot play this video. It shows the K-Career camp seminar room in Gyeongju (0:20).</span>
+          </video>
+        </figure>
+        <div class="field-grid">
+          <figure class="field-item">
+            <img src="assets/tour/tour-01-meetup-2024.jpg" alt="LINSK 외국인 유학생–스타트업 밋업 페스타 행사장 전경" loading="lazy" width="1600" height="1200">
+            <figcaption><span class="ko">2024.09.11 유학생–스타트업 밋업 페스타 · 부산</span><span class="en">11 Sep 2024 · Student–startup meet-up festa, Busan</span></figcaption>
+          </figure>
+          <figure class="field-item">
+            <img src="assets/tour/tour-07-kcareer-group-2025.jpg" alt="K-Career 취업캠프 참가 유학생 단체사진" loading="lazy" width="1600" height="900">
+            <figcaption><span class="ko">2025.12.23 연합대학 공동 K-Career 취업캠프 · 경주</span><span class="en">23 Dec 2025 · Joint K-Career camp, Gyeongju</span></figcaption>
+          </figure>
+          <figure class="field-item">
+            <img src="assets/tour/tour-08-gyeongju-bus-2025.jpg" alt="경주 현장 투어로 이동하는 관광버스 탑승 모습" loading="lazy" width="1600" height="900">
+            <figcaption><span class="ko">2025.12.23 경주 현장 투어 이동</span><span class="en">23 Dec 2025 · Coach transfer to Gyeongju</span></figcaption>
+          </figure>
+          <figure class="field-item">
+            <img src="assets/tour/tour-11-gyeongju-hanbok-2025.jpg" alt="한복을 입은 유학생들이 대릉원에서 찍은 단체사진" loading="lazy" width="1600" height="1067">
+            <figcaption><span class="ko">2025.12.23 경주 한복 체험 · 대릉원</span><span class="en">23 Dec 2025 · Hanbok experience, Daereungwon</span></figcaption>
+          </figure>
+        </div>
+        <p class="field-note"><span class="ko">※ 사진 속 참가자 얼굴은 모자이크 처리했습니다. 영상은 2025-12-23 경주 K-Career 취업캠프 세미나장 와이드 촬영본(0:20)입니다.</span><span class="en">※ Faces in the photos are blurred. The clip is a 20-second wide shot of the K-Career camp seminar room, 23 December 2025.</span></p>
       </div>
     </div>
   </section>
