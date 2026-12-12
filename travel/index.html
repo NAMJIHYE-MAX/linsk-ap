@@ -374,6 +374,25 @@ body.is-wide #frame{overflow:hidden}
 }
 .cta-mail::before{content:"";width:14px;height:1px;background:rgba(99,220,255,.6)}
 
+/* ---------- newsletter ---------- */
+.news{background:var(--navy-2);color:#fff;border-top:1px solid rgba(255,255,255,.10);position:relative;overflow:hidden}
+.news::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(520px 260px at 88% 10%,rgba(0,174,239,.20),transparent 64%);
+}
+.news .wrap{position:relative;z-index:2}
+.wrap.news-in{padding-top:34px;padding-bottom:34px;display:grid;gap:16px}
+.news-h{font-size:19px;line-height:1.42;letter-spacing:-.03em;font-weight:800;margin-top:9px}
+.news-p{margin-top:8px;font-size:12.5px;line-height:1.72;color:#B9C7DA;max-width:52ch}
+.news-acts{display:flex;flex-direction:column;gap:9px;align-items:flex-start}
+.news-acts .btn{min-width:176px}
+.news-link{font-family:var(--fm);font-size:11px;color:#BFF1FF;letter-spacing:-.01em;text-decoration:underline;text-underline-offset:2px}
+@container site (min-width:560px){
+  .wrap.news-in{grid-template-columns:1fr auto;align-items:center;gap:24px;padding-top:40px;padding-bottom:40px}
+  .news-h{font-size:23px}
+  .news-acts{align-items:flex-end}
+}
+
 /* ---------- footer ---------- */
 .ft{background:#0B1220;color:#8FA1B6;padding:32px 0 26px;font-size:11.5px;line-height:1.75}
 .ft .brand{margin-bottom:12px}
@@ -1436,6 +1455,27 @@ html.js .rv.in{opacity:1;transform:none;transition:opacity .65s ease,transform .
       </div>
       <div class="acts">
         <button type="button" class="btn pink" data-inq=""><span class="ko">맞춤 견적 문의</span><span class="en">Request a quote</span></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== NEWSLETTER ==================== -->
+  <section class="news" id="newsletter">
+    <div class="wrap news-in">
+      <div class="news-copy">
+        <span class="eyebrow">Newsletter — Busan Global</span>
+        <h2 class="news-h">
+          <span class="ko">영문 매거진 《Busan Global》을 구독하세요</span>
+          <span class="en">Subscribe to 《Busan Global》, our English magazine</span>
+        </h2>
+        <p class="news-p">
+          <span class="ko">부산에 사는 외국인 유학생 인터뷰와 정착 정보, 여행·문화 이야기를 영어로 보내 드립니다. Substack에서 무료로 구독합니다.</span>
+          <span class="en">Interviews with international students in Busan, settlement guides and travel stories — in English, free on Substack.</span>
+        </p>
+      </div>
+      <div class="news-acts">
+        <a class="btn pink" href="https://busanglobal.substack.com/subscribe" target="_blank" rel="noopener"><span class="ko">뉴스레터 구독</span><span class="en">Subscribe free</span><span class="ar">→</span></a>
+        <a class="news-link" href="https://busanglobal.substack.com" target="_blank" rel="noopener">busanglobal.substack.com</a>
       </div>
     </div>
   </section>
