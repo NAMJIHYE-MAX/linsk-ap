@@ -696,7 +696,14 @@ h1.mast em{font-style:normal;color:var(--pink)}
 .news .alt{margin-top:14px;font-size:11.5px;color:rgba(255,255,255,.72);text-align:center}
 .news .alt a{color:rgba(255,255,255,.92);border-bottom:1px solid rgba(255,255,255,.55);padding-bottom:1px}
 .news .alt a:hover{color:var(--pink);border-bottom-color:var(--pink)}
-@media(max-width:860px){.news-grid{grid-template-columns:1fr;gap:30px}}
+.news .en-tag{display:inline-flex;align-items:center;gap:6px;margin-top:16px;padding:4px 9px;border-radius:2px;background:rgba(0,174,239,.14);border:1px solid rgba(0,174,239,.5);font-size:9.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--sky)}
+.news .news-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px;list-style:none;padding:0}
+.news .news-list li{font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.8);border:1px solid rgba(255,255,255,.24);border-radius:2px;padding:5px 10px}
+.news .news-list li::before{content:"\2022";color:var(--pink);margin-right:6px}
+.news .sub-embed{margin-top:16px;background:#fff;border-radius:2px;overflow:hidden;line-height:0}
+.news .sub-embed iframe{display:block;width:100%;height:320px;border:0;background:#fff}
+.news .sub-note{margin-top:10px;font-size:10.5px;line-height:1.7;color:rgba(255,255,255,.5);text-align:center}
+@media(max-width:860px){.news-grid{grid-template-columns:1fr;gap:30px}.news .sub-embed iframe{height:300px}}
 
 /* ================= linsk vision ================= */
 .vision{background:var(--cream-2);border-top:1px solid var(--line-2);padding:32px 0 34px}
@@ -2045,19 +2052,30 @@ h1.mast em{font-style:normal;color:var(--pink)}
 <section class="news" id="newsletter" aria-labelledby="news-title">
   <div class="wrap news-grid">
     <div>
-      <p class="sec-kicker" data-ko="뉴스레터 · Substack 《Busan Global》" data-en="Newsletter · Substack Busan Global">뉴스레터 · Substack 《Busan Global》</p>
-      <h2 id="news-title" data-ko="웹진에서 읽고, <em>뉴스레터</em>로 받는다" data-en="Read it here. Get it in your <em>inbox</em>.">웹진에서 읽고, <em>뉴스레터</em>로 받는다</h2>
-      <p data-ko="이 웹진의 모든 인터뷰와 리서치는 Substack 《Busan Global》 뉴스레터로도 동시 발행됩니다. 새 호가 나오면 메일로 가장 먼저 받아보세요. 한국어와 영어로 함께 씁니다." data-en="Every interview and research piece on this web magazine is also published in the Substack newsletter 《Busan Global》. Get each new issue first by email — written in Korean and English.">이 웹진의 모든 인터뷰와 리서치는 Substack 《Busan Global》 뉴스레터로도 동시 발행됩니다. 새 호가 나오면 메일로 가장 먼저 받아보세요. 한국어와 영어로 함께 씁니다.</p>
+      <p class="sec-kicker">Newsletter · Substack · Busan Global</p>
+      <h2 id="news-title">Busan Global — <em>written in English</em>, delivered by email</h2>
+      <p>Busan Global is the English-language newsletter of this magazine. It carries the interviews published here, notes from the work of planning international conferences and student programmes in Busan, and short guides to studying, working and living in Korea — all of it in English.</p>
+      <p>Subscribe once and each new issue arrives by email. It is free, needs no account, and you can leave whenever you want. Every issue is written in English only; there is no Korean edition.</p>
+      <ul class="news-list">
+        <li>Interviews</li>
+        <li>Research notes</li>
+        <li>Busan guides</li>
+      </ul>
+      <span class="en-tag">English only · 100% English</span>
     </div>
     <div class="sub-box">
-      <span class="lb" data-ko="무료 구독" data-en="Free subscription">무료 구독</span>
-      <strong data-ko="Busan Global — 부산에 사는 세계" data-en="Busan Global — The World Living in Busan">Busan Global — 부산에 사는 세계</strong>
-      <small data-ko="busanglobal.substack.com" data-en="busanglobal.substack.com">busanglobal.substack.com</small>
+      <span class="lb">Free subscription</span>
+      <strong>Busan Global</strong>
+      <small>Busan, people and work — in English. By Jihye Nam, Ph.D.</small>
+      <div class="sub-embed">
+        <iframe src="https://busanglobal.substack.com/embed" width="100%" height="320" style="border:0;background:#fff" frameborder="0" scrolling="no" title="Subscribe to Busan Global — the English newsletter (Substack)" loading="lazy"></iframe>
+      </div>
       <a class="btn btn-pink" href="https://busanglobal.substack.com/subscribe" target="_blank" rel="noopener">
-        <span data-ko="뉴스레터 바로 받아보기 (Substack)" data-en="Subscribe to the newsletter (Substack)">뉴스레터 바로 받아보기 (Substack)</span>
+        Subscribe on Substack
         <span aria-hidden="true">→</span>
       </a>
-      <p class="alt"><a href="https://busanglobal.substack.com/p/busan-story-kitty-from-hong-kong" target="_blank" rel="noopener" data-ko="Vol.01 키티 인터뷰 먼저 읽기" data-en="Start with the Kitty interview">Vol.01 키티 인터뷰 먼저 읽기</a></p>
+      <p class="alt"><a href="https://busanglobal.substack.com/archive" target="_blank" rel="noopener">Read recent issues first</a></p>
+      <p class="sub-note">If the box above does not load, the button opens the same subscription page on Substack.</p>
     </div>
   </div>
 </section>
