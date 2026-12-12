@@ -1,0 +1,2400 @@
+<!doctype html>
+<html lang="ko" data-lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0F172A">
+<meta name="description" content="(주)린스크 LINSK Travel — 부산 인바운드 프라이빗·소그룹 투어, K-뷰티·웰니스, 로컬 아트, 요트·야경 크루즈, 여행책 출간, 대학·기업 연수. 해외는 호주·지중해 크루즈·나트랑. 국내외여행업 제2026-000007호. Busan private tours, K-beauty and inbound travel by LINSK Co., Ltd.">
+<meta name="robots" content="index,follow,noai,noimageai">
+<link rel="canonical" href="https://books.linsk.co.kr/travel/">
+<link rel="alternate" hreflang="ko" href="https://books.linsk.co.kr/travel/">
+<link rel="alternate" hreflang="en" href="https://books.linsk.co.kr/travel/?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://books.linsk.co.kr/travel/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/ip-protect.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LINSK Travel">
+<meta property="og:title" content="LINSK Travel — Busan private tours &amp; inbound">
+<meta property="og:description" content="Private and small-group tours in Busan — K-beauty &amp; wellness, local art, yacht and night cruise, your own travel book, university and corporate programs. Outbound: Australia, Mediterranean cruise, Nha Trang.">
+<meta property="og:url" content="https://books.linsk.co.kr/travel/">
+<meta property="og:image" content="https://books.linsk.co.kr/travel/assets/busan-yacht.jpg">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<title>LINSK Travel — 부산 프라이빗 투어 · 인바운드 | Busan Private Tours</title>
+<script>
+/* first paint language: ?lang=en|ko wins, then the saved choice, then the browser language */
+(function(){
+  var want = 'ko';
+  try {
+    var v = (new URLSearchParams(location.search).get('lang') || '').toLowerCase();
+    if (v.indexOf('en') === 0) want = 'en';
+    else if (v.indexOf('ko') === 0) want = 'ko';
+    else {
+      var s = null;
+      try { s = sessionStorage.getItem('linsk_travel_lang'); } catch(e){}
+      if (s === 'ko' || s === 'en') want = s;
+      else want = ((navigator.language || navigator.userLanguage || 'en').toLowerCase().indexOf('ko') === 0) ? 'ko' : 'en';
+    }
+  } catch(e){}
+  window.__ltLang = want;
+  document.documentElement.setAttribute('data-lang', want);
+  document.documentElement.setAttribute('lang', want);
+})();
+</script>
+<style>
+/* ==========================================================================
+   LINSK Travel — inbound private tour site (live: books.linsk.co.kr/travel/)
+   navy #0F172A / #1E293B · sky #00AEEF · pink #FF1E8A · no brown
+   ========================================================================== */
+:root{
+  --navy:#0F172A;
+  --navy-2:#1E293B;
+  --navy-3:#2A3A52;
+  --ink:#0F172A;
+  --ink-2:#55647A;
+  --ink-3:#8593A6;
+  --line:#E2E8F0;
+  --line-2:#CBD6E4;
+  --mist:#F5F8FC;
+  --white:#fff;
+  --sky:#00AEEF;
+  --sky-l:#63DCFF;
+  --sky-soft:#E7F7FE;
+  --pink:#FF1E8A;
+  --pink-soft:#FFEAF3;
+  --f:"Pretendard","Pretendard Variable",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Helvetica Neue",Arial,system-ui,"Noto Sans KR",sans-serif;
+  --fd:"Barlow Condensed","Pretendard",-apple-system,system-ui,sans-serif;
+  --fm:"JetBrains Mono","SFMono-Regular",ui-monospace,monospace;
+  --r:18px;
+  --sh:0 26px 60px -34px rgba(15,23,42,.28);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{
+  margin:0;background:var(--white);color:var(--ink);
+  font-family:var(--f);font-size:15px;line-height:1.72;
+  word-break:keep-all;overflow-wrap:break-word;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+  padding-bottom:calc(76px + env(safe-area-inset-bottom));
+}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4,p,ul,ol,figure,blockquote{margin:0;padding:0}
+ul,ol{list-style:none}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+::selection{background:rgba(255,30,138,.22)}
+:focus-visible{outline:2px solid var(--sky);outline-offset:3px;border-radius:4px}
+
+/* language swap — hidden side keeps its natural display */
+html[data-lang="ko"] .en{display:none!important}
+html[data-lang="en"] .ko{display:none!important}
+
+/* ---------- frame / site ---------- */
+#frame{width:100%}
+body.is-wide{overflow-x:hidden}
+body.is-wide #frame{overflow:hidden}
+#site{container-type:inline-size;container-name:site;position:relative;overflow-x:clip;background:var(--white)}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 18px}
+
+/* ---------- shared type ---------- */
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-family:var(--fd);font-weight:600;font-size:11.5px;letter-spacing:.2em;
+  text-transform:uppercase;color:var(--sky);line-height:1;
+}
+.eyebrow::before{content:"";width:18px;height:1px;background:currentColor;opacity:.7}
+.sec-h{font-size:25px;line-height:1.34;letter-spacing:-.035em;font-weight:800;margin-top:12px}
+.sec-h .hl{background:linear-gradient(transparent 62%,rgba(255,30,138,.35) 62%)}
+.sec-p{font-size:14px;color:var(--ink-2);margin-top:10px;max-width:56ch}
+.on-dark .sec-p{color:#B9C7DA}
+
+/* ---------- header ---------- */
+.hero{position:relative;background:var(--navy);color:#fff;overflow:hidden}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(0,174,239,.30),transparent 62%),
+    radial-gradient(620px 380px at 6% 108%,rgba(255,30,138,.18),transparent 64%);
+  pointer-events:none;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+  background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
+  background-size:56px 56px;
+  -webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,.7),transparent 78%);
+  mask-image:linear-gradient(180deg,rgba(0,0,0,.7),transparent 78%);
+}
+.hdr{position:absolute;top:0;left:0;right:0;z-index:20}
+.hdr-in{display:flex;align-items:center;gap:14px;height:62px}
+.brand{display:flex;align-items:center;gap:9px;flex:none}
+.brand .mk{width:26px;height:26px;flex:none}
+.brand .bm{display:flex;flex-direction:column;line-height:1}
+.brand b{font-size:15.5px;font-weight:800;letter-spacing:.01em;color:#fff}
+.brand i{
+  font-family:var(--fd);font-style:normal;font-weight:600;font-size:9.5px;
+  letter-spacing:.36em;color:var(--sky-l);margin-top:4px;
+}
+.nav{display:none;gap:22px;margin-left:auto;align-items:center}
+.nav a{font-size:13px;font-weight:600;color:#C3D0E0;letter-spacing:-.01em;padding:4px 0;border-bottom:1px solid transparent}
+.nav a:hover{border-bottom-color:rgba(99,220,255,.6);color:#fff}
+.lang{display:inline-flex;align-items:center;border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:2px;margin-left:auto;flex:none;background:rgba(255,255,255,.04)}
+.hdr .lang{margin-left:0}
+.lang button{
+  font-family:var(--fd);font-size:11.5px;font-weight:600;letter-spacing:.14em;
+  padding:5px 10px;border-radius:999px;color:#A9BAD0;line-height:1;transition:.18s;
+}
+.lang button[aria-pressed="true"]{background:#fff;color:var(--navy)}
+.wrap.hero-in{position:relative;z-index:2;padding-top:86px}
+
+/* ---------- hero copy ---------- */
+.hero-copy{max-width:620px}
+.hero-h1{
+  margin-top:16px;font-size:33px;line-height:1.24;letter-spacing:-.045em;font-weight:800;
+}
+.hero-h1 em{
+  font-style:normal;
+  text-decoration:underline;
+  text-decoration-color:var(--pink);
+  text-decoration-thickness:.1em;
+  text-underline-offset:.08em;
+  -webkit-text-decoration-skip-ink:none;text-decoration-skip-ink:none;
+}
+.hero-sub{margin-top:16px;font-size:14px;line-height:1.75;color:#C2CFDF;max-width:48ch}
+.hero-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:18px}
+.tag{
+  display:inline-flex;align-items:center;gap:6px;height:27px;padding:0 10px;
+  border-radius:6px;font-size:11px;font-weight:600;letter-spacing:-.01em;
+  background:rgba(255,255,255,.08);color:#DDE7F2;border:1px solid rgba(255,255,255,.14);
+}
+.tag b{font-family:var(--fd);font-weight:600;letter-spacing:.1em;font-size:10.5px}
+.tag.lictag{background:rgba(99,220,255,.06);border-color:rgba(99,220,255,.42);color:#BFF1FF}
+.tag.lictag::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--sky-l);box-shadow:0 0 0 3px rgba(99,220,255,.18)}
+.tag.pink{background:rgba(255,30,138,.16);border-color:rgba(255,30,138,.46);color:#FFD5E8}
+.hero-cta{display:flex;flex-direction:column;gap:9px;margin-top:24px}
+
+/* ---------- buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:7px;
+  height:48px;padding:0 20px;border-radius:10px;
+  font-size:14px;font-weight:700;letter-spacing:-.015em;
+  transition:transform .16s ease,box-shadow .16s ease,background .16s ease;
+}
+.btn:active{transform:translateY(1px)}
+.btn.pink{background:var(--pink);color:#fff;box-shadow:0 14px 30px -16px rgba(255,30,138,.9)}
+.btn.pink:hover{background:#F5087C}
+.btn.sky{background:var(--sky);color:#fff;box-shadow:0 14px 30px -16px rgba(0,174,239,.9)}
+.btn.sky:hover{background:#009BDA}
+.btn.ghost{border:1px solid rgba(255,255,255,.30);color:#fff;background:rgba(255,255,255,.04)}
+.btn.ghost:hover{background:rgba(255,255,255,.10)}
+.btn.line{border:1px solid var(--line-2);color:var(--ink);background:#fff}
+.btn.line:hover{border-color:var(--ink-3)}
+.btn.sm{height:38px;padding:0 13px;font-size:12.5px;border-radius:8px}
+.btn .ar{font-family:var(--fd);font-size:15px;line-height:1;margin-top:-1px}
+.btn.full{width:100%}
+
+/* ---------- hero map ---------- */
+.hero-map{
+  position:relative;margin-top:28px;border-radius:20px;overflow:hidden;
+  border:1px solid rgba(255,255,255,.14);
+  background:linear-gradient(158deg,#182742 0%,#0C1524 58%,#0A1220 100%);
+  box-shadow:0 34px 70px -40px rgba(0,0,0,.9);
+}
+.map-inner{position:relative;width:100%;aspect-ratio:6/4.15}
+.map-inner .mapsvg{position:absolute;inset:0;width:100%;height:100%}
+.map-cap{
+  position:absolute;left:13px;top:12px;display:flex;align-items:center;gap:7px;
+  font-family:var(--fd);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;
+  color:#7E93AC;font-weight:600;
+}
+.map-cap i{width:14px;height:1px;background:#7E93AC;display:block;opacity:.7}
+.pin{position:absolute;display:flex;align-items:center;gap:5px;transform:translate(-50%,-50%);white-space:nowrap;z-index:2}
+.pin.left{flex-direction:row-reverse}
+.pin .pl{display:flex;flex-direction:column;line-height:1.12}
+.pin.left .pl{align-items:flex-end;text-align:right}
+.pin i{width:6px;height:6px;border-radius:50%;background:var(--sky-l);box-shadow:0 0 0 3px rgba(99,220,255,.16);flex:none;align-self:center}
+.pin.hot i{background:var(--pink);box-shadow:0 0 0 4px rgba(255,30,138,.20)}
+.pin.hot::after{
+  content:"";position:absolute;left:50%;top:50%;width:7px;height:7px;margin:-3.5px 0 0 -3.5px;
+  border-radius:50%;border:1px solid rgba(255,30,138,.7);animation:pulse 2.6s ease-out infinite;
+}
+@keyframes pulse{0%{transform:scale(1);opacity:.9}70%{transform:scale(3.4);opacity:0}100%{opacity:0}}
+.pin b{font-family:var(--fd);font-weight:600;font-size:9px;letter-spacing:.13em;color:#C9DEEC;text-transform:uppercase}
+.pin em{font-style:normal;font-size:8px;color:#7C93A9;margin-top:2px;letter-spacing:.01em}
+.stamp{position:absolute;right:9px;bottom:8px;width:82px;height:82px;color:rgba(255,30,138,.72);transform:rotate(-9deg);opacity:.92;z-index:2}
+.stamp text{fill:currentColor;font-family:var(--fd);font-weight:600;letter-spacing:.16em}
+.stamp .st1{font-size:13px;letter-spacing:.06em}
+.stamp .st2{font-size:6.4px;letter-spacing:.12em}
+
+/* ---------- hero facts ---------- */
+.hero-facts{
+  position:relative;z-index:2;margin-top:26px;border-top:1px solid rgba(255,255,255,.13);
+  display:grid;grid-template-columns:repeat(3,1fr);
+}
+.hero-facts li{padding:14px 8px 18px 0;border-right:1px solid rgba(255,255,255,.10)}
+.hero-facts li:last-child{border-right:0}
+.hero-facts .k{
+  display:block;font-family:var(--fd);font-size:9px;letter-spacing:.18em;
+  color:#7E93AC;font-weight:600;text-transform:uppercase;
+}
+.hero-facts .v{display:block;margin-top:5px;font-size:11.5px;font-weight:700;color:#E4EDF6;line-height:1.4;letter-spacing:-.01em}
+
+/* ---------- ticker ---------- */
+.ticker{background:var(--navy-2);border-top:1px solid rgba(255,255,255,.08);overflow:hidden;padding:9px 0}
+.ticker-track{display:flex;width:max-content;animation:sl 42s linear infinite}
+.ticker span{
+  font-family:var(--fd);font-size:10.5px;letter-spacing:.22em;color:#8FA6BE;
+  text-transform:uppercase;padding:0 14px;display:inline-flex;align-items:center;gap:14px;white-space:nowrap;
+}
+.ticker span::after{content:"";width:4px;height:4px;border-radius:50%;background:rgba(255,30,138,.8);display:block}
+@keyframes sl{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ---------- section frame ---------- */
+.pad{padding:58px 0}
+.pad-tight{padding:46px 0}
+.sec-head{margin-bottom:26px}
+.sec-note{display:flex;gap:8px;align-items:flex-start;margin-top:14px;font-size:12px;color:var(--ink-2);line-height:1.6}
+.sec-note::before{content:"※";color:var(--sky);font-weight:700;flex:none;line-height:1.5}
+
+/* ---------- tours ---------- */
+#tours{background:var(--mist)}
+.tours{display:grid;gap:14px;margin-top:6px}
+.ticket{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--r);
+  overflow:hidden;display:flex;flex-direction:column;
+  box-shadow:0 18px 40px -34px rgba(15,23,42,.5);
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.ticket:hover{box-shadow:var(--sh)}
+.tk-route{
+  background:var(--navy);color:#9DB4CB;padding:8px 12px;
+  font-family:var(--fd);font-size:8.8px;letter-spacing:.09em;font-weight:600;
+  display:flex;align-items:center;justify-content:space-between;gap:8px;white-space:nowrap;overflow:hidden;
+}
+.tk-route .rt{overflow:hidden;text-overflow:ellipsis}
+.tk-route .pv{color:#FF8CC0;letter-spacing:.2em;flex:none;font-size:9px}
+.tk-body{padding:16px 16px 18px;flex:1}
+.tk-top{display:flex;align-items:center;gap:8px;margin-bottom:11px}
+.tk-no{font-family:var(--fd);font-size:19px;font-weight:600;color:var(--line-2);line-height:1;letter-spacing:.02em}
+.tk-tag{font-size:10.5px;font-weight:700;color:var(--sky);letter-spacing:-.01em;background:var(--sky-soft);padding:3px 7px;border-radius:4px;line-height:1.35}
+.tk-title{font-size:19px;line-height:1.32;letter-spacing:-.035em;font-weight:800}
+.tk-en-name{
+  display:block;font-family:var(--fd);font-size:10.5px;letter-spacing:.14em;color:var(--ink-3);
+  margin-top:5px;text-transform:uppercase;font-weight:600;
+}
+.tk-desc{margin-top:10px;font-size:12.8px;line-height:1.68;color:var(--ink-2)}
+.tk-chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:13px}
+.tk-chips li{
+  font-size:10.5px;font-weight:600;color:#43536B;background:#F1F5F9;
+  border:1px solid #E5EBF3;border-radius:4px;padding:4px 7px;line-height:1.4;
+}
+.tk-stub{
+  position:relative;display:flex;align-items:center;gap:10px;
+  padding:13px 16px 15px;border-top:1px dashed var(--line-2);background:#fff;
+}
+.tk-stub::before,.tk-stub::after{
+  content:"";position:absolute;top:-9px;width:17px;height:17px;border-radius:50%;
+  background:var(--mist);border:1px solid var(--line-2);
+}
+.tk-stub::before{left:-9px}
+.tk-stub::after{right:-9px}
+.tk-price{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.1}
+.tk-price .lbl{font-size:9.5px;color:var(--ink-3);font-weight:600;letter-spacing:.02em}
+.tk-price strong{
+  display:block;margin-top:3px;font-family:var(--fd);font-size:22px;font-weight:600;
+  letter-spacing:.01em;color:var(--ink);white-space:nowrap;
+}
+.tk-price strong .sm{font-family:var(--f);font-size:15px;font-weight:700;color:var(--ink-2);letter-spacing:0;margin-left:3px;vertical-align:baseline}
+.tk-price strong.onreq{font-family:var(--f);font-size:15px;font-weight:800;letter-spacing:-.02em;color:var(--pink);line-height:1.25}
+.tk-acts{display:flex;gap:6px;flex:none}
+.tk-acts .btn.sm{height:36px;padding:0 11px;font-size:12px}
+.tk-acts .btn.line{color:var(--ink)}
+
+/* ---------- private band ---------- */
+#private{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+#private::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(620px 320px at 88% 0%,rgba(0,174,239,.24),transparent 62%),
+             radial-gradient(520px 300px at 0% 100%,rgba(255,30,138,.14),transparent 60%);
+}
+#private .wrap{position:relative;z-index:2}
+.pv-list{margin-top:26px;border-top:1px solid rgba(255,255,255,.14)}
+.pv-item{display:grid;grid-template-columns:34px 1fr;gap:12px;padding:19px 0;border-bottom:1px solid rgba(255,255,255,.11)}
+.pv-no{
+  font-family:var(--fd);font-size:13px;font-weight:600;color:var(--sky-l);letter-spacing:.1em;
+  padding-top:2px;
+}
+.pv-item h3{font-size:15.5px;font-weight:800;letter-spacing:-.02em}
+.pv-item .sub{
+  display:block;font-family:var(--fd);font-size:9.5px;letter-spacing:.18em;color:#7E93AC;
+  font-weight:600;margin-top:4px;text-transform:uppercase;
+}
+.pv-item p{margin-top:8px;font-size:12.8px;line-height:1.7;color:#B9C7DA}
+
+/* ---------- why ---------- */
+.why{border-top:1px solid var(--line)}
+.why-grid{margin-top:24px}
+.why-item{padding:20px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:30px 1fr;gap:12px}
+.why-item:first-child{border-top:0;padding-top:0}
+.why-no{font-family:var(--fd);font-size:14px;font-weight:600;color:var(--sky);letter-spacing:.08em;padding-top:3px}
+.why-item h3{font-size:15px;font-weight:800;letter-spacing:-.02em}
+.why-item p{margin-top:7px;font-size:12.8px;line-height:1.7;color:var(--ink-2)}
+.license{
+  margin-top:24px;border:1px dashed var(--line-2);border-radius:12px;padding:14px 15px;
+  background:repeating-linear-gradient(135deg,#FBFCFE,#FBFCFE 8px,#F5F8FC 8px,#F5F8FC 16px);
+}
+.license .k{font-family:var(--fd);font-size:9.5px;letter-spacing:.22em;color:var(--ink-3);font-weight:600;text-transform:uppercase}
+.license .n{font-family:var(--fm);font-size:12px;font-weight:600;color:var(--ink);margin-top:6px;letter-spacing:-.02em;word-break:break-all}
+.license .d{font-size:10.5px;color:var(--ink-2);margin-top:5px}
+
+/* ---------- process ---------- */
+#process{background:var(--mist)}
+.steps{display:grid;gap:12px;margin-top:24px}
+.step{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;position:relative}
+.step .no{
+  font-family:var(--fd);font-size:11px;font-weight:600;letter-spacing:.16em;color:var(--pink);
+}
+.step h3{margin-top:7px;font-size:14.5px;font-weight:800;letter-spacing:-.02em}
+.step p{margin-top:6px;font-size:12.5px;line-height:1.65;color:var(--ink-2)}
+
+/* ---------- cta band ---------- */
+.cta-band{background:var(--navy-2);color:#fff;position:relative;overflow:hidden}
+.cta-band::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(560px 300px at 78% 20%,rgba(255,30,138,.22),transparent 64%);
+}
+.wrap.cta-in{position:relative;z-index:2;padding-top:46px;padding-bottom:46px}
+.cta-in h2{font-size:23px;line-height:1.4;letter-spacing:-.035em;font-weight:800}
+.cta-in p{margin-top:11px;font-size:13px;color:#C2CFDF;line-height:1.7}
+.cta-in .acts{display:flex;flex-direction:column;gap:9px;margin-top:20px}
+.cta-mail{
+  display:inline-flex;align-items:center;gap:8px;margin-top:14px;
+  font-family:var(--fm);font-size:12px;color:#BFF1FF;letter-spacing:-.01em;
+}
+.cta-mail::before{content:"";width:14px;height:1px;background:rgba(99,220,255,.6)}
+
+/* ---------- footer ---------- */
+.ft{background:#0B1220;color:#8FA1B6;padding:32px 0 26px;font-size:11.5px;line-height:1.75}
+.ft .brand{margin-bottom:12px}
+.ft .tag-line{font-size:11.5px;color:#7F92A8;max-width:34ch}
+.ft-grid{margin-top:22px;display:grid;gap:18px}
+.ft h4{
+  font-family:var(--fd);font-size:9.5px;letter-spacing:.2em;color:#65788F;font-weight:600;
+  text-transform:uppercase;margin-bottom:7px;
+}
+.ft dl{margin:0;display:grid;gap:3px}
+.ft dl div{display:grid;grid-template-columns:64px 1fr;gap:8px}
+.ft dt{color:#65788F;font-size:11px}
+.ft dd{margin:0;color:#A9BACC;font-size:11px;word-break:break-all}
+.ft .notice{
+  margin-top:20px;padding-top:16px;border-top:1px solid rgba(255,255,255,.08);
+  font-size:10.5px;line-height:1.7;color:#71849A;
+}
+.ft .copy{margin-top:12px;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;font-size:10.5px;color:#5F7288}
+.ft .copy a{color:#9DC6D8;text-decoration:underline;text-underline-offset:2px}
+
+/* ---------- dock (outside the frame) ---------- */
+.dock{
+  position:fixed;left:50%;right:auto;bottom:0;z-index:120;
+  transform:translateX(-50%);width:min(100%,600px);
+  border-radius:16px 16px 0 0;
+  display:flex;align-items:center;gap:7px;
+  padding:8px 10px calc(8px + env(safe-area-inset-bottom));
+  background:rgba(11,18,32,.95);border-top:1px solid rgba(255,255,255,.13);
+  -webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);
+}
+.dock .lang{margin-left:0}
+.dock .lang button{padding:6px 9px}
+.dk-view{
+  display:inline-flex;align-items:center;justify-content:center;gap:5px;flex:none;
+  height:42px;padding:0 10px;border-radius:9px;
+  border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.06);
+  color:#D5E3F1;font-size:11px;font-weight:600;letter-spacing:-.01em;
+}
+.dk-view svg{width:13px;height:13px;opacity:.9;flex:none}
+.dk-view[aria-pressed="true"]{background:rgba(99,220,255,.16);border-color:rgba(99,220,255,.5);color:#EAF9FF}
+.dk-cta{
+  flex:1;height:42px;border-radius:9px;display:flex;align-items:center;justify-content:center;gap:6px;
+  background:var(--pink);color:#fff;font-size:12.5px;font-weight:700;letter-spacing:-.01em;
+  box-shadow:0 10px 24px -14px rgba(255,30,138,.95);white-space:nowrap;
+}
+.dk-cta:active{transform:translateY(1px)}
+
+/* ==========================================================================
+   modals (outside the frame → fixed to viewport)
+   ========================================================================== */
+.modal{position:fixed;inset:0;z-index:200;display:none}
+.modal.open{display:block}
+.modal-bg{position:absolute;inset:0;background:rgba(8,13,24,.62);-webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px);animation:fadeIn .2s ease}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+.sheet{
+  position:absolute;left:0;right:0;bottom:0;max-height:92dvh;overflow-y:auto;overscroll-behavior:contain;
+  background:#fff;border-radius:20px 20px 0 0;
+  padding:0 0 calc(20px + env(safe-area-inset-bottom));
+  box-shadow:0 -20px 60px -30px rgba(0,0,0,.5);
+  animation:up .26s cubic-bezier(.2,.7,.3,1);
+}
+@keyframes up{from{transform:translateY(24px);opacity:.6}to{transform:none;opacity:1}}
+.sheet-grab{width:38px;height:4px;border-radius:2px;background:var(--line-2);margin:9px auto 2px}
+.sheet-hd{
+  position:sticky;top:0;z-index:3;background:#fff;border-bottom:1px solid var(--line);
+  padding:12px 18px 13px;display:flex;align-items:flex-start;gap:12px;
+}
+.sheet-hd .t{flex:1;min-width:0}
+.sheet-hd .kicker{font-family:var(--fd);font-size:10px;letter-spacing:.2em;color:var(--sky);font-weight:600;text-transform:uppercase}
+.sheet-hd h3{font-size:18px;font-weight:800;letter-spacing:-.03em;line-height:1.3;margin-top:4px}
+.x{
+  width:34px;height:34px;flex:none;border-radius:50%;background:var(--mist);
+  display:grid;place-items:center;color:var(--ink-2);font-size:17px;line-height:1;
+}
+.x:hover{background:#E9EFF7}
+.sheet-bd{padding:18px}
+
+/* tour detail */
+.td-price{
+  display:flex;align-items:flex-end;justify-content:space-between;gap:10px;
+  background:var(--mist);border:1px solid var(--line);border-radius:12px;padding:13px 14px;
+}
+.td-price .lbl{font-size:10px;color:var(--ink-3);font-weight:600}
+.td-price strong{display:block;font-family:var(--fd);font-size:24px;font-weight:600;line-height:1.15;margin-top:2px}
+.td-price .per{font-size:10.5px;color:var(--ink-2);text-align:right;line-height:1.5}
+.td-lede{margin-top:15px;font-size:13px;line-height:1.75;color:var(--ink-2)}
+.td-h{
+  font-family:var(--fd);font-size:10.5px;letter-spacing:.2em;color:var(--ink-3);
+  font-weight:600;text-transform:uppercase;margin:22px 0 10px;display:flex;align-items:center;gap:9px;
+}
+.td-h::after{content:"";height:1px;background:var(--line);flex:1}
+.days{display:grid;gap:0;border-left:1px solid var(--line);margin-left:5px}
+.day{position:relative;padding:0 0 16px 16px}
+.day:last-child{padding-bottom:0}
+.day::before{
+  content:"";position:absolute;left:-4.5px;top:6px;width:8px;height:8px;border-radius:50%;
+  background:#fff;border:1.5px solid var(--sky);
+}
+.day .dh{display:flex;align-items:baseline;gap:8px}
+.day .dn{font-family:var(--fd);font-size:10px;letter-spacing:.16em;color:var(--sky);font-weight:600;flex:none}
+.day .dt{font-size:13.5px;font-weight:800;letter-spacing:-.02em}
+.day ul{margin-top:5px;display:grid;gap:3px}
+.day li{position:relative;padding-left:10px;font-size:12.3px;line-height:1.6;color:var(--ink-2)}
+.day li::before{content:"·";position:absolute;left:0;color:var(--ink-3)}
+.io{display:grid;gap:14px;margin-top:2px}
+.io h4{font-size:12px;font-weight:800;letter-spacing:-.01em;margin-bottom:6px;color:var(--ink)}
+.io ul{display:grid;gap:4px}
+.io li{position:relative;padding-left:13px;font-size:12.3px;line-height:1.6;color:var(--ink-2)}
+.io li::before{content:"";position:absolute;left:0;top:8px;width:5px;height:5px;border-radius:1px;background:var(--sky)}
+.io .exc li::before{background:var(--line-2)}
+.td-note{
+  margin-top:18px;background:var(--sky-soft);border:1px solid #CDEEFA;border-radius:10px;
+  padding:11px 13px;font-size:11.5px;line-height:1.7;color:#0B6C8E;
+}
+.td-note.warn{background:var(--pink-soft);border-color:#FFD3E6;color:#A50F5C}
+.sheet-acts{position:sticky;bottom:0;z-index:2;background:rgba(255,255,255,.97);box-shadow:0 -10px 18px -18px rgba(15,23,42,.5);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:11px 0 0;margin-top:20px;display:flex;gap:8px}
+.sheet-acts .btn{flex:1}
+
+/* inquiry form */
+.field{margin-bottom:14px}
+.field > label,.flabel{
+  display:block;font-size:11.5px;font-weight:700;color:var(--ink);margin-bottom:6px;letter-spacing:-.01em;
+}
+.opt{font-weight:500;color:var(--ink-3);margin-left:5px;font-size:10.5px}
+.inp{
+  width:100%;height:44px;border:1px solid var(--line-2);border-radius:9px;background:#fff;
+  padding:0 12px;font-size:14px;font-family:var(--f);color:var(--ink);appearance:none;
+}
+select.inp{
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2355647A' stroke-width='2'><path d='M6 9l6 6 6-6'/></svg>");
+  background-repeat:no-repeat;background-position:right 11px center;background-size:15px;padding-right:34px;
+}
+textarea.inp{height:auto;min-height:78px;padding:10px 12px;line-height:1.6;resize:vertical}
+.inp:focus{outline:none;border-color:var(--sky);box-shadow:0 0 0 3px rgba(0,174,239,.14)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{
+  height:34px;padding:0 12px;border-radius:999px;border:1px solid var(--line-2);background:#fff;
+  font-size:12px;font-weight:600;color:var(--ink-2);display:inline-flex;align-items:center;gap:5px;
+  transition:.15s;
+}
+.chip::before{content:"";width:6px;height:6px;border-radius:50%;border:1.5px solid var(--line-2)}
+.chip[aria-pressed="true"]{border-color:var(--pink);background:var(--pink-soft);color:#B00E60}
+.chip[aria-pressed="true"]::before{background:var(--pink);border-color:var(--pink)}
+.form-note{font-size:10.5px;line-height:1.65;color:var(--ink-3);margin-top:2px}
+
+/* quote document */
+.q-wrap{margin-top:18px;border-top:1px dashed var(--line-2);padding-top:18px}
+.q-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.q-head .lbl{font-size:11.5px;font-weight:800;letter-spacing:-.01em}
+.qtabs{display:inline-flex;border:1px solid var(--line-2);border-radius:999px;padding:2px;flex:none}
+.qtabs button{font-family:var(--fd);font-size:10.5px;font-weight:600;letter-spacing:.12em;padding:4px 10px;border-radius:999px;color:var(--ink-2)}
+.qtabs button[aria-pressed="true"]{background:var(--navy);color:#fff}
+.qdoc{
+  border:1px solid var(--line-2);border-radius:12px;background:#fff;overflow:hidden;
+  box-shadow:0 18px 40px -34px rgba(15,23,42,.5);
+}
+.qdoc-top{background:var(--navy);color:#fff;padding:13px 15px;display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.qdoc-top .b{display:flex;flex-direction:column;line-height:1.2}
+.qdoc-top .b b{font-size:12.5px;letter-spacing:.16em;font-family:var(--fd);font-weight:600}
+.qdoc-top .b i{font-style:normal;font-size:8.5px;letter-spacing:.2em;color:#8FA6BE;font-family:var(--fd);margin-top:3px}
+.qdoc-top .r{text-align:right;font-family:var(--fm);font-size:9.5px;line-height:1.6;color:#9DB4CB}
+.qdoc-top .r b{display:block;color:#BFF1FF;font-weight:600}
+.qdoc-bd{padding:14px 15px 16px}
+.qdoc h4{font-family:var(--fd);font-size:9.5px;letter-spacing:.2em;color:var(--ink-3);font-weight:600;text-transform:uppercase;margin-bottom:8px}
+.qmeta{display:grid;gap:0;border-top:1px solid var(--line)}
+.qmeta div{display:grid;grid-template-columns:74px 1fr;gap:8px;padding:6px 0;border-bottom:1px solid #EEF3F9}
+.qmeta dt{font-size:10.5px;color:var(--ink-3);font-weight:600}
+.qmeta dd{margin:0;font-size:11.5px;font-weight:600;color:var(--ink);line-height:1.5;word-break:keep-all}
+.qdays{margin-top:14px;display:grid;gap:7px}
+.qday{display:grid;grid-template-columns:42px 1fr;gap:8px;font-size:11px;line-height:1.55}
+.qday .d{font-family:var(--fd);font-size:9.5px;letter-spacing:.1em;color:var(--sky);font-weight:600;padding-top:1px}
+.qday .c b{display:block;font-size:11.5px;font-weight:700;letter-spacing:-.01em}
+.qday .c span{color:var(--ink-2)}
+.qtotal{
+  margin-top:15px;border:1px dashed var(--line-2);border-radius:9px;padding:11px 12px;
+  background:var(--mist);display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;
+}
+.qtotal .l{font-size:10.5px;color:var(--ink-2);font-weight:600;line-height:1.5}
+.qtotal .a{font-family:var(--fd);font-size:19px;font-weight:600;white-space:nowrap}
+.qtotal .a small{font-size:10px;color:var(--ink-3);font-family:var(--f);font-weight:500;display:block;text-align:right;margin-top:1px}
+.qfine{margin-top:10px;font-size:9.5px;line-height:1.65;color:var(--ink-3)}
+.qdoc-ft{
+  border-top:1px solid var(--line);padding:8px 15px;background:#FBFCFE;
+  font-family:var(--fm);font-size:8.5px;color:var(--ink-3);line-height:1.6;word-break:break-all;
+}
+.q-acts{display:flex;gap:8px;margin-top:12px}
+.q-acts .btn{flex:1}
+.copybox{margin-top:10px}
+.copybox .hint{font-size:10px;color:var(--ink-3);margin-bottom:6px;line-height:1.6}
+.copybox textarea{
+  width:100%;min-height:180px;border:1px solid var(--line-2);border-radius:9px;
+  padding:10px 12px;background:var(--mist);color:#33465E;
+  font-family:var(--fm);font-size:10.5px;line-height:1.65;
+  -webkit-user-select:text;user-select:text;resize:vertical;
+}
+.q-send{margin-top:8px}
+.q-saved{display:flex;gap:6px;align-items:flex-start;margin-top:9px;font-size:10px;color:var(--ink-3);line-height:1.6}
+.q-saved::before{content:"✓";color:var(--sky);font-weight:700}
+
+/* tour detail extras */
+.td-facts{display:flex;flex-wrap:wrap;gap:5px;margin-top:13px}
+.td-facts li{font-size:10.5px;font-weight:600;color:#43536B;background:#F1F5F9;border:1px solid #E5EBF3;border-radius:4px;padding:4px 7px;line-height:1.4}
+.td-hl{display:grid;gap:6px}
+.td-hl li{position:relative;padding-left:14px;font-size:12.3px;line-height:1.65;color:var(--ink-2)}
+.td-hl li::before{content:"";position:absolute;left:0;top:7px;width:6px;height:6px;border-radius:1px;background:var(--pink)}
+
+/* ---------- reveal ---------- */
+html.js .rv{opacity:0;transform:translateY(14px)}
+html.js .rv.in{opacity:1;transform:none;transition:opacity .65s ease,transform .65s cubic-bezier(.2,.7,.3,1)}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  html.js .rv,html.js .rv.in{opacity:1;transform:none;transition:none}
+  .ticker-track{animation:none}
+  .pin.hot::after{animation:none}
+}
+
+/* ==========================================================================
+   wide (container queries on #site)
+   ========================================================================== */
+@container site (min-width:560px){
+  .wrap{padding:0 26px}
+  .wrap.hero-in{padding-top:104px}
+  .hero-h1{font-size:42px}
+  .hero-sub{font-size:15px}
+  .hero-cta{flex-direction:row}
+  .hero-cta .btn{min-width:170px}
+  .hero-map{margin-top:34px}
+  .hero-facts li{padding:16px 18px 20px 0}
+  .hero-facts .v{font-size:12.5px}
+  .pad{padding:76px 0}
+  .sec-h{font-size:32px}
+  .tours{grid-template-columns:1fr 1fr;gap:16px}
+  .pv-list{margin-top:30px}
+  .pv-item{padding:22px 0}
+  .why-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 32px}
+  .why-item:nth-child(2){border-top:0;padding-top:0}
+  .steps{grid-template-columns:repeat(3,1fr)}
+  .wrap.cta-in{padding-top:58px;padding-bottom:58px;display:flex;align-items:flex-end;justify-content:space-between;gap:30px}
+  .cta-in .acts{flex-direction:row;margin-top:0;flex:none}
+  .cta-in .acts .btn{min-width:180px}
+  .ft-grid{grid-template-columns:1.1fr 1fr 1fr}
+  .io{grid-template-columns:1fr 1fr}
+}
+@container site (min-width:740px){
+  .nav{display:flex}
+  .wrap.hero-in{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center;padding-top:118px}
+  .hero-copy{max-width:none}
+  .hero-h1{font-size:43px;line-height:1.18}
+  .hero-sub{font-size:14.5px;max-width:36ch}
+  .hero-map{margin-top:0}
+  .map-inner{aspect-ratio:5/4.7}
+}
+@container site (min-width:860px){
+  .wrap{padding:0 40px}
+  .hdr-in{height:74px}
+  .nav{display:flex}
+  .wrap.hero-in{padding-top:132px;display:grid;grid-template-columns:1.04fr .96fr;gap:44px;align-items:center}
+  .hero-sub{max-width:46ch}
+  .hero-copy{max-width:none}
+  .hero-h1{font-size:52px;line-height:1.16}
+  .hero-sub{font-size:15.5px;max-width:38ch}
+  .hero-map{margin-top:0}
+  .map-inner{aspect-ratio:5.4/4.4}
+  .stamp{width:96px;height:96px;right:12px;bottom:10px}
+  .hero-facts{margin-top:34px}
+  .hero-facts li{padding:18px 24px 22px 0}
+  .pad{padding:96px 0}
+  .sec-h{font-size:38px}
+  .sec-p{font-size:15px;margin-top:12px}
+  .tk-body{padding:20px 20px 22px}
+  .tk-title{font-size:21px}
+  .tk-desc{font-size:13.2px}
+  .tk-stub{padding:15px 20px 17px}
+  .tk-route{padding:8px 20px;font-size:9.5px;letter-spacing:.15em}
+  .tk-price strong{font-size:25px}
+  .pv-item{grid-template-columns:44px 1fr;gap:16px;padding:26px 0}
+  .pv-item h3{font-size:18px}
+  .pv-item p{font-size:13.5px;max-width:60ch}
+  .why-item{padding:26px 0;grid-template-columns:38px 1fr}
+  .why-item h3{font-size:16px}
+  .why-item p{font-size:13.2px}
+  .step{padding:20px}
+  .cta-in h2{font-size:30px;max-width:22ch}
+  .ft{padding:44px 0 34px}
+  .ft-grid{gap:34px}
+}
+/* modals live outside #site, so their wide layout uses the viewport */
+@media (min-width:700px){
+  .sheet{
+    left:50%;right:auto;top:50%;bottom:auto;transform:translate(-50%,-50%);
+    width:min(620px,92vw);max-height:88dvh;border-radius:20px;
+    animation:upWide .26s cubic-bezier(.2,.7,.3,1);
+  }
+  @keyframes upWide{from{transform:translate(-50%,-48%);opacity:.5}to{transform:translate(-50%,-50%);opacity:1}}
+  .sheet-grab{display:none}
+  .sheet-hd{padding:18px 22px 15px;border-radius:20px 20px 0 0}
+  .sheet-bd{padding:20px 22px}
+  .sheet-hd h3{font-size:20px}
+  .q-acts .btn{flex:0 1 auto;min-width:150px}
+}
+
+@container site (min-width:1080px){
+  .hero-h1{font-size:58px}
+  .tours{gap:20px}
+  .tk-title{font-size:22px}
+}
+
+/* ==========================================================================
+   outbound / global lineup
+   ========================================================================== */
+#global{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+#global::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(680px 320px at 92% 0%,rgba(0,174,239,.24),transparent 62%),
+             radial-gradient(520px 300px at 0% 100%,rgba(255,30,138,.14),transparent 62%);
+}
+#global .wrap{position:relative;z-index:2}
+#global .sec-h{color:#fff}
+#global .sec-p{color:#B9C7DA}
+#global .sec-note{color:#93A9BF}
+#global .sec-note::before{color:var(--sky-l)}
+#global .eyebrow{color:var(--sky-l)}
+.gd-grid{display:grid;gap:14px;margin-top:24px}
+.gd{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.14);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.gd .ph{position:relative;aspect-ratio:16/10;background:#0B1220;overflow:hidden}
+.gd .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.gd .lb{position:absolute;left:10px;top:10px;font-family:var(--fd);font-size:9.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#0F172A;background:rgba(255,255,255,.94);padding:4px 8px;border-radius:4px}
+.gd .bd{padding:15px 16px 16px;flex:1;display:flex;flex-direction:column}
+.gd h3{font-size:17px;line-height:1.42;letter-spacing:-.03em;font-weight:800;color:#fff}
+.gd .enname{display:block;margin-top:6px;font-family:var(--fd);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#7E93AC;font-weight:600}
+.gd p{margin-top:9px;font-size:12.3px;line-height:1.7;color:#B9C7DA}
+.gd .chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:11px}
+.gd .chips span{font-size:10px;font-weight:600;color:#CFE0EE;border:1px solid rgba(255,255,255,.18);border-radius:4px;padding:3px 6px;line-height:1.4}
+.gd .ft{margin-top:auto;display:flex;align-items:flex-end;justify-content:space-between;gap:8px;border-top:1px solid rgba(255,255,255,.12);padding-top:12px}
+.gd .pr{font-size:9.5px;color:#8FA6BE;font-weight:600;line-height:1.4}
+.gd .pr b{display:block;font-size:16px;color:#fff;font-weight:800;letter-spacing:-.01em;margin-top:3px}
+.gd .pr b .sm{font-size:12px;color:#9FB4C8;font-weight:600;margin-left:2px}
+.gd .go{height:34px;padding:0 11px;border-radius:8px;background:var(--pink);color:#fff;font-size:11.5px;font-weight:700;flex:none}
+.gd .go.line{background:transparent;border:1px solid rgba(255,255,255,.26);color:#E4EDF6}
+.gd.feat .ph{aspect-ratio:16/9}
+.gd.feat h3{font-size:21px}
+.gd.feat p{font-size:12.8px}
+
+/* ==========================================================================
+   company & partners
+   ========================================================================== */
+#company{background:var(--mist)}
+.cap-grid{display:grid;gap:12px;margin-top:24px}
+.cap{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 16px 18px;display:flex;flex-direction:column}
+.cap .n{font-family:var(--fd);font-size:9.5px;letter-spacing:.18em;color:var(--sky-d);font-weight:600;text-transform:uppercase}
+.cap h3{margin-top:7px;font-size:15px;font-weight:800;letter-spacing:-.025em;line-height:1.45}
+.cap .sub{display:block;margin-top:5px;font-family:var(--fd);font-size:9px;letter-spacing:.16em;color:var(--ink-3);font-weight:600;text-transform:uppercase}
+.cap p{margin-top:8px;font-size:12.4px;line-height:1.7;color:var(--ink-2)}
+.cap .tagline{margin-top:auto;padding-top:11px;font-size:10.5px;color:var(--sky-d);font-weight:600;letter-spacing:-.01em}
+.ceo{margin-top:14px;border:1px solid var(--line-2);border-radius:12px;padding:16px;background:#fff}
+.ceo .k{font-family:var(--fd);font-size:9.5px;letter-spacing:.2em;color:var(--ink-3);font-weight:600;text-transform:uppercase}
+.ceo h3{margin-top:8px;font-size:16px;font-weight:800;letter-spacing:-.025em}
+.ceo .role{display:block;margin-top:4px;font-size:11.5px;color:var(--ink-2);line-height:1.6}
+.ceo dl{margin-top:12px;display:grid;gap:6px}
+.ceo dl div{display:grid;grid-template-columns:72px 1fr;gap:10px;font-size:11.5px;line-height:1.6}
+.ceo dt{color:var(--ink-3);font-weight:600}
+.ceo dd{margin:0;color:var(--ink-2)}
+.ceo .mail{margin-top:13px;display:inline-flex;align-items:center;gap:7px;font-family:var(--fm);font-size:11.5px;color:#0B6C8E}
+.ceo .mail::before{content:"";width:14px;height:1px;background:rgba(0,174,239,.55)}
+
+@container site (min-width:560px){
+  .gd-grid{grid-template-columns:1fr 1fr}
+  .gd.feat{grid-column:1/-1}
+  .cap-grid{grid-template-columns:1fr 1fr}
+}
+@container site (min-width:860px){
+  .gd.feat{display:grid;grid-template-columns:1.12fr .88fr;align-items:stretch}
+  .gd.feat .ph{aspect-ratio:auto;height:100%;min-height:300px}
+  .gd.feat .bd{padding:24px 26px}
+  .gd.feat h3{font-size:24px}
+  .gd.feat p{font-size:13px;max-width:44ch}
+  .cap-grid{grid-template-columns:repeat(4,1fr);gap:14px}
+  .ceo{display:grid;grid-template-columns:1fr 1.15fr;gap:26px;padding:22px 24px}
+  .ceo .col2{margin-top:0}
+}
+</style>
+</head>
+<body>
+
+<div id="frame">
+<div id="site">
+
+  <!-- ==================== HERO ==================== -->
+  <header class="hero" id="top">
+    <div class="hdr">
+      <div class="wrap hdr-in">
+        <a class="brand" href="#top" aria-label="LINSK Travel">
+          <svg class="mk" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <rect x="1" y="1" width="30" height="30" rx="8" stroke="rgba(255,255,255,.28)"/>
+            <path d="M8 23V9" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M8 23h9" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+            <circle cx="21.5" cy="11" r="2.6" fill="#FF1E8A"/>
+            <path d="M12.5 16.5c3-3 5.5-3 8-1" stroke="#63DCFF" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="2 2.5"/>
+          </svg>
+          <span class="bm"><b>LINSK</b><i>TRAVEL</i></span>
+        </a>
+        <nav class="nav" aria-label="main">
+          <a href="#tours" class="ko">투어</a><a href="#tours" class="en">Tours</a>
+          <a href="#global" class="ko">해외</a><a href="#global" class="en">Global</a>
+          <a href="#private" class="ko">프라이빗</a><a href="#private" class="en">Private</a>
+          <a href="#why" class="ko">왜 린스크</a><a href="#why" class="en">Why LINSK</a>
+          <a href="#contact" class="ko">문의</a><a href="#contact" class="en">Contact</a>
+        </nav>
+        <div class="lang" role="group" aria-label="Language / 언어">
+          <button type="button" data-setlang="ko" aria-pressed="true">KR</button>
+          <button type="button" data-setlang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap hero-in">
+      <div class="hero-copy">
+        <span class="eyebrow">Busan inbound · Private tours</span>
+        <h1 class="hero-h1">
+          <span class="ko">부산을,<br>당신만의 <em>속도</em>로.</span>
+          <span class="en">Busan,<br>at <em>your</em> own pace.</span>
+        </h1>
+        <p class="hero-sub">
+          <span class="ko">정해진 단체 패키지 대신, 1–6인 프라이빗과 8인 이하 소그룹을 위한 부산 인바운드. K-뷰티·웰니스, 로컬 아트, 요트·야경 크루즈, 여행책 출간, 대학·기업 연수까지 (주)린스크가 직접 설계하고 동행합니다. 해외는 호주·유럽 크루즈·신혼여행·동남아 리조트로 이어집니다.</span>
+          <span class="en">Not fixed group packages. Private journeys for 1–6 guests and small groups up to 8 — K-beauty &amp; wellness, local art, yacht and night cruises, your own travel book, university and corporate programs, planned and guided by LINSK. Outbound: Australia, European cruises, honeymoons and Southeast Asia resorts.</span>
+        </p>
+        <div class="hero-tags">
+          <span class="tag lictag"><span class="ko">국내외여행업 제2026-000007호 · Licensed</span><span class="en">Travel business No. 2026-000007 · Licensed</span></span>
+          <span class="tag pink"><b>PRIVATE</b> 1–6 / SMALL GROUP 8</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn pink" href="#tours"><span class="ko">시그니처 투어 보기</span><span class="en">See signature tours</span><span class="ar">→</span></a>
+          <button type="button" class="btn ghost" data-inq=""><span class="ko">맞춤 견적 문의</span><span class="en">Request a private quote</span></button>
+        </div>
+      </div>
+
+      <div class="hero-map">
+        <div class="map-inner">
+          <svg class="mapsvg" viewBox="0 0 600 415" preserveAspectRatio="none" aria-hidden="true">
+            <defs>
+              <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+                <path d="M40 0H0v40" fill="none" stroke="rgba(255,255,255,.055)" stroke-width="1"/>
+              </pattern>
+              <linearGradient id="sea" x1="0" y1="0" x2="0.3" y2="1">
+                <stop offset="0" stop-color="#00AEEF" stop-opacity=".10"/>
+                <stop offset="1" stop-color="#00AEEF" stop-opacity=".24"/>
+              </linearGradient>
+              <linearGradient id="route" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#FF1E8A" stop-opacity=".95"/>
+                <stop offset="1" stop-color="#63DCFF" stop-opacity=".9"/>
+              </linearGradient>
+            </defs>
+            <rect width="600" height="415" fill="url(#grid)"/>
+            <path d="M600 150 C520 176 476 150 438 176 C402 202 384 246 344 264 C300 284 262 296 252 336 C242 372 206 396 148 404 L600 415 Z" fill="url(#sea)"/>
+            <path d="M600 150 C520 176 476 150 438 176 C402 202 384 246 344 264 C300 284 262 296 252 336 C242 372 206 396 148 404"
+                  fill="none" stroke="#63DCFF" stroke-opacity=".42" stroke-width="1.6"/>
+            <path d="M92 88 C214 40 336 56 452 92" fill="none" stroke="url(#route)" stroke-width="1.7" stroke-dasharray="5 6" stroke-opacity=".85"/>
+            <path d="M452 92 C500 130 470 162 402 196" fill="none" stroke="url(#route)" stroke-width="1.7" stroke-dasharray="5 6" stroke-opacity=".85"/>
+            <path d="M402 196 C348 226 300 214 260 232 C212 254 178 288 152 318" fill="none" stroke="url(#route)" stroke-width="1.7" stroke-dasharray="5 6" stroke-opacity=".85"/>
+            <circle cx="452" cy="92" r="16" fill="#FF1E8A" fill-opacity=".10"/>
+          </svg>
+
+          <span class="map-cap"><i></i>Inbound route · Busan</span>
+
+          <span class="pin" style="left:15.3%;top:21.2%"><i></i><span class="pl"><b>GIMHAE</b><em><span class="ko">김해공항</span><span class="en">Airport</span></em></span></span>
+          <span class="pin left hot" style="left:75.3%;top:22.2%"><i></i><span class="pl"><b>HAEUNDAE</b><em><span class="ko">해운대</span><span class="en">Beach</span></em></span></span>
+          <span class="pin left" style="left:67%;top:47.2%"><i></i><span class="pl"><b>GWANGALLI</b><em><span class="ko">광안리</span><span class="en">Bay</span></em></span></span>
+          <span class="pin" style="left:43.3%;top:55.9%"><i></i><span class="pl"><b>JEONPO</b><em><span class="ko">전포</span><span class="en">Craft</span></em></span></span>
+          <span class="pin" style="left:25.3%;top:76.6%"><i></i><span class="pl"><b>GAMCHEON</b><em><span class="ko">감천</span><span class="en">Village</span></em></span></span>
+
+          <svg class="stamp" viewBox="0 0 120 120" aria-hidden="true">
+            <defs>
+              <path id="stampArc" d="M60,60 m-43,0 a43,43 0 1,1 86,0 a43,43 0 1,1 -86,0"/>
+            </defs>
+            <circle cx="60" cy="60" r="55" fill="none" stroke="currentColor" stroke-width="1.3" stroke-dasharray="3 3.4"/>
+            <circle cx="60" cy="60" r="35" fill="none" stroke="currentColor" stroke-width=".9"/>
+            <text><textPath href="#stampArc" startOffset="0">LINSK TRAVEL · BUSAN INBOUND · PRIVATE · </textPath></text>
+            <text class="st1" x="60" y="57" text-anchor="middle">2026</text>
+            <text class="st2" x="60" y="71" text-anchor="middle">NO.000007</text>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <ul class="wrap hero-facts">
+      <li>
+        <span class="k">01 / Private</span>
+        <span class="v ko">프라이빗 1–6인 · 소그룹 8인 이하</span>
+        <span class="v en">Private 1–6 · small group up to 8</span>
+      </li>
+      <li>
+        <span class="k">02 / Guide</span>
+        <span class="v ko">가이드 언어 EN · JP · CN · KR</span>
+        <span class="v en">Guide language EN · JP · CN · KR</span>
+      </li>
+      <li>
+        <span class="k">03 / Pickup</span>
+        <span class="v ko">김해공항 픽업 · 전용 차량</span>
+        <span class="v en">Gimhae pickup · private car</span>
+      </li>
+    </ul>
+  </header>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>Gimhae Airport</span><span>Haeundae</span><span>Gwangalli</span><span>Jeonpo</span><span>Gamcheon</span><span>Busan Station</span><span>K-Beauty</span><span>Local Craft</span><span>Travel Book</span>
+      <span>Gimhae Airport</span><span>Haeundae</span><span>Gwangalli</span><span>Jeonpo</span><span>Gamcheon</span><span>Busan Station</span><span>K-Beauty</span><span>Local Craft</span><span>Travel Book</span>
+    </div>
+  </div>
+
+  <!-- ==================== TOURS ==================== -->
+  <section class="pad" id="tours">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <span class="eyebrow">01 — Signature tours</span>
+        <h2 class="sec-h">
+          <span class="ko">프라이빗 시그니처 <span class="hl">5종</span></span>
+          <span class="en">Five <span class="hl">private</span> signatures</span>
+        </h2>
+        <p class="sec-p">
+          <span class="ko">모든 투어는 프라이빗 진행이 기본입니다. 인원·식이·가이드 언어에 맞춰 일정을 다시 짭니다.</span>
+          <span class="en">Every tour runs privately, and is re-planned around your party, diet and guide language.</span>
+        </p>
+        <p class="sec-note">
+          <span class="ko">표시 금액은 1인 또는 단체 기준 시작가입니다. 시즌·숙소 등급·인원에 따라 달라지며 최종 금액은 견적서로 확정됩니다.</span>
+          <span class="en">Prices are starting rates per person or per group. The final amount depends on season, hotel class and party size, and is confirmed by quotation.</span>
+        </p>
+      </div>
+
+      <div class="tours">
+
+        <article class="ticket rv" id="card-beauty">
+          <div class="tk-route"><span class="rt">GIMHAE → HAEUNDAE → JEONPO → GAMCHEON</span><span class="pv">PRIVATE</span></div>
+          <div class="tk-body">
+            <div class="tk-top"><span class="tk-no">01</span>
+              <span class="tk-tag ko">인바운드 · 3박 4일</span><span class="tk-tag en">Inbound · 3N4D</span>
+            </div>
+            <h3 class="tk-title"><span class="ko">K-뷰티 &amp; 웰니스 부산</span><span class="en">K-Beauty &amp; Wellness Busan</span></h3>
+            <span class="tk-en-name ko">K-Beauty &amp; Wellness Busan</span>
+            <span class="tk-en-name en">K-BEAUTY &amp; WELLNESS · BUSAN</span>
+            <p class="tk-desc">
+              <span class="ko">헤어·메이크업 스튜디오, 퍼스널 컬러, 스킨케어와 스파, 그리고 부산의 로컬 미식. 피부 컨디션과 일정에 맞춰 3박 4일을 다시 짭니다.</span>
+              <span class="en">Hair and makeup studios, personal colour, skincare and spa, and Busan's local table — four days shaped around your skin and your schedule.</span>
+            </p>
+            <ul class="tk-chips">
+              <li><span class="ko">뷰티 스튜디오 3종</span><span class="en">3 beauty studios</span></li>
+              <li><span class="ko">해운대 숙소 3박</span><span class="en">3 nights in Haeundae</span></li>
+              <li><span class="ko">전용 차량·가이드</span><span class="en">Car &amp; guide</span></li>
+            </ul>
+          </div>
+          <div class="tk-stub">
+            <div class="tk-price">
+              <span class="lbl ko">1인 기준 · USD</span><span class="lbl en">Per person · USD</span>
+              <strong>$790 <span class="sm">–</span> 1,090</strong>
+            </div>
+            <div class="tk-acts">
+              <button type="button" class="btn sm sky" data-open="beauty"><span class="ko">일정 보기</span><span class="en">Details</span></button>
+              <button type="button" class="btn sm line" data-inq="beauty"><span class="ko">문의</span><span class="en">Ask</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ticket rv" id="card-story">
+          <div class="tk-route"><span class="rt">JEONPO → GAMCHEON → GWANGALLI</span><span class="pv">PRIVATE</span></div>
+          <div class="tk-body">
+            <div class="tk-top"><span class="tk-no">02</span>
+              <span class="tk-tag ko">인바운드 · 3박 4일 · 출간 연계</span><span class="tk-tag en">Inbound · 3N4D · Book</span>
+            </div>
+            <h3 class="tk-title"><span class="ko">나의 부산 여행 이야기</span><span class="en">My Busan Travel Story</span></h3>
+            <span class="tk-en-name ko">My Busan Travel Story</span>
+            <span class="tk-en-name en">TRAVEL + YOUR OWN BOOK</span>
+            <p class="tk-desc">
+              <span class="ko">여행하는 동안 사진과 질문지로 기록을 모으고, 돌아간 뒤에는 나만의 여행책 한 권. 린스크북스가 편집과 출간까지 맡습니다.</span>
+              <span class="en">Collect photos and answers as you travel, then leave with a book of your own. LINSK Books edits and publishes it.</span>
+            </p>
+            <ul class="tk-chips">
+              <li><span class="ko">여행 기록 키트</span><span class="en">Story kit</span></li>
+              <li><span class="ko">전자책 1부</span><span class="en">1 e-book</span></li>
+              <li><span class="ko">POD 실물책 옵션</span><span class="en">Print-on-demand option</span></li>
+            </ul>
+          </div>
+          <div class="tk-stub">
+            <div class="tk-price">
+              <span class="lbl ko">1인 기준 · KRW</span><span class="lbl en">Per person · KRW</span>
+              <strong>₩290,000<span class="sm">~</span></strong>
+            </div>
+            <div class="tk-acts">
+              <button type="button" class="btn sm sky" data-open="story"><span class="ko">일정 보기</span><span class="en">Details</span></button>
+              <button type="button" class="btn sm line" data-inq="story"><span class="ko">문의</span><span class="en">Ask</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ticket rv" id="card-art">
+          <div class="tk-route"><span class="rt">HAEUNDAE → JEONPO → GAMCHEON</span><span class="pv">PRIVATE</span></div>
+          <div class="tk-body">
+            <div class="tk-top"><span class="tk-no">03</span>
+              <span class="tk-tag ko">반일 / 원데이</span><span class="tk-tag en">Half / full day</span>
+            </div>
+            <h3 class="tk-title"><span class="ko">부산 로컬 아트 &amp; 크래프트</span><span class="en">Busan Local Art &amp; Craft Tour</span></h3>
+            <span class="tk-en-name ko">Busan Local Art &amp; Craft Tour</span>
+            <span class="tk-en-name en">HAEUNDAE · JEONPO · GAMCHEON</span>
+            <p class="tk-desc">
+              <span class="ko">해운대와 전포, 감천의 로컬 스팟을 걷고 동네 공방에서 공예 체험 한 번. 반나절이면 부산의 결이 손에 남습니다.</span>
+              <span class="en">Walk Haeundae, Jeonpo and Gamcheon, then spend an hour at a neighbourhood craft studio. Half a day, and Busan stays in your hands.</span>
+            </p>
+            <ul class="tk-chips">
+              <li><span class="ko">공방 체험 1회</span><span class="en">1 craft session</span></li>
+              <li><span class="ko">로컬 스팟 3곳</span><span class="en">3 local spots</span></li>
+              <li><span class="ko">4시간 / 7시간</span><span class="en">4h / 7h</span></li>
+            </ul>
+          </div>
+          <div class="tk-stub">
+            <div class="tk-price">
+              <span class="lbl ko">1인 기준 · KRW</span><span class="lbl en">Per person · KRW</span>
+              <strong>₩150,000<span class="sm">~</span></strong>
+            </div>
+            <div class="tk-acts">
+              <button type="button" class="btn sm sky" data-open="art"><span class="ko">일정 보기</span><span class="en">Details</span></button>
+              <button type="button" class="btn sm line" data-inq="art"><span class="ko">문의</span><span class="en">Ask</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ticket rv" id="card-cruise">
+          <div class="tk-route"><span class="rt">HAEUNDAE → SUYEONG BAY → GWANGAN BRIDGE</span><span class="pv">PRIVATE</span></div>
+          <div class="tk-body">
+            <div class="tk-top"><span class="tk-no">05</span>
+              <span class="tk-tag ko">인바운드 · 1일 · 크루즈</span><span class="tk-tag en">Inbound · 1 day · Cruise</span>
+            </div>
+            <h3 class="tk-title"><span class="ko">부산 프라이빗 요트·야경 크루즈 &amp; K-뷰티</span><span class="en">Busan Private Yacht &amp; Night Cruise with K-Beauty</span></h3>
+            <span class="tk-en-name ko">Private Yacht &amp; Night Cruise · Busan</span>
+            <span class="tk-en-name en">HAEUNDAE · GWANGAN BRIDGE · SUYEONG BAY</span>
+            <p class="tk-desc">
+              <span class="ko">수영만의 낮 항해와 광안대교의 밤 항해를 하루에. 퍼스널컬러와 스파, 비건·할랄 미식을 함께 담았습니다. 기항지 반일 코스도 운영합니다.</span>
+              <span class="en">A day sail on Suyeong Bay and a night sail under Gwangan Bridge, with personal colour, spa and vegan or halal dining. A half-day shore excursion is also available.</span>
+            </p>
+            <ul class="tk-chips">
+              <li><span class="ko">요트 60분</span><span class="en">Yacht 60 min</span></li>
+              <li><span class="ko">야경 크루즈 90분</span><span class="en">Night cruise 90 min</span></li>
+              <li><span class="ko">K-뷰티 · 스파</span><span class="en">K-beauty &amp; spa</span></li>
+            </ul>
+          </div>
+          <div class="tk-stub">
+            <div class="tk-price">
+              <span class="lbl ko">날짜 · 인원 · 기항 일정에 맞춰 견적</span><span class="lbl en">Quoted to your dates and party</span>
+              <strong class="onreq"><span class="ko">맞춤 견적</span><span class="en">On request</span></strong>
+            </div>
+            <div class="tk-acts">
+              <button type="button" class="btn sm sky" data-open="cruise"><span class="ko">일정 보기</span><span class="en">Details</span></button>
+              <button type="button" class="btn sm line" data-inq="cruise"><span class="ko">문의</span><span class="en">Ask</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ticket rv" id="card-study">
+          <div class="tk-route"><span class="rt">UNIVERSITY → AGENCY → COMPANY</span><span class="pv">B2B</span></div>
+          <div class="tk-body">
+            <div class="tk-top"><span class="tk-no">04</span>
+              <span class="tk-tag ko">대학·기관·기업 · 맞춤</span><span class="tk-tag en">Study &amp; corporate</span>
+            </div>
+            <h3 class="tk-title"><span class="ko">글로벌 스터디 &amp; 코퍼레이트 투어</span><span class="en">Global Study &amp; Corporate Tour</span></h3>
+            <span class="tk-en-name ko">Global Study &amp; Corporate Tour</span>
+            <span class="tk-en-name en">UNIVERSITY · AGENCY · COMPANY</span>
+            <p class="tk-desc">
+              <span class="ko">외국인 유학생, 해외 바이어, 대학·기관·기업 연수를 위한 부산 탐방. 기관 방문과 문화 체험, MICE 일정을 한 번에 설계합니다.</span>
+              <span class="en">Busan programs for international students, overseas buyers and university, agency or corporate delegations — visits, culture and MICE in one plan.</span>
+            </p>
+            <ul class="tk-chips">
+              <li><span class="ko">단체 맞춤 설계</span><span class="en">Tailored program</span></li>
+              <li><span class="ko">통역·차량</span><span class="en">Interpreter &amp; car</span></li>
+              <li><span class="ko">결과 리포트</span><span class="en">Report</span></li>
+            </ul>
+          </div>
+          <div class="tk-stub">
+            <div class="tk-price">
+              <span class="lbl ko">단체 기준 · KRW</span><span class="lbl en">Per group · KRW</span>
+              <strong>₩5,000,000<span class="sm">~</span></strong>
+            </div>
+            <div class="tk-acts">
+              <button type="button" class="btn sm sky" data-open="study"><span class="ko">일정 보기</span><span class="en">Details</span></button>
+              <button type="button" class="btn sm line" data-inq="study"><span class="ko">문의</span><span class="en">Ask</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== GLOBAL / OUTBOUND ==================== -->
+  <section class="pad on-dark" id="global">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <span class="eyebrow">02 — Outbound &amp; global</span>
+        <h2 class="sec-h">
+          <span class="ko">해외는 <span class="hl">호주 · 지중해 크루즈 · 동남아</span>로</span>
+          <span class="en">Outbound: <span class="hl">Australia, Mediterranean, Vietnam</span></span>
+        </h2>
+        <p class="sec-p">
+          <span class="ko">단체 패키지를 그대로 파는 대신 목적과 예산에 맞춰 다시 짭니다. 항공권은 별도로 안내하고, 지상 일정과 선실·리조트만 정찰제로 제안합니다.</span>
+          <span class="en">Not off-the-shelf group packages. Programs are rebuilt around your purpose and budget; flights are quoted separately, and only ground arrangements, cabins and resorts are priced up front.</span>
+        </p>
+      </div>
+
+      <div class="gd-grid">
+
+        <article class="gd feat rv">
+          <div class="ph"><span class="lb">Australia</span><img src="assets/australia-brisbane.jpg" alt="브리즈번 사우스뱅크의 강변"></div>
+          <div class="bd">
+            <h3><span class="ko">브리즈번·골드코스트<br>로컬 감성 프라이빗 3박 4일</span><span class="en">Brisbane &amp; Gold Coast<br>Private Curation, 3N4D</span></h3>
+            <span class="enname">Griffith Alumni Curation · Ground only</span>
+            <p>
+              <span class="ko">사우스뱅크의 강변, 제임스 스트리트의 로스터리와 갤러리, 버레이헤즈의 헤드랜드까지. 그리피스 대학교에서 이벤트·호텔경영을 전공한 대표가 동선을 직접 짭니다. 숙소 한 곳에 짐을 두고 오가는 4일, 항공권은 별도입니다.</span>
+              <span class="en">South Bank riverside, the roasteries and galleries of James Street, and the Burleigh Heads headland — routed by our CEO, a Griffith University event and hotel management graduate. Four days from one hotel base; flights are separate.</span>
+            </p>
+            <p>
+              <span class="ko">사흘로 두 도시를 나누고 하루는 비워 둡니다. 그 하루는 아이와 함께면 수영장, 혼자면 갤러리와 서점으로 채우시면 됩니다.</span>
+              <span class="en">Three days are split between the two cities and one stays open — a pool day with children, or galleries and bookshops if you are on your own.</span>
+            </p>
+            <div class="chips">
+              <span class="ko">2–6인 프라이빗</span><span class="en">Private 2–6</span>
+              <span class="ko">4성 숙소 3박</span><span class="en">3 nights, 4-star</span>
+              <span class="ko">전용 차량 · 한국어</span><span class="en">Car &amp; Korean guide</span>
+              <span class="ko">항공 별도</span><span class="en">Flights separate</span>
+            </div>
+            <div class="ft">
+              <div class="pr"><span class="ko">1인 지상비 · 4인 예약 시</span><span class="en">Per person, ground · 4 guests</span><b>₩2,690,000<span class="sm">~</span></b></div>
+              <div style="display:flex;gap:6px;flex:none">
+                <button type="button" class="go line" data-open="australia"><span class="ko">일정 보기</span><span class="en">Details</span></button>
+                <button type="button" class="go" data-inq="australia"><span class="ko">문의</span><span class="en">Ask</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="gd rv">
+          <div class="ph"><span class="lb">Europe cruise</span><img src="assets/eu-cruise.jpg" alt="지중해를 지나는 크루즈 선박"></div>
+          <div class="bd">
+            <h3><span class="ko">지중해 크루즈 신혼여행 7박 8일</span><span class="en">Mediterranean Cruise Honeymoon, 7N8D</span></h3>
+            <span class="enname">Barcelona departure · Spain · Italy · France</span>
+            <p>
+              <span class="ko">바르셀로나에서 출발해 스페인·이탈리아·프랑스를 도는 7박. 발코니 선실과 올인클루시브 다이닝, 기항지마다 프라이빗 큐레이션을 붙여 가성비와 격을 함께 가져갑니다.</span>
+              <span class="en">Seven nights from Barcelona through Spain, Italy and France — balcony cabin, all-inclusive dining and private curation at each port, balancing value with comfort.</span>
+            </p>
+            <div class="chips">
+              <span class="ko">7박 8일</span><span class="en">7N8D</span>
+              <span class="ko">발코니 선실</span><span class="en">Balcony cabin</span>
+              <span class="ko">올인클루시브</span><span class="en">All-inclusive</span>
+              <span class="ko">항공 별도</span><span class="en">Flights separate</span>
+            </div>
+            <div class="ft">
+              <div class="pr"><span class="ko">1인 · 2인 기준</span><span class="en">Per person, 2 guests</span><b>₩2,980,000<span class="sm">~</span></b></div>
+              <div style="display:flex;gap:6px;flex:none">
+                <button type="button" class="go line" data-open="mediterranean"><span class="ko">일정 보기</span><span class="en">Details</span></button>
+                <button type="button" class="go" data-inq="mediterranean"><span class="ko">문의</span><span class="en">Ask</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="gd rv">
+          <div class="ph"><span class="lb">Vietnam</span><img src="assets/vietnam-nhatrang.jpg" alt="나트랑 리조트의 인피니티 풀"></div>
+          <div class="bd">
+            <h3><span class="ko">나트랑 리조트 &amp; My Travel Story 3박 5일</span><span class="en">Nha Trang Resort &amp; My Travel Story, 3N5D</span></h3>
+            <span class="enname">Value premium resort · Travel book included</span>
+            <p>
+              <span class="ko">리조트의 인피니티 풀과 프라이빗 비치에서 쉬고, 여행이 끝나면 한 권의 책으로. 사진과 질문지로 기록을 모아 《My Travel Story》로 출간합니다.</span>
+              <span class="en">Rest by the infinity pool and private beach, then take the trip home as a book — photos and answers collected on the way and published as your own My Travel Story.</span>
+            </p>
+            <div class="chips">
+              <span class="ko">5성 리조트 3박</span><span class="en">3 nights, 5-star</span>
+              <span class="ko">공항 픽업</span><span class="en">Airport transfer</span>
+              <span class="ko">여행책 포함</span><span class="en">Travel book</span>
+              <span class="ko">항공 별도</span><span class="en">Flights separate</span>
+            </div>
+            <div class="ft">
+              <div class="pr"><span class="ko">1인 · 2인 기준</span><span class="en">Per person, 2 guests</span><b>₩1,190,000<span class="sm">~</span></b></div>
+              <div style="display:flex;gap:6px;flex:none">
+                <button type="button" class="go line" data-open="nhatrang"><span class="ko">일정 보기</span><span class="en">Details</span></button>
+                <button type="button" class="go" data-inq="nhatrang"><span class="ko">문의</span><span class="en">Ask</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="sec-note">
+        <span class="ko">항공권은 포함하지 않으며 발권 시점 운임으로 별도 안내합니다. 표시 금액은 2026년 12월 기준 1인 제안가이고, 출발일·선실 등급·리조트·환율에 따라 달라집니다. 사진은 분위기를 위한 연출 이미지입니다.</span>
+        <span class="en">Flights are not included and are quoted at the fare of the booking date. Prices are per-person proposals as of December 2026 and vary with dates, cabin class, resort and exchange rate. Photographs are illustrative.</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- ==================== PRIVATE ==================== -->
+  <section class="pad on-dark" id="private">
+    <div class="wrap">
+      <div class="sec-head rv" style="max-width:620px">
+        <span class="eyebrow">03 — Private &amp; VIP</span>
+        <h2 class="sec-h">
+          <span class="ko">대형 패키지 대신,<br>소수가 온전히 쓰는 부산</span>
+          <span class="en">Not group packages.<br>Busan, reserved for a few.</span>
+        </h2>
+        <p class="sec-p">
+          <span class="ko">같은 장소도 누구와, 어떤 속도로 가느냐에 따라 전혀 다른 여행이 됩니다. 일정은 매번 새로 씁니다.</span>
+          <span class="en">The same city becomes a different journey depending on who you are with and how fast you move. So we write the itinerary anew each time.</span>
+        </p>
+      </div>
+
+      <div class="pv-list">
+        <div class="pv-item rv">
+          <span class="pv-no">01</span>
+          <div>
+            <h3><span class="ko">프라이빗이 기본</span><span class="en">Private by default</span></h3>
+            <span class="sub">Private by design</span>
+            <p><span class="ko">정해진 코스를 그대로 따르지 않습니다. 인원·취향·식이·언어·이동 속도에 맞춰 일정을 다시 짭니다.</span>
+            <span class="en">No fixed route to follow blindly. The plan is rebuilt around your party, taste, diet, language and pace.</span></p>
+          </div>
+        </div>
+        <div class="pv-item rv">
+          <span class="pv-no">02</span>
+          <div>
+            <h3><span class="ko">VIP · 비즈니스 의전</span><span class="en">VIP &amp; business protocol</span></h3>
+            <span class="sub">Protocol &amp; discretion</span>
+            <p><span class="ko">공항 픽업과 의전, 전용 차량, 기업·기관 방문 동선까지. 조용하고 정확하게 움직입니다.</span>
+            <span class="en">Airport pickup and protocol, private cars, and visit routes for companies and institutions — quiet and precise.</span></p>
+          </div>
+        </div>
+        <div class="pv-item rv">
+          <span class="pv-no">03</span>
+          <div>
+            <h3><span class="ko">목적이 있는 여행</span><span class="en">Travel with a purpose</span></h3>
+            <span class="sub">Special purpose</span>
+            <p><span class="ko">K-뷰티, 로컬 아트, 여행책 출간, 대학·기업 연수. 목적이 분명한 여행을 설계합니다.</span>
+            <span class="en">K-beauty, local art, publishing your travel book, university and corporate study programs — journeys with a reason.</span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== WHY ==================== -->
+  <section class="pad why" id="why">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <span class="eyebrow">04 — Why LINSK</span>
+        <h2 class="sec-h">
+          <span class="ko">왜 LINSK Travel인가</span>
+          <span class="en">Why LINSK Travel</span>
+        </h2>
+        <p class="sec-p">
+          <span class="ko">여행사 라이선스, 기획 경험, 출판사, 그리고 두 개의 언어. 한 팀 안에 다 있습니다.</span>
+          <span class="en">A travel licence, event planning, a publishing house and two languages — all in one team.</span>
+        </p>
+      </div>
+
+      <div class="why-grid">
+        <div class="why-item rv">
+          <span class="why-no">01</span>
+          <div>
+            <h3><span class="ko">정식 등록 여행사</span><span class="en">A licensed travel agency</span></h3>
+            <p><span class="ko">국내외여행업 제2026-000007호(2026.10.30 등록). 국내 여행은 물론 해외·크루즈 패키지까지 직접 기획하고 판매할 수 있는 법인 여행사입니다.</span>
+            <span class="en">Registered for domestic and international travel (No. 2026-000007, 30 Oct 2026). A corporate agency that can plan and sell domestic trips as well as overseas and cruise packages.</span></p>
+          </div>
+        </div>
+        <div class="why-item rv">
+          <span class="why-no">02</span>
+          <div>
+            <h3><span class="ko">기획부터 현장까지</span><span class="en">From plan to pavement</span></h3>
+            <p><span class="ko">국제회의 기획(PCO)과 기업·기관 프로그램을 운영해 온 경험, 부산 대학·기관 네트워크. 일정표에 없는 변수까지 미리 준비합니다.</span>
+            <span class="en">Experience running international conferences (PCO) and corporate programs, plus a network across Busan's universities and institutions. We prepare for what the itinerary does not show.</span></p>
+          </div>
+        </div>
+        <div class="why-item rv">
+          <span class="why-no">03</span>
+          <div>
+            <h3><span class="ko">자체 출판사</span><span class="en">Our own publishing house</span></h3>
+            <p><span class="ko">린스크북스가 함께 있어 여행이 책이 됩니다. 전자책, 교보 POD, 아마존 출간까지 한 팀에서 처리합니다.</span>
+            <span class="en">LINSK Books turns a journey into a book — e-book, Korean print-on-demand and Amazon publication handled by one team.</span></p>
+          </div>
+        </div>
+        <div class="why-item rv">
+          <span class="why-no">04</span>
+          <div>
+            <h3><span class="ko">한/영 운영</span><span class="en">Korean &amp; English</span></h3>
+            <p><span class="ko">한국어와 영어로 같은 수준의 안내. 모든 프로그램은 외국인 게스트 기준으로 설계합니다.</span>
+            <span class="en">The same standard of guidance in Korean and English. Every program is designed for international guests first.</span></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="license rv">
+        <div class="k">Tourism business licence</div>
+        <div class="n">3290000-CDFI2260022026000007</div>
+        <div class="d"><span class="ko">국내외여행업 제2026-000007호 · 등록일 2026. 10. 30 · (주)린스크</span><span class="en">Domestic &amp; international travel business No. 2026-000007 · registered 30 Oct 2026 · LINSK Co., Ltd.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== COMPANY ==================== -->
+  <section class="pad" id="company">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <span class="eyebrow">05 — Company &amp; partners</span>
+        <h2 class="sec-h">
+          <span class="ko">한 팀 안에 <span class="hl">여행 · 미디어 · 출판 · 행사</span></span>
+          <span class="en">Travel, media, publishing and events — <span class="hl">one team</span></span>
+        </h2>
+        <p class="sec-p">
+          <span class="ko">호텔·크루즈·현지 파트너와 대학·기업 담당자분께, (주)린스크가 어떤 회사인지 한눈에 정리했습니다.</span>
+          <span class="en">For hotels, cruise lines, local partners and university or corporate program managers — who LINSK is, at a glance.</span>
+        </p>
+      </div>
+
+      <div class="cap-grid">
+        <div class="cap rv">
+          <span class="n">01 / Travel</span>
+          <h3>LINSK Travel</h3>
+          <span class="sub">Domestic &amp; international travel</span>
+          <p><span class="ko">국내외여행업 제2026-000007호. 부산 인바운드 프라이빗과 요트·야경 크루즈, 호주·유럽 크루즈·신혼여행·동남아 리조트까지 기획하고 운영합니다.</span>
+          <span class="en">Licensed for domestic and international travel (No. 2026-000007). Busan inbound private tours and yacht cruises, plus Australia, European cruises, honeymoons and Southeast Asia resorts.</span></p>
+          <span class="tagline">Licence No. 2026-000007</span>
+        </div>
+        <div class="cap rv">
+          <span class="n">02 / Media</span>
+          <h3>LINSK GLOBAL · Busan Global</h3>
+          <span class="sub">Magazine &amp; global media</span>
+          <p><span class="ko">자체 매거진과 한·영 블로그, 뉴스레터를 운영합니다. 호텔·리조트·로컬 브랜드의 스토리를 직접 취재해 발행합니다.</span>
+          <span class="en">Our own magazine, Korean and English blog and newsletter. We report and publish the stories of hotels, resorts and local brands ourselves.</span></p>
+          <span class="tagline">Editorial in Korean &amp; English</span>
+        </div>
+        <div class="cap rv">
+          <span class="n">03 / Publishing</span>
+          <h3>린스크북스 · My Travel Story</h3>
+          <span class="sub">Publishing house</span>
+          <p><span class="ko">출판사를 함께 운영합니다. 고객과 브랜드의 여정을 인터뷰와 사진으로 정리해 실제 도서와 스토리북으로 출간합니다.</span>
+          <span class="en">A publishing house in the same team. A journey becomes a real book or story book, edited from interviews and photographs.</span></p>
+          <span class="tagline">E-book · print-on-demand</span>
+        </div>
+        <div class="cap rv">
+          <span class="n">04 / MICE</span>
+          <h3><span class="ko">국제행사 · 단체 송객</span><span class="en">International events &amp; groups</span></h3>
+          <span class="sub">10 years of PCO</span>
+          <p><span class="ko">국제회의 기획(PCO) 10년. 기업·대학 연수와 국제행사 운영 경험으로 단체 일정과 B2B 파트너십을 맡습니다.</span>
+          <span class="en">Ten years of PCO work — group itineraries and B2B partnerships grounded in corporate, university and international event operations.</span></p>
+          <span class="tagline">Corporate · university programs</span>
+        </div>
+      </div>
+
+      <div class="ceo rv">
+        <div class="col1">
+          <span class="k">Representative</span>
+          <h3>남지혜 <span style="font-weight:600;color:var(--ink-3);font-size:12px;letter-spacing:0">Nam Jihye</span></h3>
+          <span class="role"><span class="ko">(주)린스크 대표 · 출판사 린스크북스 대표</span><span class="en">CEO, LINSK Co., Ltd. · Publisher, LINSK Books</span></span>
+          <a class="mail" href="mailto:info@linsk.co.kr?subject=Partnership%20enquiry%20%C2%B7%20LINSK%20Travel">info@linsk.co.kr</a>
+        </div>
+        <div class="col2">
+          <dl>
+            <div>
+              <dt><span class="ko">학계</span><span class="en">Academia</span></dt>
+              <dd><span class="ko">국제학 박사 · 부산대학교 국제대학원, 영산대학교 호텔컨벤션학과 겸임교수 (관광·MICE·이벤트)</span><span class="en">PhD in International Studies; adjunct professor at Pusan National University's Graduate School of International Studies and Youngsan University's Hotel &amp; Convention department (tourism, MICE, events).</span></dd>
+            </div>
+            <div>
+              <dt><span class="ko">저서</span><span class="en">Books</span></dt>
+              <dd><span class="ko">《AI 시대의 이벤트 기획과 운영》 국문·영문판, 그림에세이 《내 안에 피어나는 꽃을 믿어》</span><span class="en">Author of Event Planning and Operations in the AI Era (Korean and English editions) and the illustrated essay I Believe in the Flowers Blooming Inside Me.</span></dd>
+            </div>
+            <div>
+              <dt><span class="ko">전공</span><span class="en">Study</span></dt>
+              <dd><span class="ko">그리피스 대학교 이벤트·호텔경영 학사</span><span class="en">Bachelor of Event and Hotel Management, Griffith University.</span></dd>
+            </div>
+            <div>
+              <dt><span class="ko">경력</span><span class="en">Career</span></dt>
+              <dd><span class="ko">국제회의 기획(PCO) 10년 · (주)린스크 대표</span><span class="en">Ten years in PCO and international event planning; CEO of LINSK Co., Ltd.</span></dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+
+      <p class="sec-note">
+        <span class="ko">해외 호텔·크루즈·현지 파트너, 대학·기업 담당자분의 상품 제안과 단가 협의는 info@linsk.co.kr로 보내 주시면 영업일 기준 1일 안에 회신합니다.</span>
+        <span class="en">Hotels, cruise lines, local partners and university or corporate program managers: send proposals and rate discussions to info@linsk.co.kr and we reply within one business day.</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- ==================== PROCESS ==================== -->
+  <section class="pad" id="process">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <span class="eyebrow">06 — How it works</span>
+        <h2 class="sec-h"><span class="ko">진행 방식</span><span class="en">How it works</span></h2>
+      </div>
+      <div class="steps">
+        <div class="step rv">
+          <span class="no">STEP 01</span>
+          <h3><span class="ko">문의</span><span class="en">Enquiry</span></h3>
+          <p><span class="ko">날짜·인원·관심 상품과 식이, 가이드 언어를 알려주세요.</span><span class="en">Tell us your dates, party, the tour you like, your diet and guide language.</span></p>
+        </div>
+        <div class="step rv">
+          <span class="no">STEP 02</span>
+          <h3><span class="ko">일정표 · 견적</span><span class="en">Draft &amp; estimate</span></h3>
+          <p><span class="ko">일정 초안과 예상 견적을 정리해 회신합니다. 조정은 그다음에.</span><span class="en">We send a draft itinerary and an estimate. Adjustments come after that.</span></p>
+        </div>
+        <div class="step rv">
+          <span class="no">STEP 03</span>
+          <h3><span class="ko">확정 · 동행</span><span class="en">Confirm &amp; travel</span></h3>
+          <p><span class="ko">계약과 결제로 확정되면, 현장에서 담당자가 함께 움직입니다.</span><span class="en">Once confirmed by contract and payment, our team moves with you on the ground.</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CTA ==================== -->
+  <section class="cta-band" id="contact">
+    <div class="wrap cta-in">
+      <div>
+        <h2>
+          <span class="ko">날짜와 인원만 알려주세요.<br>나머지는 저희가 짭니다.</span>
+          <span class="en">Tell us your dates and party size.<br>We will write the rest.</span>
+        </h2>
+        <p>
+          <span class="ko">문의를 남기면 국문·영문 일정 초안과 예상 견적을 바로 확인하실 수 있습니다.</span>
+          <span class="en">Leave an enquiry and you will see a draft itinerary and estimate in Korean and English right away.</span>
+        </p>
+        <a class="cta-mail" href="mailto:info@linsk.co.kr?subject=Travel%20enquiry%20%C2%B7%20LINSK%20Travel">info@linsk.co.kr</a>
+      </div>
+      <div class="acts">
+        <button type="button" class="btn pink" data-inq=""><span class="ko">맞춤 견적 문의</span><span class="en">Request a quote</span></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="ft">
+    <div class="wrap">
+      <div class="brand">
+        <svg class="mk" viewBox="0 0 32 32" fill="none" aria-hidden="true" style="width:24px;height:24px">
+          <rect x="1" y="1" width="30" height="30" rx="8" stroke="rgba(255,255,255,.22)"/>
+          <path d="M8 23V9" stroke="#E7EEF6" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M8 23h9" stroke="#E7EEF6" stroke-width="2.4" stroke-linecap="round"/>
+          <circle cx="21.5" cy="11" r="2.6" fill="#FF1E8A"/>
+        </svg>
+        <span class="bm"><b style="color:#E7EEF6">LINSK</b><i>TRAVEL</i></span>
+      </div>
+      <p class="tag-line">
+        <span class="ko">부산 인바운드 · 프라이빗 &amp; 소그룹 · K&#8209;뷰티 · 요트·크루즈 · 호주·유럽 크루즈·신혼 · 동남아 리조트 · 여행책 출간</span>
+        <span class="en">Busan inbound · private &amp; small group · K-beauty · yacht &amp; cruise · Australia · European cruise &amp; honeymoon · Southeast Asia resorts · travel books</span>
+      </p>
+
+      <div class="ft-grid">
+        <div>
+          <h4>Company</h4>
+          <dl>
+            <div><dt class="ko">법인명</dt><dt class="en">Company</dt><dd><span class="ko">주식회사 린스크</span><span class="en">LINSK Co., Ltd.</span></dd></div>
+            <div><dt class="ko">대표</dt><dt class="en">CEO</dt><dd><span class="ko">남지혜</span><span class="en">Nam Jihye</span></dd></div>
+            <div><dt class="ko">사업자번호</dt><dt class="en">Business No.</dt><dd>195-88-03676</dd></div>
+          </dl>
+        </div>
+        <div>
+          <h4>Licence</h4>
+          <dl>
+            <div><dt class="ko">여행업</dt><dt class="en">Travel</dt><dd><span class="ko">국내외여행업 제2026-000007호</span><span class="en">Domestic &amp; international travel No. 2026-000007</span></dd></div>
+            <div><dt class="ko">등록일</dt><dt class="en">Registered</dt><dd>2026-10-30</dd></div>
+          </dl>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <dl>
+            <div><dt class="ko">주소</dt><dt class="en">Office</dt><dd><span class="ko">부산광역시 부산진구 동천로 116, 5층 502호 (전포동, 한신밴)</span><span class="en">502, 5F, 116 Dongcheon-ro, Busanjin-gu, Busan, Korea</span></dd></div>
+            <div><dt class="ko">이메일</dt><dt class="en">Email</dt><dd>info@linsk.co.kr</dd></div>
+          </dl>
+        </div>
+      </div>
+
+      <p class="notice">
+        <span class="ko">표시된 가격과 일정은 시작가·예시이며, 시즌·인원·숙소 등급에 따라 달라집니다. 최종 금액과 조건은 견적서와 계약서로 확정됩니다. 웰니스·의료 연계 프로그램은 외국인 환자 유치 관련 법령과 의료기관 기준에 따라 진행하며, 진료비는 의료기관에 직접 납부합니다.</span>
+        <span class="en">Prices and itineraries shown are starting rates and examples, and vary with season, party size and hotel class. Final terms are confirmed by quotation and contract. Wellness or medical links follow Korean rules on attracting international patients and the standards of the medical institution; treatment fees are paid directly to the hospital.</span>
+      </p>
+      <div class="copy">
+        <span>© 2026 LINSK Co., Ltd.</span>
+        <span class="ko">린스크 트래블은 (주)린스크의 국내외여행업 부문입니다.</span>
+        <span class="en">LINSK Travel is the travel division of LINSK Co., Ltd.</span>
+        <a href="/rights/"><span class="ko">저작권 · 이용 안내</span><span class="en">Copyright &amp; IP policy</span></a>
+      </div>
+    </div>
+  </footer>
+
+</div><!-- /#site -->
+</div><!-- /#frame -->
+
+<!-- ==================== DOCK ==================== -->
+<div class="dock">
+  <div class="lang" role="group" aria-label="Language / 언어">
+    <button type="button" data-setlang="ko" aria-pressed="true">KR</button>
+    <button type="button" data-setlang="en" aria-pressed="false">EN</button>
+  </div>
+  <button type="button" class="dk-cta" data-inq="">
+    <span class="ko">맞춤 견적</span><span class="en">Get a quote</span>
+  </button>
+</div>
+
+<!-- ==================== TOUR MODAL ==================== -->
+<div class="modal" id="tourModal" aria-hidden="true">
+  <div class="modal-bg" data-close="tour"></div>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="tmTitle">
+    <div class="sheet-grab"></div>
+    <div class="sheet-hd">
+      <div class="t">
+        <div class="kicker" id="tmKicker">Tour</div>
+        <h3 id="tmTitle">—</h3>
+      </div>
+      <button type="button" class="x" data-close="tour" aria-label="Close">✕</button>
+    </div>
+    <div class="sheet-bd" id="tmBody"></div>
+  </div>
+</div>
+
+<!-- ==================== INQUIRY MODAL ==================== -->
+<div class="modal" id="inqModal" aria-hidden="true">
+  <div class="modal-bg" data-close="inq"></div>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="iqTitle">
+    <div class="sheet-grab"></div>
+    <div class="sheet-hd">
+      <div class="t">
+        <div class="kicker">Private quote</div>
+        <h3 id="iqTitle"><span class="ko">맞춤 견적 문의</span><span class="en">Request a private quote</span></h3>
+      </div>
+      <button type="button" class="x" data-close="inq" aria-label="Close">✕</button>
+    </div>
+    <div class="sheet-bd">
+      <form id="inqForm" novalidate>
+        <div class="field">
+          <label for="f-tour"><span class="ko">관심 상품</span><span class="en">Tour</span></label>
+          <select class="inp" id="f-tour">
+            <option value="beauty" data-ko="K-뷰티 &amp; 웰니스 부산 (3박 4일)" data-en="K-Beauty &amp; Wellness Busan (3N4D)">K-뷰티 &amp; 웰니스 부산 (3박 4일)</option>
+            <option value="story" data-ko="나의 부산 여행 이야기 (3박 4일)" data-en="My Busan Travel Story (3N4D)">나의 부산 여행 이야기</option>
+            <option value="art" data-ko="부산 로컬 아트 &amp; 크래프트 (반일/원데이)" data-en="Busan Local Art &amp; Craft (half/full day)">부산 로컬 아트 &amp; 크래프트</option>
+            <option value="study" data-ko="글로벌 스터디 &amp; 코퍼레이트 (단체)" data-en="Global Study &amp; Corporate (group)">글로벌 스터디 &amp; 코퍼레이트</option>
+            <option value="cruise" data-ko="부산 프라이빗 요트·야경 크루즈 (1일)" data-en="Busan Private Yacht &amp; Night Cruise (1 day)">부산 프라이빗 요트·야경 크루즈 (1일)</option>
+            <option value="australia" data-ko="브리즈번·골드코스트 3박 4일 (지상비)" data-en="Brisbane &amp; Gold Coast 3N4D (ground only)">브리즈번·골드코스트 3박 4일</option>
+            <option value="mediterranean" data-ko="지중해 크루즈 신혼여행 7박 8일" data-en="Mediterranean Cruise Honeymoon 7N8D">지중해 크루즈 신혼여행 7박 8일</option>
+            <option value="nhatrang" data-ko="나트랑 리조트 &amp; My Travel Story 3박 5일" data-en="Nha Trang Resort &amp; My Travel Story 3N5D">나트랑 리조트 &amp; My Travel Story</option>
+            <option value="custom" data-ko="맞춤 설계 (정하지 못함)" data-en="Custom program (not decided)">맞춤 설계</option>
+          </select>
+        </div>
+
+        <div class="row2">
+          <div class="field">
+            <label for="f-date"><span class="ko">희망 날짜</span><span class="en">Preferred dates</span><span class="opt ko">모르면 비워두세요</span><span class="opt en">leave blank if unsure</span></label>
+            <input class="inp" type="date" id="f-date">
+          </div>
+          <div class="field">
+            <label for="f-pax"><span class="ko">인원</span><span class="en">Guests</span></label>
+            <input class="inp" type="number" id="f-pax" min="1" max="60" value="2" inputmode="numeric">
+          </div>
+        </div>
+
+        <div class="field">
+          <span class="flabel"><span class="ko">가이드 언어</span><span class="en">Guide language</span><span class="opt ko">복수 선택 가능</span><span class="opt en">multiple choice</span></span>
+          <div class="chips" id="langChips">
+            <button type="button" class="chip" data-guide="en" aria-pressed="true">English</button>
+            <button type="button" class="chip" data-guide="kr" aria-pressed="false">한국어</button>
+            <button type="button" class="chip" data-guide="jp" aria-pressed="false">日本語</button>
+            <button type="button" class="chip" data-guide="cn" aria-pressed="false">中文</button>
+          </div>
+        </div>
+
+        <div class="field">
+          <span class="flabel"><span class="ko">식이 요청</span><span class="en">Dietary needs</span></span>
+          <div class="chips" id="dietChips">
+            <button type="button" class="chip" data-diet="vegan" aria-pressed="false"><span class="ko">비건</span><span class="en">Vegan</span></button>
+            <button type="button" class="chip" data-diet="halal" aria-pressed="false"><span class="ko">할랄</span><span class="en">Halal</span></button>
+            <button type="button" class="chip" data-diet="nonalc" aria-pressed="false"><span class="ko">무알콜</span><span class="en">No alcohol</span></button>
+            <button type="button" class="chip" data-diet="veg" aria-pressed="false"><span class="ko">채식</span><span class="en">Vegetarian</span></button>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="f-dietmemo"><span class="ko">식이·알레르기 메모</span><span class="en">Allergies or other notes</span><span class="opt ko">선택</span><span class="opt en">optional</span></label>
+          <input class="inp" type="text" id="f-dietmemo" data-ph-ko="예: 견과류 알레르기, 돼지고기 제외" data-ph-en="e.g. nut allergy, no pork">
+        </div>
+
+        <div class="row2">
+          <div class="field">
+            <label for="f-name"><span class="ko">이름</span><span class="en">Name</span><span class="opt ko">선택</span><span class="opt en">optional</span></label>
+            <input class="inp" type="text" id="f-name" autocomplete="name" data-ph-ko="홍길동" data-ph-en="Your name">
+          </div>
+          <div class="field">
+            <label for="f-email"><span class="ko">회신 이메일</span><span class="en">Email</span><span class="opt ko">선택</span><span class="opt en">optional</span></label>
+            <input class="inp" type="email" id="f-email" autocomplete="email" data-ph-ko="you@example.com" data-ph-en="you@example.com">
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="f-note"><span class="ko">요청사항</span><span class="en">Anything else</span><span class="opt ko">선택</span><span class="opt en">optional</span></label>
+          <textarea class="inp" id="f-note" data-ph-ko="예: 아이 동반, 기념일, 기업 미팅 1건 포함" data-ph-en="e.g. travelling with a child, anniversary, one company meeting"></textarea>
+        </div>
+
+        <p class="form-note">
+          <span class="ko">입력한 내용은 이 기기에만 저장되며, 문의 회신 목적으로만 사용합니다. 아래에서 일정 초안과 예상 견적을 바로 만들어 드립니다.</span>
+          <span class="en">What you enter is saved on this device only and used to answer your enquiry. A draft itinerary and estimate are generated below.</span>
+        </p>
+
+        <div style="margin-top:14px">
+          <button type="submit" class="btn pink full" id="genBtn"><span class="ko">일정표 · 예상 견적 만들기</span><span class="en">Build itinerary &amp; estimate</span><span class="ar">→</span></button>
+        </div>
+      </form>
+
+      <div class="q-wrap" id="qWrap" hidden>
+        <div class="q-head">
+          <span class="lbl"><span class="ko">일정 초안 · 예상 견적</span><span class="en">Draft itinerary &amp; estimate</span></span>
+          <div class="qtabs" role="group" aria-label="Quote language">
+            <button type="button" data-qtab="ko" aria-pressed="true">KR</button>
+            <button type="button" data-qtab="en" aria-pressed="false">EN</button>
+          </div>
+        </div>
+        <div id="qDoc" aria-live="polite"></div>
+        <div class="q-acts">
+          <button type="button" class="btn line" id="copyBtn"><span class="ko">문의 문장</span><span class="en">Inquiry text</span></button>
+          <a class="btn pink" id="sendPickle" href="mailto:info@linsk.co.kr"><span class="ko">이 견적으로 메일 문의</span><span class="en">Email this quote</span></a>
+        </div>
+        <div class="copybox" id="copyBox" hidden>
+          <p class="hint"><span class="ko">문장을 길게 눌러 복사하거나, 위의 ‘이 견적으로 메일 문의’를 누르세요.</span><span class="en">Press and hold to copy, or use ‘Email this quote’ above.</span></p>
+          <textarea id="copyText" readonly aria-label="Inquiry text"></textarea>
+        </div>
+        <p class="q-saved">
+          <span class="ko">문의 내용이 이 기기에 저장되었습니다. 실제 예약 확정이 아니라 예상 견적입니다.</span>
+          <span class="en">Your enquiry is saved on this device. This is an estimate, not a confirmed booking.</span>
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  document.documentElement.classList.add('js');
+
+  /* ================= data ================= */
+  var TOURS = {
+    beauty: {
+      no:'01',
+      tag:{ko:'인바운드 · 3박 4일 · 프라이빗', en:'Inbound · 3N4D · Private'},
+      route:'GIMHAE → HAEUNDAE → JEONPO → GAMCHEON',
+      title:{ko:'K-뷰티 & 웰니스 부산', en:'K-Beauty & Wellness Busan'},
+      lead:{
+        ko:'도착 다음 날부터 뷰티 스튜디오와 스파, 로컬 미식으로 이어지는 3박 4일. 피부 컨디션과 체력에 맞춰 속도를 조절하고, 모든 이동은 전용 차량으로 합니다.',
+        en:'Four days of beauty studios, spa and local food, starting the morning after arrival. The pace follows your skin and energy, and every transfer is by private car.'
+      },
+      price:{type:'pp', cur:'USD', min:790, max:1090, unit:{ko:'1인', en:'per person'}},
+      dayLabel:'DAY',
+      days:[
+        {t:{ko:'도착 · 해운대',en:'Arrival · Haeundae'}, l:{
+          ko:['김해공항 픽업, 해운대 호텔 체크인','웰컴 디너 — 부산 로컬 미식','광안리 야경 산책 (선택)'],
+          en:['Gimhae airport pickup, check-in in Haeundae','Welcome dinner — Busan local table','Optional night walk at Gwangalli']}},
+        {t:{ko:'뷰티 데이',en:'Beauty day'}, l:{
+          ko:['헤어·메이크업 스튜디오','퍼스널 컬러 진단','스킨케어 & 스파','전포 카페거리 산책'],
+          en:['Hair and makeup studio','Personal colour analysis','Skincare and spa','Walk through Jeonpo café street']}},
+        {t:{ko:'웰니스 · 로컬',en:'Wellness & local'}, l:{
+          ko:['요가 또는 온천 (선택)','감천문화마을 골목 산책','국제시장 미식 산책'],
+          en:['Yoga or a Korean spa (optional)','Gamcheon culture village walk','Food walk at Gukje market']}},
+        {t:{ko:'출국',en:'Departure'}, l:{
+          ko:['해운대 자유 시간','호텔 체크아웃, 공항 이동'],
+          en:['Free time in Haeundae','Check-out and airport transfer']}}
+      ],
+      inc:{ko:['해운대 4성급 숙소 3박 (2인 1실)','공항 픽업 · 전용 차량','뷰티 스튜디오 3종 체험','로컬 미식 4회','가이드 동행','여행자 보험'],
+           en:['3 nights, 4-star hotel in Haeundae (twin)','Airport pickup and private car','Three beauty studio sessions','Four local meals','Guide throughout','Travel insurance']},
+      exc:{ko:['항공권 · 비자','개인 경비 · 선택 관광','주류 · 쇼핑'],
+           en:['Flights and visa','Personal expenses and optional tours','Alcohol and shopping']},
+      notes:{ko:['인원과 시즌에 따라 견적이 달라집니다.','검진·진료 연계를 원하시면 외국인 환자 유치 관련 법령에 따라 의료기관과 직접 진행하고, 진료비는 의료기관에 직접 납부합니다.'],
+             en:['Quotes vary with party size and season.','If you want a health check or treatment, it is arranged directly with the clinic under Korean rules for international patients, and fees are paid to the clinic.']}
+    },
+    story: {
+      no:'02',
+      tag:{ko:'인바운드 · 3박 4일 · 출간 연계', en:'Inbound · 3N4D · Book'},
+      route:'JEONPO → GAMCHEON → GWANGALLI',
+      title:{ko:'나의 부산 여행 이야기', en:'My Busan Travel Story'},
+      lead:{
+        ko:'여행 중에 사진과 질문지로 기록을 모으고, 마지막 날 서로에게 편지를 씁니다. 귀국한 뒤 그 기록이 나만의 여행책 한 권이 됩니다.',
+        en:'Collect photos and answers while you travel, and write a letter to each other on the last day. After you fly home, the record becomes a book of your own.'
+      },
+      price:{type:'pp', cur:'KRW', min:290000, max:0, unit:{ko:'1인', en:'per person'}},
+      dayLabel:'DAY',
+      days:[
+        {t:{ko:'기록 시작',en:'The record begins'}, l:{
+          ko:['도착, 전포 산책','첫 질문지와 사진 기록','로컬 저녁 식사'],
+          en:['Arrival and a walk in Jeonpo','First questions and photo notes','Local dinner']}},
+        {t:{ko:'골목과 사람',en:'Alleys and people'}, l:{
+          ko:['감천문화마을 골목 산책','동네 공방 방문','여행 중 인터뷰'],
+          en:['Gamcheon village walk','Neighbourhood craft studio','An interview along the way']}},
+        {t:{ko:'바다와 저녁',en:'Sea and evening'}, l:{
+          ko:['광안리 해변, 스냅 촬영','마무리 질문지 작성','바다 앞 저녁'],
+          en:['Gwangalli beach and a photo session','Final questions','Dinner by the sea']}},
+        {t:{ko:'편지',en:'The letter'}, l:{
+          ko:['마지막 날, 서로에게 쓰는 편지','귀국 — 이후 원고·표지 작업'],
+          en:['A letter to each other on the last day','Fly home — manuscript and cover follow']}}
+      ],
+      inc:{ko:['로컬 투어 3일','여행 기록 키트 (질문지·사진 가이드)','마무리 인터뷰','전자책 1부','표지 템플릿'],
+           en:['Three days of local touring','Story kit (questions and photo guide)','Closing interview','One e-book','Cover template']},
+      exc:{ko:['숙소 · 항공권 (별도로 연결 가능)','POD 실물책 인쇄비','아마존 출간 비용'],
+           en:['Hotel and flights (can be added)','Print-on-demand printing cost','Amazon publication costs']},
+      notes:{ko:['3박 4일 기준이며 5박 6일로 늘릴 수 있습니다.','여행책은 전자책 기본, 실물책(POD)·아마존 출간은 옵션입니다.'],
+             en:['Based on 3 nights; can extend to 5 nights.','The book is an e-book by default; print-on-demand and Amazon publication are options.']}
+    },
+    art: {
+      no:'03',
+      tag:{ko:'반일 / 원데이 · 프라이빗', en:'Half / full day · Private'},
+      route:'HAEUNDAE → JEONPO → GAMCHEON',
+      title:{ko:'부산 로컬 아트 & 크래프트', en:'Busan Local Art & Craft Tour'},
+      lead:{
+        ko:'해운대의 바다, 전포의 공방, 감천의 골목. 차로 짧게, 걸어서 천천히. 마지막에 동네 공방에서 공예 체험 한 번을 곁들입니다.',
+        en:'The sea at Haeundae, the studios of Jeonpo, the alleys of Gamcheon — short hops by car, slow stretches on foot, and one craft session at a neighbourhood studio.'
+      },
+      price:{type:'pp', cur:'KRW', min:150000, max:0, unit:{ko:'1인', en:'per person'}},
+      dayLabel:'STOP',
+      days:[
+        {t:{ko:'해운대',en:'Haeundae'}, l:{
+          ko:['블루라인파크 해변열차','미포 골목 산책'],
+          en:['Blue Line Park beach train','Walk through Mipo alleys']}},
+        {t:{ko:'전포',en:'Jeonpo'}, l:{
+          ko:['공방과 아트숍','카페거리에서 짧은 휴식'],
+          en:['Craft studios and art shops','A short break on café street']}},
+        {t:{ko:'감천',en:'Gamcheon'}, l:{
+          ko:['감천문화마을 골목','사진을 남기는 언덕'],
+          en:['Gamcheon culture village','The hill where photos stay']}},
+        {t:{ko:'공방 체험',en:'Craft session'}, l:{
+          ko:['도자·가죽·드로잉 중 선택','재료비 포함, 완성품은 가지고 귀가'],
+          en:['Choose ceramics, leather or drawing','Materials included; take your piece home']}}
+      ],
+      inc:{ko:['한/영 가이드 동행','공방 체험 1회 (재료비 포함)','이동 안내','음료 1회'],
+           en:['Korean or English guide','One craft session, materials included','Transport guidance','One drink']},
+      exc:{ko:['차량 이용 (옵션, 별도 견적)','식사','개인 구매'],
+           en:['Private car (optional, quoted separately)','Meals','Personal purchases']},
+      notes:{ko:['반일 4시간 / 원데이 7시간 중 선택합니다.','체험 종류와 공방은 예약 가능한 일정에 따라 정해집니다.'],
+             en:['Choose a 4-hour half day or a 7-hour full day.','The studio and craft depend on availability on your date.']}
+    },
+    study: {
+      no:'04',
+      tag:{ko:'대학·기관·기업 · 맞춤', en:'University · agency · company'},
+      route:'UNIVERSITY → AGENCY → COMPANY',
+      title:{ko:'글로벌 스터디 & 코퍼레이트 투어', en:'Global Study & Corporate Tour'},
+      lead:{
+        ko:'외국인 유학생, 해외 바이어, 대학·기관·기업 연수를 위한 부산 프로그램. 방문 목적에 맞춰 기관 섭외와 문화 체험, MICE 일정을 함께 설계합니다.',
+        en:'Busan programs for international students, overseas buyers and university, agency or corporate delegations — visits, cultural sessions and MICE built around your purpose.'
+      },
+      price:{type:'group', cur:'KRW', min:5000000, max:0, unit:{ko:'단체', en:'per group'}},
+      dayLabel:'DAY',
+      days:[
+        {t:{ko:'오리엔테이션',en:'Orientation'}, l:{
+          ko:['공항 픽업, 숙소 이동','부산·프로그램 브리핑'],
+          en:['Airport pickup and hotel transfer','Briefing on Busan and the program']}},
+        {t:{ko:'기관 · 기업 방문',en:'Visits'}, l:{
+          ko:['대학·기관·기업 미팅','통역 동행'],
+          en:['Meetings with universities, agencies or companies','Interpreter throughout']}},
+        {t:{ko:'문화 · 산업 탐방',en:'Culture & industry'}, l:{
+          ko:['부산의 산업·문화 현장 방문','간담회'],
+          en:['Visits to industry and culture sites','Discussion session']}},
+        {t:{ko:'마무리',en:'Wrap-up'}, l:{
+          ko:['결과 공유','출국'],
+          en:['Share outcomes','Departure']}}
+      ],
+      inc:{ko:['일정 설계','기관·기업 섭외 협의','통역','전용 차량','식사·숙소 (견적에 포함)','결과 리포트'],
+           en:['Program design','Coordination of institutional visits','Interpreting','Private coaches','Meals and hotels (included in quote)','Outcome report']},
+      exc:{ko:['항공권 · 비자','개인 경비'],
+           en:['Flights and visa','Personal expenses']},
+      notes:{ko:['20인 이상 단체 기준의 시작가입니다.','방문 기관 섭외와 일정은 목적에 따라 조정됩니다.'],
+             en:['Starting rate for groups of 20 or more.','Visits and schedule are adjusted to your purpose.']}
+    },
+    cruise: {
+      no:'05',
+      tag:{ko:'인바운드 · 1일 · 프라이빗', en:'Inbound · 1 day · Private'},
+      route:'HAEUNDAE MARINA → SUYEONG BAY → GWANGAN BRIDGE',
+      title:{ko:'부산 프라이빗 요트·야경 크루즈 & K-뷰티', en:'Busan Private Yacht & Night Cruise with K-Beauty'},
+      lead:{
+        ko:'수영만의 낮 항해와 광안대교의 밤 항해를 하루에 담았습니다. 사이에 퍼스널컬러와 스파, 비건·할랄 로컬 미식을 넣고 전용 차량과 호스트가 함께 움직입니다.',
+        en:'A daytime sail on Suyeong Bay and a night sail under Gwangan Bridge, with personal colour, spa and vegan or halal local dining in between — private car and host throughout.'
+      },
+      facts:{
+        ko:['약 11시간 · 2–6인','요트 60분 · 야경 크루즈 90분','퍼스널컬러 · 스파 90분','비건·할랄 조율'],
+        en:['About 11 hours · 2–6 guests','Yacht 60 min · night cruise 90 min','Personal colour · 90 min spa','Vegan & halal options']
+      },
+      hl:{
+        ko:['해운대 마리나에서 출항해 동백섬과 해운대 앞바다를 도는 프라이빗 요트 60분','해가 진 뒤 광안대교 아래를 지나 광안리 앞바다에서 정박하는 야경 크루즈 90분','퍼스널컬러 진단과 스파, 확인된 비건·할랄 식당으로 짠 점심','크루즈 기항지 승객을 위한 반일 코스(4시간)는 인원·시간에 맞춰 별도 견적'],
+        en:['A private 60-minute yacht sail from Haeundae Marina past Dongbaek Island','A 90-minute night cruise under Gwangan Bridge, anchoring off Gwangalli','Personal colour analysis, spa and a pre-checked vegan or halal lunch','A half-day shore excursion (4 hours) is quoted to your party and timings']
+      },
+      price:{type:'quote', cur:'KRW', min:0, max:0, unit:{ko:'날짜·인원 맞춤 견적', en:'quoted per dates and party'}},
+      dayLabel:'STOP',
+      days:[
+        {t:{ko:'해운대 마리나 · 낮 항해',en:'Haeundae Marina · day sail'}, l:{
+          ko:['전용 차량 픽업, 10:00 출항','동백섬과 해운대 앞바다 60분','선상 음료·스낵 포함'],
+          en:['Private pickup, 10:00 departure','60 minutes past Dongbaek Island','Drinks and snacks on board']}},
+        {t:{ko:'점심 · 뷰티',en:'Lunch · beauty'}, l:{
+          ko:['비건·할랄 사전 확인 식당','퍼스널컬러 진단 60~80분','스파·웰니스 90분'],
+          en:['Vegan or halal lunch, confirmed in advance','Personal colour analysis, 60–80 min','Spa and wellness, 90 min']}},
+        {t:{ko:'자유 시간 · 저녁',en:'Free time · dinner'}, l:{
+          ko:['전포 카페거리 또는 해운대','야간 항해 전 가벼운 저녁'],
+          en:['Jeonpo cafe street or Haeundae','A light dinner before the night sail']}},
+        {t:{ko:'광안대교 · 밤 항해',en:'Gwangan Bridge · night sail'}, l:{
+          ko:['19:30 재출항, 광안대교 아래 통과','광안리 앞바다 정박, 21:00 드롭오프'],
+          en:['19:30 departure under the bridge','Anchor off Gwangalli, 21:00 drop-off']}}
+      ],
+      inc:{ko:['전용 차량·기사 (약 11시간)','한국어·영어 호스트','요트 60분 · 야경 크루즈 90분','퍼스널컬러 진단 · 스파 90분','점심·저녁 (비건·할랄 조율)','일정 내 입장료'],
+           en:['Private car and driver (about 11 hours)','Korean or English host','60-min yacht and 90-min night cruise','Personal colour and 90-min spa','Lunch and dinner, vegan or halal','Entrance fees in the itinerary']},
+      exc:{ko:['항공권 · 숙박','주류 · 추가 음료','스냅 촬영 · 업그레이드 (선택)','여행자보험 (가입 대행, 보험료 별도)','팁 (선택)'],
+           en:['Flights and hotel','Alcohol and extra drinks','Photo session or upgrades (optional)','Travel insurance (arranged, premium extra)','Tips (optional)']},
+      notes:{ko:['기상 특보·선박 점검 시 일정 변경 또는 해당 금액 환불','날짜·인원·일정에 맞춰 견적을 드리며, 기항지 반일 코스는 별도 견적입니다','국내 당일여행 취소 기준 적용 (3일 전 전액 환급)'],
+             en:['Weather warnings or vessel checks may change the route, with a refund for the affected part','Quoted to your dates, party and itinerary; the half-day shore excursion is quoted separately','Domestic day-tour cancellation terms apply (full refund up to 3 days before)']}
+    },
+    australia: {
+      no:'06',
+      tag:{ko:'호주 · 3박 4일 · 지상비', en:'Australia · 3N4D · Ground only'},
+      route:'BRISBANE → JAMES ST → GOLD COAST',
+      title:{ko:'브리즈번·골드코스트 로컬 프라이빗', en:'Brisbane & Gold Coast Private Curation'},
+      lead:{
+        ko:'사우스뱅크의 강변, 제임스 스트리트의 로스터리와 갤러리, 버레이헤즈의 헤드랜드까지. 그리피스 대학교에서 이벤트·호텔경영을 전공한 대표가 동선을 직접 짭니다. 3박 4일 지상 일정이며 항공권은 별도입니다.',
+        en:'South Bank riverside, the roasteries and galleries of James Street, the Burleigh Heads headland — routed by our CEO, a Griffith University event and hotel management graduate. Four days on the ground; flights are separate.'
+      },
+      facts:{
+        ko:['3박 4일 · 2–6인','4성 숙소 3박 (조식 포함)','전용 차량 · 한국어 가이드','항공권 불포함'],
+        en:['3 nights · 2–6 guests','3 nights, 4-star with breakfast','Private car · Korean guide','Flights not included']
+      },
+      hl:{
+        ko:['브리즈번 시내 4성 숙소 한 곳에 연박, 짐은 그대로','사우스뱅크 리버사이드와 제임스 스트리트 로스터리·갤러리','버레이헤즈 헤드랜드와 해변 카페, 서퍼스파라다이스 자유 시간','공항 픽업·샌딩, 식당·입장료 예약 대행'],
+        en:['One 4-star base in central Brisbane, unpack once','South Bank riverside, James Street roasteries and galleries','Burleigh Heads headland, beach cafes and free time in Surfers Paradise','Airport transfers plus restaurant and ticket bookings']
+      },
+      price:{type:'pp', cur:'KRW', min:2690000, max:3290000, unit:{ko:'1인 지상비 · 4인 기준', en:'per person, ground only, 4 guests'}},
+      dayLabel:'DAY',
+      days:[
+        {t:{ko:'도착 · 사우스뱅크',en:'Arrival · South Bank'}, l:{
+          ko:['공항 픽업, 숙소 체크인','사우스뱅크 산책로와 인공 해변','강변 레스토랑 첫 저녁'],
+          en:['Airport pickup and check-in','South Bank promenade and lagoon','First dinner by the river']}},
+        {t:{ko:'브리즈번 로컬',en:'Local Brisbane'}, l:{
+          ko:['제임스 스트리트 로스터리','퀸즈랜드 아트 갤러리 또는 현대미술관','웨스트엔드 점심, 오후 자유 시간'],
+          en:['James Street roastery','QAG or GOMA, by exhibition schedule','West End lunch and free afternoon']}},
+        {t:{ko:'골드코스트',en:'Gold Coast'}, l:{
+          ko:['버레이헤즈 헤드랜드 산책','해변 카페 점심','서퍼스파라다이스 자유 시간, 브리즈번 귀환'],
+          en:['Burleigh Heads headland walk','Beach cafe lunch','Free time in Surfers Paradise, return to Brisbane']}},
+        {t:{ko:'출발',en:'Departure'}, l:{
+          ko:['시티 파머스마켓 또는 카페 아침','체크아웃, 공항 이동'],
+          en:['City farmers market or cafe breakfast','Check-out and airport transfer']}}
+      ],
+      inc:{ko:['4성 숙소 3박 (2인 1실, 조식 포함)','전용 차량·기사 (일정 전 구간)','한국어 가이드 동행','공항 픽업·샌딩','일정 내 식사 6회','일정 내 입장료·예약 대행'],
+           en:['3 nights 4-star, twin, breakfast included','Private car and driver for the itinerary','Korean-speaking guide','Airport transfers','Six meals as scheduled','Entrance fees and bookings']},
+      exc:{ko:['항공권 (요청 시 발권 대행)','호주 전자여행허가(ETA)·비자 비용','여행자보험','자유 시간 식사·액티비티','주류·쇼핑·팁','1인실 추가 요금'],
+           en:['Flights (ticketing can be arranged)','Australian ETA or visa fees','Travel insurance','Meals and activities in free time','Alcohol, shopping and tips','Single-room supplement']},
+      notes:{ko:['항공권은 포함되지 않습니다. 지상비 기준 금액입니다.','현지 파트너 사정으로 같은 등급의 업소로 바뀔 수 있으며 사전 고지합니다.','국외여행 표준약관 취소 기준: 30일 전 계약금 환급, 29~20일 10%, 19~10일 15%, 9~8일 20%, 7~1일 30%, 당일 50%'],
+             en:['Flights are not included; the price covers ground arrangements only.','Partners may be replaced by the same class of supplier with advance notice.','Standard overseas terms: deposit refunded up to 30 days before, then 10% (29–20), 15% (19–10), 20% (9–8), 30% (7–1), 50% on the day.']}
+    },
+    mediterranean: {
+      no:'07',
+      tag:{ko:'유럽 · 크루즈 · 7박 8일', en:'Europe · Cruise · 7N8D'},
+      route:'BARCELONA → MARSEILLE → GENOA → NAPLES → PALMA',
+      title:{ko:'지중해 크루즈 신혼여행 7박 8일', en:'Mediterranean Cruise Honeymoon 7N8D'},
+      lead:{
+        ko:'바르셀로나에서 출발해 스페인·이탈리아·프랑스를 도는 7박. 발코니 선실과 올인클루시브 다이닝, 기항지마다 프라이빗 큐레이션을 붙여 가성비와 격을 함께 가져갑니다. 항공권은 별도입니다.',
+        en:'Seven nights from Barcelona through Spain, Italy and France — balcony cabin, all-inclusive dining and private curation at each port. Flights are separate.'
+      },
+      facts:{
+        ko:['7박 8일 · 2인 기준','발코니 선실 · 올인클루시브','기항지 프라이빗 큐레이션 3회','항공권 불포함'],
+        en:['7 nights · 2 guests','Balcony cabin · all-inclusive','Private curation at 3 ports','Flights not included']
+      },
+      hl:{
+        ko:['바르셀로나 승선, 지중해 7박 항해','발코니 선실과 올인클루시브 다이닝','마르세유·제노바·나폴리·팔마 기항지별 반일 큐레이션','신혼여행 서류와 선상 기념일 요청 대행'],
+        en:['Embark in Barcelona for seven nights at sea','Balcony cabin with all-inclusive dining','Half-day curation at Marseille, Genoa, Naples and Palma','Honeymoon paperwork and on-board celebration requests']
+      },
+      price:{type:'pp', cur:'KRW', min:2980000, max:0, unit:{ko:'1인 · 2인 기준 · 항공 별도', en:'per person, 2 guests, flights separate'}},
+      dayLabel:'PORT',
+      days:[
+        {t:{ko:'바르셀로나 승선',en:'Barcelona, embark'}, l:{
+          ko:['공항 픽업, 항구 이동','선실 체크인, 출항'],
+          en:['Airport pickup and port transfer','Cabin check-in and sail-away']}},
+        {t:{ko:'마르세유 · 프랑스',en:'Marseille, France'}, l:{
+          ko:['구항과 르 파니에 산책','현지 식당 점심 (선택)'],
+          en:['Old Port and Le Panier walk','Local lunch, optional']}},
+        {t:{ko:'제노바 · 이탈리아',en:'Genoa, Italy'}, l:{
+          ko:['구시가지와 항구 산책','젤라또와 에스프레소'],
+          en:['Old town and harbour walk','Gelato and espresso']}},
+        {t:{ko:'나폴리 · 팔마',en:'Naples and Palma'}, l:{
+          ko:['나폴리 반일 큐레이션 (선택)','팔마 대성당과 구시가지'],
+          en:['Optional half-day in Naples','Palma cathedral and old town']}},
+        {t:{ko:'바르셀로나 하선',en:'Barcelona, disembark'}, l:{
+          ko:['조식 후 하선','공항 이동 또는 연장 일정'],
+          en:['Breakfast and disembarkation','Airport transfer or extension']}}
+      ],
+      inc:{ko:['선실 7박 (발코니, 2인 1실)','올인클루시브 다이닝·기본 음료','항구·공항 이동','기항지 큐레이션 3회 (반일)','여행 전 일정 상담'],
+           en:['7 nights balcony cabin, twin','All-inclusive dining and standard drinks','Port and airport transfers','Three half-day port curations','Pre-trip planning session']},
+      exc:{ko:['항공권 (요청 시 발권 대행)','비자·ESTA 등 입국 서류','여행자보험','선상 유료 옵션·스파·특별 레스토랑','기항지 선택 액티비티','팁·개인 경비'],
+           en:['Flights (ticketing can be arranged)','Visa or entry documents','Travel insurance','On-board extras, spa and specialty dining','Optional port activities','Tips and personal expenses']},
+      notes:{ko:['항공권은 포함되지 않습니다.','선실 등급·출발일·크루즈사에 따라 금액이 달라지며, 크루즈사의 취소 규정이 우선 적용됩니다.','신혼여행 증빙 서류가 필요한 경우 예약 시 알려 주세요.'],
+             en:['Flights are not included.','Fares vary by cabin class, date and cruise line; the cruise line cancellation policy applies first.','Tell us at booking if honeymoon documentation is needed.']}
+    },
+    nhatrang: {
+      no:'08',
+      tag:{ko:'동남아 · 3박 5일 · 가성비 프리미엄', en:'Vietnam · 3N5D · Value premium'},
+      route:'CAM RANH → NHA TRANG BAY → RESORT',
+      title:{ko:'나트랑 리조트 & My Travel Story', en:'Nha Trang Resort & My Travel Story'},
+      lead:{
+        ko:'리조트의 인피니티 풀과 프라이빗 비치에서 쉬고, 여행이 끝나면 한 권의 책으로. 사진과 질문지로 기록을 모아 《My Travel Story》로 출간합니다. 항공권은 별도입니다.',
+        en:'Rest by the infinity pool and private beach, then take the trip home as a book — photos and answers collected on the way and published as your own My Travel Story. Flights are separate.'
+      },
+      facts:{
+        ko:['3박 5일 · 2인 기준','5성 리조트 3박','공항 픽업 · 리조트 이동','여행책 1권 포함'],
+        en:['3 nights · 2 guests','3 nights, 5-star resort','Airport pickup and transfers','One travel book included']
+      },
+      hl:{
+        ko:['깜란 국제공항 픽업과 리조트 전용 이동','인피니티 풀과 프라이빗 비치에서의 3박','여행 중 질문지와 사진으로 기록 수집','《My Travel Story》 전자책 1권, 실물책은 옵션'],
+        en:['Cam Ranh airport pickup and private transfers','Three nights by the infinity pool and private beach','Questions and photos collected during the trip','One My Travel Story e-book, print copy optional']
+      },
+      price:{type:'pp', cur:'KRW', min:1190000, max:0, unit:{ko:'1인 · 2인 기준 · 항공 별도', en:'per person, 2 guests, flights separate'}},
+      dayLabel:'DAY',
+      days:[
+        {t:{ko:'도착 · 리조트',en:'Arrival · resort'}, l:{
+          ko:['깜란공항 픽업, 리조트 체크인','첫 질문지와 사진 기록 시작'],
+          en:['Cam Ranh pickup and check-in','First questions and photos']}},
+        {t:{ko:'바다 · 휴식',en:'Sea · rest'}, l:{
+          ko:['인피니티 풀과 프라이빗 비치','스파 1회 (선택)','리조트 다이닝'],
+          en:['Infinity pool and private beach','One spa session, optional','Dining at the resort']}},
+        {t:{ko:'나트랑 시내',en:'Nha Trang town'}, l:{
+          ko:['로컬 시장과 카페','바다 전망 저녁'],
+          en:['Local market and cafes','Dinner with a sea view']}},
+        {t:{ko:'출발 · 여행책',en:'Departure · the book'}, l:{
+          ko:['마무리 인터뷰와 사진 정리','공항 이동, 귀국 후 원고·표지 작업'],
+          en:['Closing interview and photo selection','Airport transfer; manuscript and cover follow']}}
+      ],
+      inc:{ko:['5성 리조트 3박 (조식 포함)','공항 픽업·샌딩','리조트–시내 이동 1회','여행 기록 키트와 마무리 인터뷰','《My Travel Story》 전자책 1권'],
+           en:['3 nights 5-star with breakfast','Airport transfers','One resort–town transfer','Story kit and closing interview','One My Travel Story e-book']},
+      exc:{ko:['항공권 (요청 시 발권 대행)','비자·입국 서류','여행자보험','리조트 외 식사·액티비티','스파·마사지 (선택)','POD 실물책 인쇄비'],
+           en:['Flights (ticketing can be arranged)','Visa or entry documents','Travel insurance','Meals and activities outside the resort','Spa or massage, optional','Print-on-demand book cost']},
+      notes:{ko:['항공권은 포함되지 않습니다.','리조트 등급과 시즌에 따라 금액이 달라집니다.','여행책은 전자책 기본, 실물책은 옵션입니다.'],
+             en:['Flights are not included.','Rates vary by resort class and season.','The book is an e-book by default; print is optional.']}
+    },
+    custom: {
+      no:'—',
+      tag:{ko:'맞춤 설계', en:'Custom'},
+      route:'YOUR ROUTE',
+      title:{ko:'맞춤 부산 프로그램', en:'Custom Busan program'},
+      lead:{
+        ko:'정해진 상품 대신 목적과 인원에 맞춰 처음부터 설계합니다.',
+        en:'Instead of a set product, the program is designed from the start around your purpose and party.'
+      },
+      price:{type:'group', cur:'KRW', min:0, max:0, unit:{ko:'맞춤', en:'custom'}},
+      dayLabel:'DAY',
+      days:[],
+      inc:{ko:[],en:[]}, exc:{ko:[],en:[]},
+      notes:{ko:['문의 내용을 바탕으로 일정과 견적을 정리해 회신합니다.'],en:['We reply with a schedule and estimate based on your enquiry.']}
+    }
+  };
+
+  var GUIDE = {en:{ko:'English',en:'English'}, kr:{ko:'한국어',en:'Korean'}, jp:{ko:'일본어',en:'Japanese'}, cn:{ko:'중국어',en:'Chinese'}};
+  var DIET = {vegan:{ko:'비건',en:'Vegan'}, halal:{ko:'할랄',en:'Halal'}, nonalc:{ko:'무알콜',en:'No alcohol'}, veg:{ko:'채식',en:'Vegetarian'}};
+
+  var lang = 'ko';
+  var viewWide = false;
+  var lastQuote = null;   // {tour, date, pax, guides:[], diets:[], memo, name, email, note, ref, at}
+
+  function $(s,r){ return (r||document).querySelector(s); }
+  function $$(s,r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); }
+
+  /* ================= language ================= */
+  function setLang(next){
+    lang = next;
+    document.documentElement.setAttribute('data-lang', next);
+    document.documentElement.setAttribute('lang', next === 'ko' ? 'ko' : 'en');
+    $$('[data-setlang]').forEach(function(b){
+      b.setAttribute('aria-pressed', b.getAttribute('data-setlang') === next ? 'true' : 'false');
+    });
+    // form placeholders
+    $$('[data-ph-ko]').forEach(function(el){
+      el.setAttribute('placeholder', el.getAttribute(next === 'ko' ? 'data-ph-ko' : 'data-ph-en') || '');
+    });
+    // select options
+    $$('#f-tour option').forEach(function(o){
+      var t = o.getAttribute(next === 'ko' ? 'data-ko' : 'data-en');
+      if (t) o.textContent = t.replace(/&amp;/g,'&');
+    });
+    // dock view-button label follows language + current mode
+    $$('#viewBtn .ko, #viewBtn .en').forEach(function(s){
+      s.textContent = s.getAttribute(viewWide ? 'data-phone' : 'data-desk') || s.textContent;
+    });
+    // open quote re-render
+    if (lastQuote && !$('#qWrap').hidden) renderQuote();
+    // open tour modal re-render
+    if (tourOpenKey) renderTour(tourOpenKey);
+    try { sessionStorage.setItem('linsk_travel_lang', next); } catch(e){}
+    if (wide) requestAnimationFrame(layout);
+  }
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if (b) setLang(b.getAttribute('data-setlang'));
+  });
+
+  /* ================= tour modal ================= */
+  var tourOpenKey = null;
+  var tourModal = $('#tourModal'), inqModal = $('#inqModal');
+
+  function openModal(m){
+    m.classList.add('open');
+    m.setAttribute('aria-hidden','false');
+    document.body.style.overflow = 'hidden';
+    var sheet = m.querySelector('.sheet');
+    if (sheet && sheet.scrollTo) sheet.scrollTo(0,0);
+  }
+  function closeModal(m){
+    m.classList.remove('open');
+    m.setAttribute('aria-hidden','true');
+    if (!document.querySelector('.modal.open')) document.body.style.overflow = '';
+  }
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape'){
+      if (tourModal.classList.contains('open')) closeModal(tourModal);
+      else if (inqModal.classList.contains('open')) closeModal(inqModal);
+    }
+  });
+
+  function money(n, cur){
+    var s = String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+    return cur === 'USD' ? '$' + s : '₩' + s;
+  }
+
+  function renderTour(key){
+    var t = TOURS[key]; if (!t) return;
+    tourOpenKey = key;
+    var L = lang;
+    $('#tmKicker').textContent = 'TOUR ' + t.no + ' · ' + t.tag[L].toUpperCase();
+    $('#tmTitle').innerHTML = '<span class="' + L + '">' + t.title[L] + '</span>';
+    var p = t.price;
+    var priceLine = p.type === 'quote'
+      ? (L==='ko' ? '맞춤 견적' : 'On request')
+      : (p.type === 'pp'
+          ? (p.max ? money(p.min,p.cur) + ' – ' + money(p.max,p.cur) : money(p.min,p.cur) + '~')
+          : money(p.min,p.cur) + '~');
+
+    var html = '';
+    html += '<div class="td-price"><div><span class="lbl">' + (p.type === 'quote' ? (L==='ko'?'가격':'Price') : (L==='ko'?'시작가':'From')) + '</span><strong>' + priceLine + '</strong></div>'
+         +  '<div class="per">' + p.unit[L] + '<br>' + (L==='ko'?'최종 금액은 견적서로':'final amount by quotation') + '</div></div>';
+    html += '<p class="td-lede">' + t.lead[L] + '</p>';
+
+    if (t.facts && t.facts[L] && t.facts[L].length){
+      html += '<ul class="td-facts">' + t.facts[L].map(function(x){return '<li>'+x+'</li>';}).join('') + '</ul>';
+    }
+
+    if (t.hl && t.hl[L] && t.hl[L].length){
+      html += '<div class="td-h">' + (L==='ko'?'하이라이트':'Highlights') + '</div><ul class="td-hl">'
+           +  t.hl[L].map(function(x){return '<li>'+x+'</li>';}).join('') + '</ul>';
+    }
+
+    if (t.days.length){
+      html += '<div class="td-h">' + (L==='ko'?'일정':'Itinerary') + '</div><div class="days">';
+      t.days.forEach(function(d, i){
+        html += '<div class="day"><div class="dh"><span class="dn">' + t.dayLabel + ' ' + (i+1) + '</span><span class="dt">' + d.t[L] + '</span></div><ul>';
+        d.l[L].forEach(function(x){ html += '<li>' + x + '</li>'; });
+        html += '</ul></div>';
+      });
+      html += '</div>';
+    }
+
+    if (t.inc[L].length){
+      html += '<div class="td-h">' + (L==='ko'?'포함 · 불포함':'Included · not included') + '</div><div class="io">'
+           +  '<div><h4>' + (L==='ko'?'포함':'Included') + '</h4><ul>' + t.inc[L].map(function(x){return '<li>'+x+'</li>';}).join('') + '</ul></div>'
+           +  '<div class="exc"><h4>' + (L==='ko'?'불포함':'Not included') + '</h4><ul>' + t.exc[L].map(function(x){return '<li>'+x+'</li>';}).join('') + '</ul></div>'
+           +  '</div>';
+    }
+
+    if (t.notes[L].length){
+      html += '<div class="td-note">' + t.notes[L].map(function(x){return '· '+x;}).join('<br>') + '</div>';
+    }
+
+    html += '<div class="sheet-acts">'
+         +  '<button type="button" class="btn line" data-close="tour">' + (L==='ko'?'닫기':'Close') + '</button>'
+         +  '<button type="button" class="btn pink" data-inq="' + key + '">' + (L==='ko'?'이 투어로 견적 문의':'Quote this tour') + '</button>'
+         +  '</div>';
+
+    $('#tmBody').innerHTML = html;
+  }
+
+
+  /* ================= inquiry ================= */
+  var form = $('#inqForm');
+  var chipsGuide = $$('#langChips .chip');
+  var chipsDiet = $$('#dietChips .chip');
+
+  chipToggle(chipsGuide);
+  chipToggle(chipsDiet);
+  function chipToggle(list){
+    list.forEach(function(c){
+      c.addEventListener('click', function(){
+        c.setAttribute('aria-pressed', c.getAttribute('aria-pressed') === 'true' ? 'false' : 'true');
+      });
+    });
+  }
+
+  function pressed(list){
+    return list.filter(function(c){ return c.getAttribute('aria-pressed') === 'true'; })
+               .map(function(c){ return c.getAttribute('data-guide') || c.getAttribute('data-diet'); });
+  }
+
+  /* one delegated handler: modal bodies are rebuilt, so per-element binding would go stale */
+  document.addEventListener('click', function(e){
+    var el = e.target.closest ? e.target.closest('[data-open],[data-inq],[data-close]') : null;
+    if (!el) return;
+    if (el.hasAttribute('data-open')){
+      renderTour(el.getAttribute('data-open'));
+      openModal(tourModal);
+      return;
+    }
+    if (el.hasAttribute('data-inq')){
+      var key = el.getAttribute('data-inq');
+      if (key && TOURS[key]) $('#f-tour').value = key;
+      if (tourModal.classList.contains('open')) closeModal(tourModal);
+      openModal(inqModal);
+      return;
+    }
+    closeModal(el.getAttribute('data-close') === 'tour' ? tourModal : inqModal);
+  });
+
+  function fmtDate(v, L){
+    if (!v) return L === 'ko' ? '일정 미정 (협의)' : 'Dates to be agreed';
+    var d = new Date(v + 'T00:00:00');
+    if (isNaN(d)) return v;
+    if (L === 'ko') return d.getFullYear() + '년 ' + (d.getMonth()+1) + '월 ' + d.getDate() + '일';
+    var m = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+    return d.getDate() + ' ' + m[d.getMonth()] + ' ' + d.getFullYear();
+  }
+
+  function quoteData(){
+    var key = $('#f-tour').value;
+    var t = TOURS[key] || TOURS.beauty;
+    var pax = Math.max(1, Math.min(60, parseInt($('#f-pax').value || '2', 10) || 2));
+    var guides = pressed(chipsGuide);
+    var diets = pressed(chipsDiet);
+    return {
+      key:key, tour:t, pax:pax,
+      date: $('#f-date').value || '',
+      guides: guides.length ? guides : ['en'],
+      diets: diets,
+      dietMemo: $('#f-dietmemo').value.trim(),
+      name: $('#f-name').value.trim(),
+      email: $('#f-email').value.trim(),
+      note: $('#f-note').value.trim()
+    };
+  }
+
+  function estimate(t, pax, L){
+    var p = t.price;
+    if (p.type === 'quote'){
+      var ql = L || lang;
+      return { total: (ql==='ko' ? '날짜·인원에 맞춘 견적' : 'Quoted to your dates and party'), unit:'', perPerson:false };
+    }
+    if (p.type === 'pp'){
+      var lo = p.min * pax;
+      if (p.max) return { total: money(lo,p.cur) + ' – ' + money(p.max*pax,p.cur), unit: money(p.min,p.cur) + (p.max ? ' – ' + money(p.max,p.cur) : '~'), perPerson:true };
+      return { total: money(lo,p.cur) + '~', unit: money(p.min,p.cur) + '~', perPerson:true };
+    }
+    if (!p.min) return { total: (lang==='ko'?'협의':'to be quoted'), unit:'', perPerson:false };
+    return { total: money(p.min,p.cur) + '~', unit: '', perPerson:false };
+  }
+
+  function quoteText(q, L){
+    var t = q.tour || TOURS[q.key] || TOURS.beauty;
+    var est = estimate(t, q.pax, L);
+    var g = q.guides.map(function(k){ return GUIDE[k] ? GUIDE[k][L] : k; }).join(', ');
+    var d = q.diets.map(function(k){ return DIET[k] ? DIET[k][L] : k; }).join(', ');
+    var out = [];
+    if (L === 'ko'){
+      out.push('[LINSK TRAVEL] 일정 초안 · 예상 견적');
+      out.push('접수번호 ' + q.ref + ' · ' + q.refDate);
+      out.push('');
+      out.push('· 상품: ' + t.title.ko + ' (' + t.tag.ko + ')');
+      out.push('· 희망 날짜: ' + fmtDate(q.date,'ko'));
+      out.push('· 인원: ' + q.pax + '명');
+      out.push('· 가이드 언어: ' + g);
+      out.push('· 식이 요청: ' + (d || '없음') + (q.dietMemo ? ' / ' + q.dietMemo : ''));
+      if (q.name) out.push('· 이름: ' + q.name);
+      if (q.email) out.push('· 회신 이메일: ' + q.email);
+      if (q.note) out.push('· 요청사항: ' + q.note);
+      out.push('');
+      if (t.days.length){
+        out.push('[일정 초안]');
+        t.days.forEach(function(day,i){
+          out.push(t.dayLabel + ' ' + (i+1) + '  ' + day.t.ko);
+          day.l.ko.forEach(function(x){ out.push('  - ' + x); });
+        });
+        out.push('');
+      }
+      out.push('[예상 견적]');
+      out.push((t.price.type === 'pp' ? q.pax + '명 기준 ' : (q.key === 'custom' ? '맞춤 기준 ' : (t.price.type === 'quote' ? q.pax + '명 · 일정 기준 ' : '단체 기준 '))) + est.total + (t.price.type === 'pp' && t.price.max ? ' (1인 ' + est.unit + ')' : ''));
+      out.push('※ 항공권·개인 경비 불포함. 시즌·숙소 등급·인원에 따라 달라지며 최종 금액은 견적서로 확정됩니다.');
+      if (t.notes.ko.length) t.notes.ko.forEach(function(x){ out.push('※ ' + x); });
+      out.push('');
+      out.push('(주)린스크 · 국내외여행업 제2026-000007호 · info@linsk.co.kr');
+    } else {
+      out.push('[LINSK TRAVEL] Draft itinerary & estimate');
+      out.push('Ref. ' + q.ref + ' · ' + q.refDate);
+      out.push('');
+      out.push('· Tour: ' + t.title.en + ' (' + t.tag.en + ')');
+      out.push('· Dates: ' + fmtDate(q.date,'en'));
+      out.push('· Guests: ' + q.pax);
+      out.push('· Guide language: ' + g);
+      out.push('· Dietary needs: ' + (d || 'none') + (q.dietMemo ? ' / ' + q.dietMemo : ''));
+      if (q.name) out.push('· Name: ' + q.name);
+      if (q.email) out.push('· Email: ' + q.email);
+      if (q.note) out.push('· Notes: ' + q.note);
+      out.push('');
+      if (t.days.length){
+        out.push('[Draft itinerary]');
+        t.days.forEach(function(day,i){
+          out.push(t.dayLabel + ' ' + (i+1) + '  ' + day.t.en);
+          day.l.en.forEach(function(x){ out.push('  - ' + x); });
+        });
+        out.push('');
+      }
+      out.push('[Estimated price]');
+      out.push((t.price.type === 'pp' ? 'For ' + q.pax + ' guests: ' : (q.key === 'custom' ? 'Custom program: ' : (t.price.type === 'quote' ? 'For ' + q.pax + ' guests: ' : 'Per group: '))) + est.total + (t.price.type === 'pp' && t.price.max ? ' (' + est.unit + ' per person)' : ''));
+      out.push('Excludes flights and personal expenses. Varies by season, hotel class and party size; the final amount is confirmed by quotation.');
+      if (t.notes.en.length) t.notes.en.forEach(function(x){ out.push('Note: ' + x); });
+      out.push('');
+      out.push('LINSK Co., Ltd. · Travel business No. 2026-000007 · info@linsk.co.kr');
+    }
+    return out.join('\n');
+  }
+
+  function refNo(){
+    var d = new Date();
+    var p = function(n){ return (n<10?'0':'') + n; };
+    return 'LT-' + d.getFullYear() + p(d.getMonth()+1) + p(d.getDate()) + '-' + String(Math.floor(Math.random()*9000)+1000);
+  }
+
+  function renderQuote(){
+    if (!lastQuote) return;
+    var q = lastQuote;
+    var L = qtab;
+    var t = TOURS[q.key] || TOURS.beauty;
+    var est = estimate(t, q.pax, L);
+    var g = q.guides.map(function(k){ return GUIDE[k] ? GUIDE[k][L] : k; }).join(', ');
+    var d = q.diets.map(function(k){ return DIET[k] ? DIET[k][L] : k; }).join(', ');
+    var W = {
+      ko:{it:'일정 초안', ref:'접수번호', tour:'상품', dates:'희망 날짜', pax:'인원', guide:'가이드 언어', diet:'식이 요청', none:'없음', name:'이름', email:'이메일', notes:'요청사항', total:'예상 금액', per:'1인', grp:'단체', start:'시작가', fine:'항공권·개인 경비 불포함. 시즌·숙소 등급·인원에 따라 달라지며, 최종 금액은 견적서로 확정됩니다.', draft:'DRAFT ITINERARY & ESTIMATE', issued:'발행'},
+      en:{it:'Draft itinerary', ref:'Ref.', tour:'Tour', dates:'Dates', pax:'Guests', guide:'Guide', diet:'Dietary', none:'none', name:'Name', email:'Email', notes:'Notes', total:'Estimated price', per:'per person', grp:'per group', start:'from', fine:'Excludes flights and personal expenses. Varies by season, hotel class and party size; final amount confirmed by quotation.', draft:'DRAFT ITINERARY & ESTIMATE', issued:'Issued'}
+    }[L];
+
+    var h = '';
+    h += '<div class="qdoc">';
+    h += '<div class="qdoc-top"><div class="b"><b>LINSK TRAVEL</b><i>' + W.draft + '</i></div>'
+      +  '<div class="r"><b>' + q.ref + '</b>' + W.issued + ' ' + q.refDate + '</div></div>';
+    h += '<div class="qdoc-bd">';
+    h += '<h4>' + (L==='ko'?'의뢰 내용':'Enquiry') + '</h4><dl class="qmeta">';
+    h += '<div><dt>' + W.tour + '</dt><dd>' + t.title[L] + ' · ' + t.tag[L] + '</dd></div>';
+    h += '<div><dt>' + W.dates + '</dt><dd>' + fmtDate(q.date, L) + '</dd></div>';
+    h += '<div><dt>' + W.pax + '</dt><dd>' + q.pax + (L==='ko'?'명':'') + '</dd></div>';
+    h += '<div><dt>' + W.guide + '</dt><dd>' + g + '</dd></div>';
+    h += '<div><dt>' + W.diet + '</dt><dd>' + (d || W.none) + (q.dietMemo ? ' · ' + q.dietMemo : '') + '</dd></div>';
+    if (q.name) h += '<div><dt>' + W.name + '</dt><dd>' + esc(q.name) + '</dd></div>';
+    if (q.email) h += '<div><dt>' + W.email + '</dt><dd>' + esc(q.email) + '</dd></div>';
+    if (q.note) h += '<div><dt>' + W.notes + '</dt><dd>' + esc(q.note) + '</dd></div>';
+    h += '</dl>';
+
+    if (t.days.length){
+      h += '<h4 style="margin-top:14px">' + W.it + '</h4><div class="qdays">';
+      t.days.forEach(function(day, i){
+        h += '<div class="qday"><span class="d">' + t.dayLabel + ' ' + (i+1) + '</span><div class="c"><b>' + day.t[L] + '</b><span>' + day.l[L].join(' · ') + '</span></div></div>';
+      });
+      h += '</div>';
+    }
+
+    var amtLabel = (t.price.type === 'pp' || t.price.type === 'quote')
+      ? ' · ' + q.pax + (L==='ko'?'명':' guests')
+      : (q.key === 'custom' ? (L==='ko'?' · 맞춤':' · custom') : ' · ' + W.grp);
+    h += '<div class="qtotal"><div class="l">' + W.total + amtLabel + '</div>'
+      +  '<div class="a">' + est.total + (t.price.type==='pp' && est.unit ? '<small>' + W.per + ' ' + est.unit + '</small>' : '') + '</div></div>';
+    h += '<p class="qfine">' + W.fine + '</p>';
+    h += '</div>';
+    h += '<div class="qdoc-ft">LINSK Co., Ltd. · 502, 5F, 116 Dongcheon-ro, Busanjin-gu, Busan · info@linsk.co.kr · Travel business No. 2026-000007</div>';
+    h += '</div>';
+
+    $('#qDoc').innerHTML = h;
+    var box = $('#copyBox');
+    if (box && !box.hidden) $('#copyText').value = quoteText(q, L);
+  }
+  function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+
+  var qtab = 'ko';
+  $$('[data-qtab]').forEach(function(b){
+    b.addEventListener('click', function(){
+      qtab = b.getAttribute('data-qtab');
+      $$('[data-qtab]').forEach(function(x){ x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      renderQuote();
+    });
+  });
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var data = quoteData();
+    var now = new Date();
+    var p = function(n){ return (n<10?'0':'') + n; };
+    var q = {
+      key: data.key, tour: TOURS[data.key] || TOURS.beauty, pax: data.pax, date: data.date,
+      guides: data.guides, diets: data.diets, dietMemo: data.dietMemo,
+      name: data.name, email: data.email, note: data.note,
+      ref: refNo(),
+      refDate: now.getFullYear() + '.' + p(now.getMonth()+1) + '.' + p(now.getDate()),
+      at: now.toISOString()
+    };
+    lastQuote = q;
+    qtab = lang;
+    $$('[data-qtab]').forEach(function(x){ x.setAttribute('aria-pressed', x.getAttribute('data-qtab') === lang ? 'true':'false'); });
+    $('#qWrap').hidden = false;
+    renderQuote();
+
+    try {
+      localStorage.setItem('linsk_travel_inquiry', JSON.stringify({
+        tour: q.key, tourTitle: TOURS[q.key].title,
+        date: q.date, pax: q.pax, guides: q.guides, diets: q.diets, dietMemo: q.dietMemo,
+        name: q.name, email: q.email, note: q.note,
+        ref: q.ref, createdAt: q.at,
+        textKo: quoteText(q, 'ko'), textEn: quoteText(q, 'en')
+      }));
+    } catch(err){}
+
+    setTimeout(function(){
+      $('#qWrap').scrollIntoView({ block:'start', behavior:'smooth' });
+      if (wide) requestAnimationFrame(layout);
+    }, 60);
+  });
+
+  /* the app screen gives no clipboard API: show the text itself, selectable */
+  $('#copyBtn').addEventListener('click', function(){
+    if (!lastQuote) return;
+    var txt = quoteText(lastQuote, qtab);
+    var btn = this, box = $('#copyBox'), ta = $('#copyText');
+    ta.value = txt;
+    box.hidden = false;
+    ta.focus();
+    ta.setSelectionRange(0, txt.length);
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch(e){ ok = false; }
+    var html = ok
+      ? '<span class="ko">복사되었습니다</span><span class="en">Copied</span>'
+      : '<span class="ko">문장을 길게 눌러 복사</span><span class="en">Press and hold to copy</span>';
+    btn.innerHTML = html;
+    setTimeout(function(){ btn.innerHTML = '<span class="ko">문의 문장</span><span class="en">Inquiry text</span>'; }, 1900);
+  });
+
+  /* the quote leaves the page as an email (live site) */
+  (function(){
+    var btn = $('#sendPickle');
+    if (!btn) return;
+    btn.addEventListener('click', function(){
+      if (!lastQuote) return;
+      var subject = (qtab === 'ko' ? '[린스크 트래블] 견적 문의 ' : '[LINSK Travel] Quote enquiry ') + lastQuote.ref;
+      this.href = 'mailto:info@linsk.co.kr?subject=' + encodeURIComponent(subject)
+                + '&body=' + encodeURIComponent(quoteText(lastQuote, qtab));
+    });
+  })();
+
+  /* ================= reveal ================= */
+  var rv = $$('.rv');
+  if ('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(en){ if (en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
+    }, { rootMargin:'0px 0px -10% 0px', threshold:.06 });
+    rv.forEach(function(el){ io.observe(el); });
+  } else {
+    rv.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* ================= desktop preview ================= */
+  var frame = $('#frame'), site = $('#site'), viewBtn = $('#viewBtn');
+  var wide = false, W = 1180;
+
+  function layout(){
+    if (!wide) return;
+    var vw = document.documentElement.clientWidth;
+    var s = Math.min(1, (vw - 20) / W);
+    site.style.width = W + 'px';
+    site.style.transform = 'scale(' + s + ')';
+    site.style.transformOrigin = 'top left';
+    frame.style.width = (W * s) + 'px';
+    frame.style.height = (site.scrollHeight * s) + 'px';
+    frame.style.margin = '0 auto';
+  }
+  function setWide(on){
+    wide = on;
+    viewWide = on;
+    document.body.classList.toggle('is-wide', on);
+    if (viewBtn) viewBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    $$('#viewBtn .ko, #viewBtn .en').forEach(function(s){
+      s.textContent = s.getAttribute(on ? 'data-phone' : 'data-desk') || s.textContent;
+    });
+    if (on){
+      layout();
+    } else {
+      site.style.width = ''; site.style.transform = ''; site.style.transformOrigin = '';
+      frame.style.height = ''; frame.style.width = ''; frame.style.margin = '';
+    }
+    window.scrollTo(0,0);
+    if (wide) requestAnimationFrame(layout);
+  }
+  if (viewBtn) viewBtn.addEventListener('click', function(){ setWide(!wide); });
+  window.addEventListener('resize', function(){ if (wide) layout(); });
+  window.addEventListener('orientationchange', function(){ setTimeout(function(){ if (wide) layout(); }, 220); });
+  if ('ResizeObserver' in window){
+    var ro = new ResizeObserver(function(){
+      if (wide) requestAnimationFrame(layout);
+    });
+    ro.observe(site);
+  }
+
+  /* ================= init ================= */
+  setLang(window.__ltLang === 'en' ? 'en' : 'ko');
+
+  // date input: earliest today
+  (function(){
+    var d = new Date();
+    var p = function(n){ return (n<10?'0':'') + n; };
+    $('#f-date').setAttribute('min', d.getFullYear() + '-' + p(d.getMonth()+1) + '-' + p(d.getDate()));
+  })();
+})();
+</script>
+<script src="/assets/ip-protect.js" defer></script>
+</body>
+</html>
