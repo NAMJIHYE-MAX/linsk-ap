@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0F172A">
-<meta name="description" content="LINSK Travel — 두 개의 축. ① 한국 거주 외국인 유학생 국내·해외 투어(주말 투어·방학 캠프·K-컬처/K-뷰티 체험) ② 한국 기업·공기업·대학(학교) 해외 연수·답사. 국내외여행업 제2026-000007호. Tours for international students in Korea, and overseas study trips for Korean companies, public bodies and universities.">
+<meta name="description" content="LINSK Travel — 세 개의 축. ① 한국 거주 외국인 유학생 국내·해외 투어(주말 투어·방학 캠프·K-컬처/K-뷰티 체험) ② 한국 기업·공기업·대학(학교) 해외 연수·답사 ③ 해외에서 부산으로 오는 부산·경주 미식 리트리트(2박 3일·6~12인). 국내외여행업 제2026-000007호. Tours for international students in Korea, overseas study trips for Korean companies, public bodies and universities, and inbound food retreats from Busan to Gyeongju.">
 <meta name="robots" content="index,follow,noai,noimageai">
 <link rel="canonical" href="https://books.linsk.co.kr/travel/">
 <link rel="alternate" hreflang="ko" href="https://books.linsk.co.kr/travel/">
@@ -15,13 +15,13 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="LINSK Travel">
 <meta property="og:title" content="LINSK Travel — tours and camps for international students in Korea">
-<meta property="og:description" content="Two lines: domestic and overseas tours for international students living in Korea — weekend trips, camps, K-culture and K-beauty; and overseas study trips or inspection tours for Korean companies, public bodies and universities.">
+<meta property="og:description" content="Three lines: domestic and overseas tours for international students living in Korea — weekend trips, camps, K-culture and K-beauty; overseas study trips or inspection tours for Korean companies, public bodies and universities; and inbound three-day food retreats from Busan to Gyeongju.">
 <meta property="og:url" content="https://books.linsk.co.kr/travel/">
 <meta property="og:image" content="https://books.linsk.co.kr/travel/assets/busan-yacht.jpg">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-<title>LINSK Travel — 유학생 국내·해외 투어 · 기업·대학 해외 연수 | LINSK Travel</title>
+<title>LINSK Travel — 유학생 투어 · 기업·대학 해외 연수 · 부산·경주 인바운드 | LINSK Travel</title>
 <script>
 /* first paint language: ?lang=en|ko wins, then the saved choice, then the browser language */
 (function(){
@@ -231,9 +231,11 @@ body.is-wide #frame{overflow:hidden}
 /* ---------- hero facts ---------- */
 .hero-facts{
   position:relative;z-index:2;margin-top:26px;border-top:1px solid rgba(255,255,255,.13);
-  display:grid;grid-template-columns:repeat(3,1fr);
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
 }
-.hero-facts li{padding:14px 8px 18px 0;border-right:1px solid rgba(255,255,255,.10)}
+.hero-facts li{padding:14px 14px 16px 0;border-right:1px solid rgba(255,255,255,.10);border-top:1px solid rgba(255,255,255,.10)}
+.hero-facts li:first-child,.hero-facts li:nth-child(2){border-top:0}
+.hero-facts li:nth-child(2n){border-right:0}
 .hero-facts li:last-child{border-right:0}
 .hero-facts .k{
   display:block;font-family:var(--fd);font-size:9px;letter-spacing:.18em;
@@ -622,7 +624,11 @@ html.js .rv.in{opacity:1;transform:none;transition:opacity .65s ease,transform .
   .hero-cta{flex-direction:row}
   .hero-cta .btn{min-width:170px}
   .hero-map{margin-top:34px}
-  .hero-facts li{padding:16px 18px 20px 0}
+  .hero-facts{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .hero-facts li{padding:16px 18px 20px 0;border-top:0;border-right:1px solid rgba(255,255,255,.10)}
+  .hero-facts li:first-child,.hero-facts li:nth-child(2){border-top:0}
+  .hero-facts li:nth-child(2n){border-right:1px solid rgba(255,255,255,.10)}
+  .hero-facts li:last-child{border-right:0}
   .hero-facts .v{font-size:12.5px}
   .pad{padding:76px 0}
   .sec-h{font-size:32px}
@@ -680,6 +686,14 @@ html.js .rv.in{opacity:1;transform:none;transition:opacity .65s ease,transform .
   .cta-in h2{font-size:30px;max-width:22ch}
   .ft{padding:44px 0 34px}
   .ft-grid{gap:34px}
+}
+/* 740–979: 히어로를 두 칸으로 두면 제목이 갈라진다 — 979px 까지는 세로로 쌓는다 */
+@container site (min-width:740px) and (max-width:979px){
+  .wrap.hero-in{display:block;padding-top:124px}
+  .hero-copy{max-width:none}
+  .hero-h1{font-size:43px;line-height:1.18}
+  .hero-sub{font-size:14.5px;max-width:46ch}
+  .hero-map{margin-top:30px;max-width:540px}
 }
 /* modals live outside #site, so their wide layout uses the viewport */
 @media (min-width:700px){
@@ -791,6 +805,36 @@ a.go{display:inline-flex;align-items:center;justify-content:center}
   .ceo{display:grid;grid-template-columns:1fr 1.15fr;gap:26px;padding:22px 24px}
   .ceo .col2{margin-top:0}
 }
+/* ---------- inbound retreat (Busan · Gijang · Gyeongju) ---------- */
+.ret-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:34px;align-items:start;margin-top:28px}
+.ret-map{margin:0;position:sticky;top:16px}
+.ret-map img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);background:#FBF7EF}
+.ret-map figcaption{margin-top:10px;font-family:var(--fm);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3)}
+.ret-days{display:grid;gap:18px}
+.ret-day{display:grid;gap:7px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.ret-day:last-child{border-bottom:0;padding-bottom:0}
+.ret-dh{display:flex;align-items:baseline;gap:10px}
+.ret-dn{font-family:var(--fd);font-weight:600;font-size:11px;letter-spacing:.18em;color:var(--pink);flex:none}
+.ret-dt{font-size:15.5px;font-weight:700;letter-spacing:-.02em}
+.ret-day ul{display:grid;gap:4px}
+.ret-day li{position:relative;padding-left:12px;font-size:13.5px;color:var(--ink-2);line-height:1.6}
+.ret-day li::before{content:"";position:absolute;left:0;top:.62em;width:4px;height:4px;border-radius:50%;background:var(--line-2)}
+.ret-io{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px;padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:var(--mist)}
+.ret-io h4{font-family:var(--fd);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--sky);font-weight:600}
+.ret-io .exc h4{color:var(--ink-3)}
+.ret-io ul{margin-top:7px;display:grid;gap:3px}
+.ret-io li{font-size:12.5px;color:var(--ink-2);line-height:1.55}
+.ret-foot{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:14px;margin-top:18px}
+.ret-price .lbl{display:block;font-family:var(--fm);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3)}
+.ret-price b{font-size:20px;letter-spacing:-.03em}
+.ret-price b .sm{font-size:13px;color:var(--ink-3);font-weight:600;margin-left:2px}
+.ret-price em{display:block;font-style:normal;font-size:11.5px;color:var(--ink-3);margin-top:2px}
+.ret-acts{display:flex;gap:8px;flex:none}
+@media (max-width:860px){
+  .ret-grid{grid-template-columns:1fr;gap:24px}
+  .ret-map{position:static;max-width:400px}
+  .ret-io{grid-template-columns:1fr}
+}
 </style>
 </head>
 <body>
@@ -815,6 +859,7 @@ a.go{display:inline-flex;align-items:center;justify-content:center}
         <nav class="nav" aria-label="main">
           <a href="#tours" class="ko">상품</a><a href="#tours" class="en">Programmes</a>
           <a href="#global" class="ko">해외 연수·캠프</a><a href="#global" class="en">Study trips &amp; camps</a>
+          <a href="#inbound" class="ko">인바운드</a><a href="#inbound" class="en">Inbound</a>
           <a href="#private" class="ko">운영 방식</a><a href="#private" class="en">How we run</a>
           <a href="#why" class="ko">왜 린스크</a><a href="#why" class="en">Why LINSK</a>
           <a href="#contact" class="ko">문의</a><a href="#contact" class="en">Contact</a>
@@ -828,14 +873,14 @@ a.go{display:inline-flex;align-items:center;justify-content:center}
 
     <div class="wrap hero-in">
       <div class="hero-copy">
-        <span class="eyebrow">Students in Korea · Study trips abroad</span>
+        <span class="eyebrow">Students in Korea · Study trips abroad · Inbound retreats</span>
         <h1 class="hero-h1">
-          <span class="ko">유학생의 여행과,<br>기관의 <em>해외 연수</em>.</span>
-          <span class="en">Travel for students,<br>study trips <em>abroad</em>.</span>
+          <span class="ko">유학생의 여행과,<br>기관의 <em>해외 연수</em>,<br>그리고 부산의 밥상.</span>
+          <span class="en">Travel for students,<br>study trips <em>abroad</em>,<br>and tables in Busan.</span>
         </h1>
         <p class="hero-sub">
-          <span class="ko">사업은 두 축입니다. ① <strong>한국에 거주하는 외국인 유학생의 국내·해외 투어</strong> — 주말 투어, 방학 캠프, K-컬처·K-뷰티 체험. ② <strong>한국 기업·공기업·대학(학교)의 해외 연수·답사</strong> — 목적에 맞춘 도시·방문 기관·일정 설계. (주)린스크가 국내외여행업 제2026-000007호로 직접 기획하고 운영합니다.</span>
-          <span class="en">Two lines of business. <strong>(1) Domestic and overseas tours for international students living in Korea</strong> — weekend trips, vacation camps, K-culture and K-beauty experiences. <strong>(2) Overseas study trips and inspection tours for Korean companies, public institutions and universities</strong>, designed around the organisation's purpose. Planned and operated by LINSK under travel business licence No. 2026-000007.</span>
+          <span class="ko">사업은 세 축입니다. ① <strong>한국에 거주하는 외국인 유학생의 국내·해외 투어</strong> — 주말 투어, 방학 캠프, K-컬처·K-뷰티 체험. ② <strong>한국 기업·공기업·대학(학교)의 해외 연수·답사</strong> — 목적에 맞춘 도시·방문 기관·일정 설계. ③ <strong>해외에서 부산으로 오는 부산·경주 미식 리트리트</strong> — 자갈치·기장·경주를 잇는 2박 3일, 6~12인 소규모. (주)린스크가 국내외여행업 제2026-000007호로 직접 기획하고 운영합니다.</span>
+          <span class="en">Three lines of business. <strong>(1) Domestic and overseas tours for international students living in Korea</strong> — weekend trips, vacation camps, K-culture and K-beauty experiences. <strong>(2) Overseas study trips and inspection tours for Korean companies, public institutions and universities</strong>, designed around the organisation's purpose. <strong>(3) Inbound food retreats from Busan to Gyeongju</strong> — three days from Jagalchi and Gijang to a Gyeongju hanok, six to twelve guests. Planned and operated by LINSK under travel business licence No. 2026-000007.</span>
         </p>
         <div class="hero-tags">
           <span class="tag lictag"><span class="ko">국내외여행업 제2026-000007호 · Licensed</span><span class="en">Travel business No. 2026-000007 · Licensed</span></span>
@@ -908,7 +953,12 @@ a.go{display:inline-flex;align-items:center;justify-content:center}
         <span class="v en">Study trips for companies, public bodies, universities</span>
       </li>
       <li>
-        <span class="k">03 / Licence</span>
+        <span class="k">03 / Inbound</span>
+        <span class="v ko">부산·경주 인바운드 미식 리트리트 · 2박 3일</span>
+        <span class="v en">Inbound Busan–Gyeongju food retreat · 3D2N</span>
+      </li>
+      <li>
+        <span class="k">04 / Licence</span>
         <span class="v ko">국내외여행업 제2026-000007호 · EN·JP·CN</span>
         <span class="v en">Travel business No. 2026-000007 · EN·JP·CN</span>
       </li>
@@ -1272,18 +1322,125 @@ a.go{display:inline-flex;align-items:center;justify-content:center}
     </div>
   </section>
 
-  <!-- ==================== HOW THE TWO LINES RUN ==================== -->
+  <!-- ==================== INBOUND: REAL FOOD RETREAT ==================== -->
+  <section class="pad" id="inbound">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <span class="eyebrow">03 — Inbound · signature retreat</span>
+        <h2 class="sec-h">
+          <span class="ko">부산에서 경주까지, 사흘의 <span class="hl">진짜 밥상</span></span>
+          <span class="en">Three days of <span class="hl">real tables</span>, Busan to Gyeongju</span>
+        </h2>
+        <p class="sec-p">
+          <span class="ko">해외에서 부산으로 오는 분들을 위한 2박 3일 소규모 미식 리트리트입니다. 자갈치에서 그날의 생선을 고르고, 기장 항구에서 멸치와 미역을 만나고, 경주 한옥에서 전통주 한 잔으로 하루를 닫습니다. 6~12인, 영어 진행.</span>
+          <span class="en">A three-day small-group food retreat for travellers arriving in Busan: choose the day’s fish at Jagalchi, meet the anchovy and seaweed boats of Gijang, and close the day over a glass of Gyeongju’s traditional liquor in a hanok. Six to twelve guests, hosted in English.</span>
+        </p>
+      </div>
+
+      <div class="ret-grid">
+        <figure class="ret-map rv">
+          <img src="assets/food-retreat-map.jpg" alt="부산 — 기장 — 경주 2박 3일 미식 리트리트 노선 지도" width="1024" height="1536" loading="lazy">
+          <figcaption>Busan · Gijang · Gyeongju — 3D2N</figcaption>
+        </figure>
+
+        <div class="rv">
+          <div class="ret-days">
+            <div class="ret-day">
+              <div class="ret-dh"><span class="ret-dn">DAY 1</span><span class="ret-dt"><span class="ko">부산 — 시장에서 식탁으로</span><span class="en">Busan — market to table</span></span></div>
+              <ul>
+                <li><span class="ko">부산역·김해공항 픽업 — 전용 차량으로 자갈치시장</span><span class="en">Meet at Busan Station or Gimhae Airport; private transfer to Jagalchi Market</span></li>
+                <li><span class="ko">1층 수산물 시장에서 그날의 생선을 고르고, 2층 초장집에서 회로 (상차림비 포함)</span><span class="en">Choose the day’s fish on the ground floor and have it prepared upstairs</span></li>
+                <li><span class="ko">국제시장·BIFF 광장 — 씨앗호떡, 어묵, 비빔당면 세 가지</span><span class="en">Gukje Market and BIFF Square — seed hotteok, fishcake, bibim dangmyeon</span></li>
+                <li><span class="ko">동래온천 파전 골목 — 동래파전과 막걸리 저녁, 부산에서 1박</span><span class="en">Dongnae pajeon alley — pajeon and makgeolli for dinner; night in Busan</span></li>
+              </ul>
+            </div>
+
+            <div class="ret-day">
+              <div class="ret-dh"><span class="ret-dn">DAY 2</span><span class="ret-dt"><span class="ko">기장 · 경주 — 항구에서 한옥으로</span><span class="en">Gijang and Gyeongju — harbour to hanok</span></span></div>
+              <ul>
+                <li><span class="ko">부산 출발, 기장 대변항으로 (차로 약 40분)</span><span class="en">Leave Busan for Daebyeon port in Gijang (about 40 minutes by car)</span></li>
+                <li><span class="ko">멸치 건조장과 어선을 보고, 계절의 점심 — 멸치회, 또는 기장 미역·전복·붕장어</span><span class="en">Anchovy drying racks and fishing boats, then a seasonal lunch — anchovy hoe, or Gijang seaweed, abalone and conger</span></li>
+                <li><span class="ko">해동용궁사 — 바다에 붙은 절에서 잠깐</span><span class="en">Haedong Yonggungsa — a temple standing on the sea</span></li>
+                <li><span class="ko">경주로 이동, 황리단길과 대릉원 산책</span><span class="en">On to Gyeongju; a walk along Hwangnidan-gil and Daereungwon</span></li>
+                <li><span class="ko">교촌마을 음식 공방 — 찰보리고추장 또는 오곡면 만들기 (40~50분)</span><span class="en">Gyo-chon village workshop — barley gochujang or five-grain noodles (40–50 min)</span></li>
+                <li><span class="ko">한옥 저녁상, 경주교동법주 한 잔과 함께. 경주 한옥에서 1박</span><span class="en">Dinner at a hanok table with a glass of Kyodong beopju; night in a Gyeongju hanok</span></li>
+              </ul>
+            </div>
+
+            <div class="ret-day">
+              <div class="ret-dh"><span class="ret-dn">DAY 3</span><span class="ret-dt"><span class="ko">경주 — 사찰의 밥상, 그리고 부산으로</span><span class="en">Gyeongju — the temple table, then Busan</span></span></div>
+              <ul>
+                <li><span class="ko">이른 아침 첨성대·월정교 산책 (선택)</span><span class="en">Early walk past Cheomseongdae and Woljeonggyo bridge (optional)</span></li>
+                <li><span class="ko">불국사·석굴암 — 계절 일몰에 맞춰 순서를 바꿉니다</span><span class="en">Bulguksa and Seokguram, with the order set to the season’s daylight</span></li>
+                <li><span class="ko">사찰음식 점심 — 경주 사찰과 사전 예약한 공양</span><span class="en">Temple-food lunch — a meal arranged in advance with a Gyeongju temple</span></li>
+                <li><span class="ko">부산으로 이동 (차로 약 1시간 20분), 16시경 부산역·김해공항 도착</span><span class="en">Return to Busan (about 1 h 20 min by car), arriving around 16:00</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="ret-io">
+            <div>
+              <h4>Included</h4>
+              <ul>
+                <li><span class="ko">숙소 2박 — 부산 호텔 1박, 경주 한옥 1박 (2인 1실)</span><span class="en">Two nights — one Busan hotel, one Gyeongju hanok (twin share)</span></li>
+                <li><span class="ko">전용 차량·기사 3일, 부산역·김해공항 픽업 포함</span><span class="en">Private car and driver for three days, station or airport pickup</span></li>
+                <li><span class="ko">영어 진행자 (한국어·일본어·중국어 요청 시)</span><span class="en">English-speaking host (KR · JP · CN on request)</span></li>
+                <li><span class="ko">식사 7회 — 조식 2 · 중식 3 · 석식 2</span><span class="en">Seven meals — two breakfasts, three lunches, two dinners</span></li>
+                <li><span class="ko">자갈치 상차림비와 시장 시식 3종</span><span class="en">Jagalchi table charge and three market tastings</span></li>
+                <li><span class="ko">교촌마을 음식 공방 1회 (재료비 포함)</span><span class="en">One Gyo-chon village food workshop, materials included</span></li>
+                <li><span class="ko">경주교동법주 시음 1잔</span><span class="en">One glass of Kyodong beopju</span></li>
+                <li><span class="ko">해동용궁사·불국사·석굴암 입장료</span><span class="en">Entrance to Haedong Yonggungsa, Bulguksa and Seokguram</span></li>
+                <li><span class="ko">사찰음식 점심 (사전 예약)</span><span class="en">Temple-food lunch (booked in advance)</span></li>
+              </ul>
+            </div>
+            <div class="exc">
+              <h4>Not included</h4>
+              <ul>
+                <li><span class="ko">항공권</span><span class="en">Flights</span></li>
+                <li><span class="ko">K-ETA·비자 등 입국 서류</span><span class="en">K-ETA, visa and entry documents</span></li>
+                <li><span class="ko">여행자보험 (가입 대행, 보험료 별도)</span><span class="en">Travel insurance (arranged, premium extra)</span></li>
+                <li><span class="ko">주류 추가와 개인 음료</span><span class="en">Extra alcohol and drinks</span></li>
+                <li><span class="ko">개인 쇼핑·기념품</span><span class="en">Personal shopping and gifts</span></li>
+                <li><span class="ko">1인실 추가 요금</span><span class="en">Single-room supplement</span></li>
+                <li><span class="ko">가이드·기사 팁 (선택)</span><span class="en">Tips for the host and driver (optional)</span></li>
+                <li><span class="ko">일정 외 추가 숙박</span><span class="en">Extra nights outside the itinerary</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="ret-foot">
+            <div class="ret-price">
+              <span class="lbl"><span class="ko">1인 · 2인 1실 · 8인 기준 · 최소 6인 출발</span><span class="en">Per person · twin share · based on eight guests</span></span>
+              <b>US$790<span class="sm">~</span></b>
+              <em><span class="ko">On request — 최종 금액은 견적서로 확정</span><span class="en">On request — final amount by quotation</span></em>
+            </div>
+            <div class="ret-acts">
+              <button type="button" class="btn sky" data-open="retreat"><span class="ko">일정 자세히</span><span class="en">Full itinerary</span></button>
+              <button type="button" class="btn line" data-inq="retreat"><span class="ko">문의</span><span class="en">Ask</span></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p class="sec-note">
+        <span class="ko">표시 금액은 8인 기준 1인 시작가(US$790)입니다. 최소 출발 인원은 6인이고, 6~7인은 차량·진행자 비중이 커져 1인당 금액이 올라갑니다. 시즌·숙소 등급·환율에 따라 달라지며 최종 금액은 견적서로 확정합니다. 자갈치시장은 매월 1·3·5째 화요일에 쉬어 그 주는 일정 순서를 바꿉니다. 대변항 멸치회는 봄·초여름 제철이고, 그 밖의 계절에는 기장 미역·전복·붕장어 요리로 대신합니다. 경주교동법주 제조장은 일반 견학을 하지 않으며, 원하시면 교촌안길 제조장에서 직접 구입합니다. 사찰음식과 음식 공방은 해당 기관의 예약 가능 여부에 따라 확정됩니다. 취소·환불은 국내여행 표준약관 기준을 적용하고, 예약금·잔금 일정은 견적서에 함께 적습니다.</span>
+        <span class="en">Prices start at US$790 per person on a basis of eight guests. Six is the minimum number to run the retreat; with six or seven guests the car and host are shared by fewer people and the per-person rate rises. Rates vary with season, hotel class and exchange rate, and the final amount is confirmed by quotation. Jagalchi Market closes on the first, third and fifth Tuesday of each month, and the itinerary order changes that week. Anchovy hoe at Daebyeon is a spring and early-summer dish; in other seasons Gijang seaweed, abalone and conger take its place. The Kyodong beopju brewery does not run general tours — the glass is poured at dinner, and the bottle can be bought at the brewery on Gyo-chon lane. Temple food and the village workshop are confirmed against the venue’s availability. Cancellation follows Korea’s standard domestic travel terms, and the deposit and balance schedule is set out in the quotation.</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- ==================== HOW THE THREE LINES RUN ==================== -->
   <section class="pad on-dark" id="private">
     <div class="wrap">
       <div class="sec-head rv" style="max-width:620px">
-        <span class="eyebrow">03 — How the two lines run</span>
+        <span class="eyebrow">04 — How the three lines run</span>
         <h2 class="sec-h">
-          <span class="ko">두 개의 축을<br><span class="hl">나눠서</span> 운영합니다</span>
-          <span class="en">Two lines,<br>run <span class="hl">separately</span></span>
+          <span class="ko">세 개의 축을<br><span class="hl">나눠서</span> 운영합니다</span>
+          <span class="en">Three lines,<br>run <span class="hl">separately</span></span>
         </h2>
         <p class="sec-p">
-          <span class="ko">유학생 투어와 기관 연수는 준비할 것이 다릅니다. 그래서 모집·설계·정산 방식을 나눠서 운영합니다.</span>
-          <span class="en">Student tours and institutional study trips need different preparation, so recruitment, design and settlement are run separately.</span>
+          <span class="ko">유학생 투어, 기관 연수, 인바운드 리트리트는 준비할 것이 다릅니다. 그래서 모집·설계·정산 방식을 나눠서 운영합니다.</span>
+          <span class="en">Student tours, institutional study trips and inbound retreats each need different preparation, so recruitment, design and settlement are run separately.</span>
         </p>
       </div>
 
@@ -1309,6 +1466,15 @@ a.go{display:inline-flex;align-items:center;justify-content:center}
         <div class="pv-item rv">
           <span class="pv-no">03</span>
           <div>
+            <h3><span class="ko">부산·경주 인바운드 미식 리트리트</span><span class="en">Inbound food retreats</span></h3>
+            <span class="sub">Inbound · Busan → Gyeongju</span>
+            <p><span class="ko">해외에서 부산으로 오는 분들을 위한 2박 3일 소규모 미식 리트리트입니다. 자갈치·기장·경주를 한 노선으로 잇고, 6~12인·영어 진행. 판매는 문의·견적 방식이라 고정 출발일이 없습니다.</span>
+            <span class="en">Three-day food retreats for travellers arriving in Busan — Jagalchi, Gijang and Gyeongju on one route, six to twelve guests, hosted in English. Sold by inquiry and quotation, with no fixed departure dates.</span></p>
+          </div>
+        </div>
+        <div class="pv-item rv">
+          <span class="pv-no">04</span>
+          <div>
             <h3><span class="ko">라이선스와 안전</span><span class="en">Licence &amp; safety</span></h3>
             <span class="sub">Licensed operator</span>
             <p><span class="ko">국내외여행업 제2026-000007호로 직접 기획·판매합니다. 여행자 보험, 취소·환불 규정, 정산 기준을 문서로 먼저 안내합니다.</span>
@@ -1323,7 +1489,7 @@ a.go{display:inline-flex;align-items:center;justify-content:center}
   <section class="pad why" id="why">
     <div class="wrap">
       <div class="sec-head rv">
-        <span class="eyebrow">04 — Why LINSK</span>
+        <span class="eyebrow">05 — Why LINSK</span>
         <h2 class="sec-h">
           <span class="ko">왜 LINSK Travel인가</span>
           <span class="en">Why LINSK Travel</span>
@@ -1381,7 +1547,7 @@ a.go{display:inline-flex;align-items:center;justify-content:center}
   <section class="pad" id="company">
     <div class="wrap">
       <div class="sec-head rv">
-        <span class="eyebrow">05 — Company &amp; partners</span>
+        <span class="eyebrow">06 — Company &amp; partners</span>
         <h2 class="sec-h">
           <span class="ko">한 팀 안에 <span class="hl">여행 · 미디어 · 출판 · 행사</span></span>
           <span class="en">Travel, media, publishing and events — <span class="hl">one team</span></span>
@@ -1397,8 +1563,8 @@ a.go{display:inline-flex;align-items:center;justify-content:center}
           <span class="n">01 / Travel</span>
           <h3>LINSK Travel</h3>
           <span class="sub">Domestic &amp; international travel</span>
-          <p><span class="ko">국내외여행업 제2026-000007호. 한국 거주 외국인 유학생의 국내·해외 투어와, 기업·공기업·대학의 해외 연수·답사를 기획하고 운영합니다.</span>
-          <span class="en">Licensed for domestic and international travel (No. 2026-000007). Tours in and from Korea for international students, and overseas study trips for companies, public bodies and universities.</span></p>
+          <p><span class="ko">국내외여행업 제2026-000007호. 한국 거주 외국인 유학생의 국내·해외 투어, 기업·공기업·대학의 해외 연수·답사, 그리고 해외에서 부산으로 오는 인바운드 미식 리트리트를 기획하고 운영합니다.</span>
+          <span class="en">Licensed for domestic and international travel (No. 2026-000007). Tours in and from Korea for international students, overseas study trips for companies, public bodies and universities, and inbound food retreats from Busan to Gyeongju.</span></p>
           <span class="tagline">Licence No. 2026-000007</span>
         </div>
         <div class="cap rv">
@@ -1467,7 +1633,7 @@ a.go{display:inline-flex;align-items:center;justify-content:center}
   <section class="pad" id="process">
     <div class="wrap">
       <div class="sec-head rv">
-        <span class="eyebrow">06 — How it works</span>
+        <span class="eyebrow">07 — How it works</span>
         <h2 class="sec-h"><span class="ko">진행 방식</span><span class="en">How it works</span></h2>
       </div>
       <div class="steps">
@@ -1639,6 +1805,7 @@ a.go{display:inline-flex;align-items:center;justify-content:center}
             <option value="art" data-ko="로컬 아트 &amp; 크래프트 체험 (반일/원데이)" data-en="Local Art &amp; Craft Experience (half/full day)">로컬 아트 &amp; 크래프트 체험</option>
             <option value="study" data-ko="기업·공기업·대학 해외 연수·답사" data-en="Overseas study trips &amp; inspection tours">기업·공기업·대학 해외 연수·답사</option>
             <option value="cruise" data-ko="부산 요트·야경 크루즈 (단체)" data-en="Busan Yacht &amp; Night Cruise (groups)">부산 요트·야경 크루즈</option>
+            <option value="retreat" data-ko="부산·경주 리얼 푸드 리트리트 (2박 3일 · 인바운드)" data-en="Busan &amp; Gyeongju Real Food Retreat (3D2N · inbound)">부산·경주 리얼 푸드 리트리트</option>
                         <option value="australia" data-ko="호주 골드코스트 · 브리즈번 14일 가족 영어캠프 · 한달살기" data-en="Australia: 14-day family English camp &amp; month-long stay">호주 14일 가족 영어캠프 · 한달살기</option>
             <option value="mediterranean" data-ko="유럽 답사·크루즈 7박 8일" data-en="Europe: cruise programme 7N8D">유럽 답사·크루즈 7박 8일</option>
             <option value="nhatrang" data-ko="나트랑 리조트 · 기업 워크숍 3박 5일" data-en="Nha Trang resort &amp; workshop 3N5D">나트랑 리조트 · 기업 워크숍</option>
@@ -1955,6 +2122,43 @@ a.go{display:inline-flex;align-items:center;justify-content:center}
       notes:{ko:['기상 특보·선박 점검 시 일정 변경 또는 해당 금액 환불','인원·날짜에 맞춰 견적을 드립니다.','국내 당일여행 취소 기준 적용 (3일 전 전액 환급)'],
              en:['Weather warnings or vessel checks may change the route, with a refund for the affected part','Quoted to your party and dates','Domestic day-tour cancellation terms apply (full refund up to 3 days before)']}
     },
+    retreat: {
+      no:'10',
+      tag:{ko:'인바운드 · 2박 3일 · 소규모', en:'Inbound · 3D2N · small group'},
+      route:'BUSAN → GIJANG → GYEONGJU → BUSAN',
+      title:{ko:'부산·경주 리얼 푸드 리트리트', en:'Busan &amp; Gyeongju Real Food Retreat'},
+      lead:{
+        ko:'해외에서 부산으로 오는 분들을 위한 2박 3일 미식 리트리트입니다. 자갈치시장 1층에서 그날의 생선을 고르고 2층에서 회로 먹고, 기장 대변항에서 멸치와 미역을 보고, 경주 한옥에서 경주교동법주 한 잔으로 하루를 닫습니다. 6~12인 소규모, 영어로 진행합니다.',
+        en:'A three-day food retreat for travellers arriving in Busan — choose the day’s fish on the ground floor at Jagalchi and eat it upstairs, meet the anchovy and seaweed boats at Gijang’s Daebyeon port, and close the day in a Gyeongju hanok over a glass of Kyodong beopju. Six to twelve guests, hosted in English.'
+      },
+      facts:{
+        ko:['2박 3일 · 6–12인','부산 호텔 1박 · 경주 한옥 1박','영어 진행 (한국어·일본어·중국어 요청 시)','1인 US$790부터 (8인 기준)'],
+        en:['3 days, 2 nights · 6–12 guests','One night Busan hotel, one night Gyeongju hanok','Hosted in English (KR · JP · CN on request)','From US$790 per person (8 guests)']
+      },
+      hl:{
+        ko:['자갈치시장 — 1층에서 고르고 2층 초장집에서 회로','기장 대변항 — 멸치와 미역의 항구, 계절에 맞춘 점심','경주 교촌마을 음식 공방과 한옥 저녁상, 경주교동법주 한 잔','마지막 날 사찰음식 점심과 불국사·석굴암'],
+        en:['Jagalchi Market — choose downstairs, eat hoe upstairs','Gijang’s Daebyeon port — anchovy and seaweed harbour, a seasonal lunch','A Gyo-chon village food workshop, a hanok dinner and a glass of Kyodong beopju','Temple food, Bulguksa and Seokguram on the last day']
+      },
+      price:{type:'quote', cur:'USD', from:790, min:0, max:0, unit:{ko:'인원·일정 맞춤 견적', en:'quoted per group and dates'}},
+      dayLabel:'DAY',
+      days:[
+        {t:{ko:'부산 — 시장에서 식탁으로',en:'Busan — market to table'}, l:{
+          ko:['부산역·김해공항 픽업 — 전용 차량으로 자갈치시장','1층 수산물 시장에서 그날의 생선을 고르고, 2층 초장집에서 회로 (상차림비 포함)','국제시장·BIFF 광장 — 씨앗호떡, 어묵, 비빔당면 세 가지','동래온천 파전 골목에서 동래파전과 막걸리 저녁, 부산에서 1박'],
+          en:['Meet at Busan Station or Gimhae Airport; private transfer to Jagalchi Market','Choose the day’s fish on the ground floor and have it prepared upstairs','Gukje Market and BIFF Square — seed hotteok, fishcake, bibim dangmyeon','Pajeon and makgeolli in Dongnae; night in Busan']}},
+        {t:{ko:'기장 · 경주 — 항구에서 한옥으로',en:'Gijang and Gyeongju — harbour to hanok'}, l:{
+          ko:['부산 출발, 기장 대변항으로 (차로 약 40분)','멸치 건조장과 어선, 그리고 계절의 점심 — 멸치회 또는 기장 미역·전복·붕장어','해동용궁사 — 바다에 붙은 절','경주로 이동, 황리단길과 대릉원 산책','교촌마을 음식 공방 — 찰보리고추장 또는 오곡면 만들기 (40~50분)','한옥 저녁상, 경주교동법주 한 잔과 함께. 경주 한옥에서 1박'],
+          en:['Leave Busan for Daebyeon port in Gijang (about 40 minutes)','Anchovy drying racks and fishing boats, then a seasonal lunch','Haedong Yonggungsa, a temple standing on the sea','On to Gyeongju; Hwangnidan-gil and Daereungwon on foot','A Gyo-chon village workshop — barley gochujang or five-grain noodles','A hanok dinner with a glass of Kyodong beopju; night in a Gyeongju hanok']}},
+        {t:{ko:'경주 — 사찰의 밥상, 그리고 부산으로',en:'Gyeongju — the temple table, then Busan'}, l:{
+          ko:['이른 아침 첨성대·월정교 산책 (선택)','불국사·석굴암 — 계절 일몰에 맞춰 순서를 바꿉니다','사찰음식 점심 — 경주 사찰과 사전 예약한 공양','부산으로 이동 (차로 약 1시간 20분), 16시경 부산역·김해공항 도착'],
+          en:['An early walk past Cheomseongdae and Woljeonggyo bridge, optional','Bulguksa and Seokguram, with the order set to the season’s daylight','Temple-food lunch — a meal arranged in advance with a Gyeongju temple','Return to Busan (about 1 h 20 min by car), arriving around 16:00']}}
+      ],
+      inc:{ko:['숙소 2박 (부산 호텔 1박, 경주 한옥 1박 · 2인 1실)','전용 차량·기사 3일, 부산역·김해공항 픽업 포함','영어 진행자 (한국어·일본어·중국어 요청 시)','식사 7회 (조식 2 · 중식 3 · 석식 2)','자갈치 상차림비와 시장 시식 3종','교촌마을 음식 공방 1회 (재료비 포함)','경주교동법주 시음 1잔','해동용궁사·불국사·석굴암 입장료','사찰음식 점심 (사전 예약)'],
+           en:['Two nights — one Busan hotel, one Gyeongju hanok (twin share)','Private car and driver for three days, station or airport pickup','English-speaking host (KR · JP · CN on request)','Seven meals — two breakfasts, three lunches, two dinners','Jagalchi table charge and three market tastings','One Gyo-chon village food workshop, materials included','One glass of Kyodong beopju','Entrance to Haedong Yonggungsa, Bulguksa and Seokguram','Temple-food lunch, booked in advance']},
+      exc:{ko:['항공권','K-ETA·비자 등 입국 서류','여행자보험 (가입 대행, 보험료 별도)','주류 추가와 개인 음료','개인 쇼핑·기념품','1인실 추가 요금','가이드·기사 팁 (선택)','일정 외 추가 숙박'],
+           en:['Flights','K-ETA, visa and entry documents','Travel insurance (arranged, premium extra)','Extra alcohol and drinks','Personal shopping and gifts','Single-room supplement','Tips for the host and driver, optional','Extra nights outside the itinerary']},
+      notes:{ko:['표시 금액은 8인 기준 1인 시작가(US$790)입니다. 최소 출발 인원은 6인이고, 6~7인은 차량·진행자 비중이 커져 1인당 금액이 올라갑니다.','자갈치시장은 매월 1·3·5째 화요일에 쉽니다. 그 주의 출발은 자갈치를 둘째 날로 옮깁니다.','대변항 멸치회는 봄·초여름 제철이고, 그 밖의 계절에는 기장 미역·전복·붕장어 요리로 대신합니다.','경주교동법주 제조장은 일반 견학을 운영하지 않습니다. 저녁상에 한 잔을 올리고, 원하시면 교촌안길 제조장에서 직접 구입합니다.','사찰음식과 음식 공방은 해당 기관의 예약 가능 여부에 따라 확정됩니다. 불국사·석굴암 순서는 계절 일몰에 맞춰 바뀔 수 있습니다.','취소·환불은 국내여행 표준약관 기준을 적용하고, 예약금·잔금 일정은 견적서에 함께 적습니다.'],
+             en:['Prices start at US$790 per person on a basis of eight guests; six is the minimum to run, and with six or seven the car and host are shared by fewer people, so the per-person rate rises.','Jagalchi Market closes on the first, third and fifth Tuesday of the month; that week Jagalchi moves to day two.','Anchovy hoe is a spring and early-summer dish; in other seasons Gijang seaweed, abalone and conger take its place.','The Kyodong beopju brewery does not run general tours — the glass is poured at dinner and the bottle can be bought at the brewery on Gyo-chon lane.','Temple food and the village workshop depend on the venue’s availability, and the order of Bulguksa and Seokguram follows the season’s daylight.','Cancellation follows Korea’s standard domestic travel terms; the deposit and balance schedule is set out in the quotation.']}
+    },
     australia: {
       no:'07',
       tag:{ko:'호주 · 14일 가족 캠프 · 한달살기', en:'Australia · 14-day family camp · month-long stay'},
@@ -2180,6 +2384,8 @@ a.go{display:inline-flex;align-items:center;justify-content:center}
       : (p.type === 'pp'
           ? (p.max ? money(p.min,p.cur) + ' – ' + money(p.max,p.cur) : money(p.min,p.cur) + '~')
           : money(p.min,p.cur) + '~');
+    /* 인바운드 리트리트처럼 '맞춤 견적 + 시작가'를 함께 보여줄 때 (price.from) */
+    if (p.type === 'quote' && p.from) priceLine += ' · ' + money(p.from, p.cur || 'USD') + '~';
 
     var html = '';
     html += '<div class="td-price"><div><span class="lbl">' + (p.type === 'quote' ? (L==='ko'?'가격':'Price') : (L==='ko'?'시작가':'From')) + '</span><strong>' + priceLine + '</strong></div>'
