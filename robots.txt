@@ -1,8 +1,9 @@
 # ───────────────────────────────────────────────────────────────
 # books.linsk.co.kr — LINSK Co., Ltd. · LINSK Books · Jihye Nam
-# 검색엔진(구글·네이버·다음·빙)은 환영합니다.
+# 검색엔진(구글·네이버·다음·빙)과 AI 검색·답변 에이전트는 환영합니다.
 # AI 학습·데이터셋 수집 크롤러는 허용하지 않습니다.
-# Search engines are welcome. AI training / dataset crawlers are not.
+# Search engines and AI answer/search agents are welcome.
+# AI training / dataset crawlers are not.
 # 저작권 문의: info@linsk.co.kr · https://books.linsk.co.kr/rights/
 # ───────────────────────────────────────────────────────────────
 
@@ -16,6 +17,24 @@ Disallow: /lab/admin/
 Disallow: /*?print=
 
 Sitemap: https://books.linsk.co.kr/sitemap.xml
+
+# ── AI 검색·답변 에이전트 (GEO — 명시적 허용) ────────────────────
+# AI search and answer agents are explicitly allowed so that ChatGPT,
+# Perplexity, Claude and similar assistants can read and cite public pages.
+# Internal paths stay excluded, exactly as for general crawlers.
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+Allow: /
+Disallow: /office/
+Disallow: /estate/
+Disallow: /life/
+Disallow: /bid/
+Disallow: /lab/admin/
+Disallow: /*?print=
 
 # ── AI 학습·데이터 수집 크롤러 (전체 차단) ──────────────────────
 # Generative-AI training crawlers: no access to text, images or PDFs.
@@ -40,6 +59,9 @@ Disallow: /
 
 # 참고 / Note
 # ·AI 검색·답변용 에이전트(OAI-SearchBot, ChatGPT-User, PerplexityBot,
-#   Claude-User 등)는 검색 노출(GEO)을 위해 막지 않았습니다.
-#  AI answer/search agents are intentionally left open for search visibility.
+#   Perplexity-User, Claude-SearchBot, Claude-User)는 검색 노출(GEO)을 위해
+#   위에서 명시적으로 허용했습니다. 답변 엔진이 공개 페이지를 읽고 인용할 수 있습니다.
+#  AI answer/search agents are explicitly allowed above for search visibility (GEO).
+# ·AI 학습·데이터셋 수집 크롤러(GPTBot, ClaudeBot, Google-Extended 등)는 계속 차단합니다.
+#  AI training / dataset crawlers remain disallowed.
 # ·noai · noimageai 는 공개 페이지 <head> 의 robots 메타에도 함께 걸려 있습니다.
