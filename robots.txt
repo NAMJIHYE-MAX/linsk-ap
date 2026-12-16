@@ -8,13 +8,13 @@
 # ───────────────────────────────────────────────────────────────
 
 User-agent: *
-Allow: /
 Disallow: /office/
 Disallow: /estate/
 Disallow: /life/
 Disallow: /bid/
 Disallow: /lab/admin/
 Disallow: /*?print=
+Allow: /
 
 Sitemap: https://books.linsk.co.kr/sitemap.xml
 
@@ -28,13 +28,13 @@ User-agent: PerplexityBot
 User-agent: Perplexity-User
 User-agent: Claude-SearchBot
 User-agent: Claude-User
-Allow: /
 Disallow: /office/
 Disallow: /estate/
 Disallow: /life/
 Disallow: /bid/
 Disallow: /lab/admin/
 Disallow: /*?print=
+Allow: /
 
 # ── AI 학습·데이터 수집 크롤러 (전체 차단) ──────────────────────
 # Generative-AI training crawlers: no access to text, images or PDFs.
