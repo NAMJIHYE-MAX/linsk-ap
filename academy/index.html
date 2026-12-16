@@ -434,12 +434,21 @@ a.part:hover{text-decoration:none}
 .ecard .lk .arw{transition:transform .18s}
 .ecard:hover .lk .arw{transform:translateX(3px)}
 .ecard .meta{font-size:11.5px;color:var(--muted);margin-top:8px}
+/* 2027 1기 대기자 신청 */
+.wl-top{display:inline-flex;align-items:center;gap:7px;margin-top:14px;padding:9px 15px;border-radius:999px;border:1px solid rgba(255,30,138,.34);background:rgba(255,30,138,.06);font-size:12.5px;font-weight:600;color:var(--pink-deep);transition:.18s}
+.wl-top:hover{background:rgba(255,30,138,.12);transform:translateY(-1px)}
+.wl-card{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px;border:1px solid rgba(255,30,138,.30);border-radius:var(--r);background:linear-gradient(180deg,var(--pink-soft),#fff 78%);padding:24px 26px;margin-bottom:16px}
+.wl-card .txt{flex:1 1 340px}
+.wl-card .k{font-size:9.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--pink)}
+.wl-card h3{font-family:var(--serif);font-size:19px;font-weight:700;color:var(--ink);margin-top:7px;letter-spacing:-.02em}
+.wl-card p{font-size:13px;line-height:1.72;color:var(--body);margin-top:8px;font-weight:300}
+.wl-card .btn{flex:none}
 .flow4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:24px}
 .flow4 div{background:#fff;border:1px solid var(--line);border-radius:3px;padding:14px 16px}
 .flow4 i{font-style:normal;font-size:9.5px;font-weight:700;letter-spacing:.16em;color:var(--pink);display:block}
 .flow4 b{display:block;font-size:13.5px;color:var(--ink);margin-top:5px;font-weight:700}
 .flow4 span{display:block;font-size:11.5px;color:var(--muted);margin-top:3px;line-height:1.55}
-@media(max-width:900px){.enroll{grid-template-columns:1fr}.flow4{grid-template-columns:1fr 1fr}}
+@media(max-width:900px){.enroll{grid-template-columns:1fr}.flow4{grid-template-columns:1fr 1fr}.wl-card{padding:20px}.wl-card .btn{width:100%}}
 
 /* ============ info ============ */
 .info-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:26px;align-items:start}
@@ -559,6 +568,7 @@ a.part:hover{text-decoration:none}
         <p class="hero-en">LINSK Lifelong Education Center — a 16-lecture PCO master course and five signature courses</p>
         <p class="hero-sub">행사 하나를 6축 기획서에서 결과보고서까지 끌고 가는 <b>16강 정규 마스터 과정</b>을 새로 열었습니다. 이벤트 기획, 출판, 여행상품, 기록, 한국어 스피치의 <b>5개 시그니처 과정</b>도 함께 운영합니다. 외국인 유학생과 글로벌 인재를 위한 두 과정은 한국어와 영어를 함께 표기합니다.</p>
         <div class="status"><span class="dot" aria-hidden="true"></span>원격평생교육시설 신고 준비 중 · Filing in preparation</div>
+        <a class="wl-top" href="https://docs.google.com/forms/d/e/1FAIpQLSc8BOgf4dnD1NUTBubV3d0PCE3VszVpAbxiVxJ3nsJ7hA-v2g/viewform" target="_blank" rel="noopener">2027년 1기 대기자 받는 중 · 개강 확정 시 신청 순서대로 먼저 안내 <span aria-hidden="true">→</span></a>
         <div class="hero-cta">
           <a class="btn btn-pink" href="#master">16강 마스터 과정 <span aria-hidden="true">→</span></a>
           <a class="btn btn-line" href="#courses">5개 시그니처 과정</a>
@@ -1037,7 +1047,16 @@ a.part:hover{text-decoration:none}
         <h2>수강 등록과 <em>문의</em></h2>
         <p class="en">Enrol or ask us anything — Korean or English.</p>
       </div>
-      <p>과정을 고르셨다면 두 곳 중 편한 채널로 알려 주세요. 어떤 과정인지, 어떻게 듣고 싶은지만 있으면 나머지는 저희가 안내합니다.</p>
+      <p>과정을 고르셨다면 아래 채널 중 편한 곳으로 알려 주세요. 개강 시기가 확정되지 않은 과정은 <b>대기자 신청</b>을 남겨 두시면 확정되는 순서대로 안내드립니다.</p>
+    </div>
+
+    <div class="wl-card">
+      <div class="txt">
+        <p class="k">Waiting list · 2027 1기</p>
+        <h3>2027년 1기 대기자 신청</h3>
+        <p>성함·이메일·관심 과정만 남기면 됩니다. 신청은 무료이고, 개강 일정이 확정되면 신청하신 순서대로 먼저 안내드립니다. 신청만으로 등록이 확정되지는 않습니다.</p>
+      </div>
+      <a class="btn btn-pink" href="https://docs.google.com/forms/d/e/1FAIpQLSc8BOgf4dnD1NUTBubV3d0PCE3VszVpAbxiVxJ3nsJ7hA-v2g/viewform" target="_blank" rel="noopener">대기자 신청 폼 열기 <span aria-hidden="true">→</span></a>
     </div>
 
     <div class="enroll">
