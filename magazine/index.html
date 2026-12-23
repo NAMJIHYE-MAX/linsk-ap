@@ -191,6 +191,34 @@
   ]
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "LINSK GLOBAL | 부산 글로벌 브리프 제1호 (2026.12.23)",
+  "alternativeHeadline": "LINSK GLOBAL | Busan Global Brief No. 1 (23 Dec 2026)",
+  "url": "https://books.linsk.co.kr/magazine/#brief01",
+  "mainEntityOfPage": "https://books.linsk.co.kr/magazine/",
+  "datePublished": "2026-12-23",
+  "inLanguage": ["ko", "en"],
+  "image": ["https://books.linsk.co.kr/magazine/assets/brief01/linsk_global_magazine_01.png"],
+  "author": { "@type": "Person", "name": "남지혜", "alternateName": "Jihye Nam", "honorificSuffix": "Ph.D." },
+  "publisher": { "@type": "Organization", "name": "LINSK Co., Ltd.", "alternateName": "주식회사 린스크", "url": "https://linsk.co.kr" },
+  "isPartOf": {
+    "@type": "PublicationIssue",
+    "issueNumber": "01",
+    "datePublished": "2026-12-23",
+    "isPartOf": { "@type": "Periodical", "name": "LINSK GLOBAL", "alternateName": "부산에서 세계로" }
+  },
+  "about": [
+    "international students in Busan",
+    "employment and visas for international students",
+    "public institutions relocating to Busan",
+    "foreign entrepreneurs in Busan",
+    "Busan daily news brief"
+  ]
+}
+</script>
 <style>
 /* ================= tokens ================= */
 *,*::before,*::after{box-sizing:border-box}
@@ -983,6 +1011,67 @@ h1.mast em{font-style:normal;color:var(--pink)}
   .jie-teaser .teaser-grid{grid-template-columns:1fr}
   .jie-teaser figure{max-width:180px}
 }
+
+/* ================= busan global brief · issue 01 ================= */
+.brief{background:var(--cream);border-top:2px solid var(--ink);padding:60px 0 72px}
+.brief-top{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;padding-bottom:16px;border-bottom:1px solid var(--line-2)}
+.brief-badge{
+  margin-left:auto;display:inline-flex;align-items:center;gap:8px;
+  font-size:9px;font-weight:700;letter-spacing:.16em;color:#fff;background:var(--pink);
+  padding:6px 10px;border-radius:2px;line-height:1;text-transform:uppercase;white-space:nowrap;
+}
+.brief-grid{
+  display:grid;grid-template-columns:minmax(0,1fr) 350px;grid-template-areas:"head side" "list side";
+  column-gap:52px;row-gap:0;margin-top:30px;align-items:start;
+}
+.brief-head{grid-area:head}
+.brief-head h2{
+  font-family:var(--serif);font-weight:700;color:var(--ink);
+  font-size:clamp(28px,3.8vw,42px);line-height:1.22;letter-spacing:-.03em;
+}
+.brief-head h2 em{font-style:normal;color:var(--pink)}
+.brief-sub{font-family:var(--serif);font-weight:700;font-size:16.5px;line-height:1.6;color:var(--sky-deep);margin-top:12px;letter-spacing:.01em}
+.brief-byline{font-size:11.5px;letter-spacing:.03em;color:var(--muted);margin-top:9px}
+.brief-byline b{color:var(--ink-soft);font-weight:700}
+.brief-side{grid-area:side;position:sticky;top:96px}
+.brief-cover{margin:0}
+.brief-cover a{display:block;border:1px solid var(--line-2);background:#fff;box-shadow:0 22px 44px rgba(20,22,26,.16);transition:transform .2s,box-shadow .2s}
+.brief-cover a:hover{transform:translateY(-3px);box-shadow:0 28px 54px rgba(20,22,26,.22)}
+.brief-cover img{width:100%;height:auto;display:block}
+.brief-cover figcaption{font-size:10px;line-height:1.7;color:var(--muted);margin-top:10px;letter-spacing:.02em}
+.brief-cover figcaption a{color:var(--ink-soft);font-weight:700;border-bottom:1px solid var(--line-2)}
+.brief-cover figcaption a:hover{color:var(--pink);border-color:var(--pink)}
+.brief-list{grid-area:list;list-style:none;margin:30px 0 0;padding:0;border-top:2px solid var(--ink)}
+.brief-item{display:grid;grid-template-columns:62px minmax(0,1fr);gap:20px;padding:24px 0 26px;border-bottom:1px solid var(--line-2)}
+.brief-no{font-family:var(--serif);font-weight:700;font-size:32px;line-height:1;color:var(--pink);letter-spacing:-.02em;padding-top:2px}
+.brief-item:nth-child(2) .brief-no,.brief-item:nth-child(4) .brief-no{color:var(--sky-deep)}
+.brief-item:nth-child(3) .brief-no,.brief-item:nth-child(5) .brief-no{color:var(--ink)}
+.brief-item h3{
+  font-family:var(--serif);font-weight:700;font-size:clamp(19px,2.2vw,24px);line-height:1.44;
+  color:var(--ink);letter-spacing:-.02em;margin-top:11px;
+}
+.brief-item p{font-size:13.5px;line-height:1.82;color:var(--body);margin-top:8px;max-width:62ch}
+.brief-item .brief-src{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:11.5px;color:var(--muted);margin-top:12px;max-width:none}
+.brief-src b{color:var(--ink-soft);font-weight:700}
+.brief-src .dot{color:var(--line-2)}
+.brief-src a{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:700;color:var(--ink);border-bottom:2px solid var(--pink);padding-bottom:1px;transition:color .15s,border-color .15s}
+.brief-src a:hover{color:var(--pink);border-color:var(--pink)}
+.brief-src a .ar{font-size:12px;line-height:1}
+.brief-note{font-size:11px;line-height:1.8;color:var(--muted);margin-top:24px;max-width:84ch;padding-top:16px;border-top:1px solid var(--line-2)}
+@media(max-width:980px){
+  .brief-grid{grid-template-columns:1fr;grid-template-areas:"head" "side" "list";row-gap:26px}
+  .brief-side{position:static;max-width:330px;margin:0 auto}
+  .brief-list{margin-top:0}
+}
+@media(max-width:860px){
+  .brief{padding:44px 0 54px}
+  .brief-head h2{font-size:clamp(24px,6.2vw,32px)}
+  .brief-item{grid-template-columns:44px minmax(0,1fr);gap:14px;padding:20px 0 22px}
+  .brief-no{font-size:24px}
+  .brief-item h3{font-size:18.5px}
+  .brief-item p{font-size:13px}
+  .brief-side{max-width:300px}
+}
 </style>
 <noscript><style>.rv{opacity:1;transform:none}</style></noscript>
 <link rel="stylesheet" href="/assets/ip-protect.css">
@@ -1003,6 +1092,7 @@ h1.mast em{font-style:normal;color:var(--pink)}
     </a>
     <nav class="nav" aria-label="주요 메뉴 / Main menu">
       <a href="#vol01" data-ko="창간호" data-en="Issue">창간호</a>
+      <a href="#brief01" data-ko="브리프" data-en="Brief">브리프</a>
       <a href="#book" data-ko="책 · 라이츠" data-en="Book · Rights">책 · 라이츠</a>
       <a href="#editor" data-ko="국장" data-en="Editor">국장</a>
       <a href="#interview" data-ko="네 코너" data-en="4 Corners">네 코너</a>
@@ -1327,6 +1417,119 @@ h1.mast em{font-style:normal;color:var(--pink)}
       </article>
 
     </div>
+  </div>
+</section>
+
+<!-- ================= BUSAN GLOBAL BRIEF · ISSUE 01 (2026.12.23) ================= -->
+<section class="brief" id="brief01" aria-labelledby="brief-title">
+  <div class="wrap">
+    <div class="brief-top">
+      <p class="sec-kicker" data-ko="LINSK GLOBAL · 부산 글로벌 브리프 · 제1호" data-en="LINSK GLOBAL · Busan Global Brief · No. 1">LINSK GLOBAL · 부산 글로벌 브리프 · 제1호</p>
+      <span class="brief-badge">ISSUE 01 · 2026.12.23</span>
+    </div>
+
+    <div class="brief-grid">
+      <div class="brief-head">
+        <h2 id="brief-title" data-ko="LINSK GLOBAL | 부산 글로벌 브리프 제1호 <em>(2026.12.23)</em>" data-en="LINSK GLOBAL | Busan Global Brief No. 1 <em>(23 Dec 2026)</em>">LINSK GLOBAL | 부산 글로벌 브리프 제1호 <em>(2026.12.23)</em></h2>
+        <p class="brief-sub" data-ko="부산에서 세계와 지역을 잇는 온라인 뉴스 — 오늘의 소식 5건" data-en="Online news from Busan, linking the city with the world — five stories for today">부산에서 세계와 지역을 잇는 온라인 뉴스 — 오늘의 소식 5건</p>
+        <p class="brief-byline" data-ko="발행인·편집인 <b>남지혜</b> · <b>주식회사 린스크</b>" data-en="Publisher &amp; Editor-in-Chief <b>Jihye Nam</b> · <b>LINSK Co., Ltd.</b>">발행인·편집인 <b>남지혜</b> · <b>주식회사 린스크</b></p>
+      </div>
+
+      <aside class="brief-side">
+        <figure class="brief-cover">
+          <a href="assets/brief01/linsk_global_magazine_01.png" target="_blank" rel="noopener" aria-label="LINSK GLOBAL 부산 글로벌 브리프 제1호 사진 매거진 크게 보기">
+            <img src="assets/brief01/linsk_global_magazine_01.png" width="1080" height="1350" loading="lazy" decoding="async" alt="LINSK GLOBAL 부산 글로벌 브리프 제1호 사진 매거진 — 부산 벡스코 야경 위에 5건의 헤드라인" data-alt-ko="LINSK GLOBAL 부산 글로벌 브리프 제1호 사진 매거진 — 부산 벡스코 야경 위에 5건의 헤드라인" data-alt-en="LINSK GLOBAL Busan Global Brief No. 1 photo magazine — five headlines over a night view of BEXCO, Busan">
+          </a>
+          <figcaption data-ko="사진 매거진 · ISSUE 01 · 사진: BEXCO / IAU, <a href='https://commons.wikimedia.org/wiki/File:BEXCO_in_Busan,_South_Korea_(iau2207a).jpg' target='_blank' rel='noopener'>CC BY 4.0, via Wikimedia Commons</a>" data-en="Photo magazine · Issue 01 · Photo: BEXCO / IAU, <a href='https://commons.wikimedia.org/wiki/File:BEXCO_in_Busan,_South_Korea_(iau2207a).jpg' target='_blank' rel='noopener'>CC BY 4.0, via Wikimedia Commons</a>">사진 매거진 · ISSUE 01 · 사진: BEXCO / IAU, <a href="https://commons.wikimedia.org/wiki/File:BEXCO_in_Busan,_South_Korea_(iau2207a).jpg" target="_blank" rel="noopener">CC BY 4.0, via Wikimedia Commons</a></figcaption>
+        </figure>
+      </aside>
+
+      <ol class="brief-list">
+
+        <li class="brief-item">
+          <span class="brief-no" aria-hidden="true">01</span>
+          <div class="brief-txt">
+            <span class="chip chip-pink" data-ko="오늘의 톱 · TODAY’S COVER" data-en="TODAY’S COVER">오늘의 톱 · TODAY’S COVER</span>
+            <h3 data-ko="부산에 뿌리내린 유학 출신 인재들, 정착의 열쇠는 한국어·전략·정보력" data-en="International graduates putting down roots in Busan — fluency, strategy and information">부산에 뿌리내린 유학 출신 인재들, 정착의 열쇠는 한국어·전략·정보력</h3>
+            <p data-ko="부산대 국제대학원을 졸업하고 부산 기업에서 일하는 베트남·우즈베키스탄 출신 청년들의 이야기입니다. 정착의 비결로 한국어 실력, 낯선 환경에 대한 유연성, 정보력을 꼽았습니다." data-en="Young graduates of Pusan National University’s graduate school of international studies, from Vietnam and Uzbekistan, now working at Busan companies. They name Korean fluency, adaptability to a new environment and access to information as the keys to settling in.">부산대 국제대학원을 졸업하고 부산 기업에서 일하는 베트남·우즈베키스탄 출신 청년들의 이야기입니다. 정착의 비결로 한국어 실력, 낯선 환경에 대한 유연성, 정보력을 꼽았습니다.</p>
+            <p class="brief-src">
+              <b data-ko="헤럴드경제" data-en="The Herald Business">헤럴드경제</b>
+              <span class="dot" aria-hidden="true">·</span>
+              <time datetime="2026-12-23">2026.12.23</time>
+              <span class="dot" aria-hidden="true">·</span>
+              <a href="https://biz.heraldcorp.com/article/10978441" target="_blank" rel="noopener"><span data-ko="원문 보기" data-en="Read the original">원문 보기</span><span class="ar" aria-hidden="true">→</span></a>
+            </p>
+          </div>
+        </li>
+
+        <li class="brief-item">
+          <span class="brief-no" aria-hidden="true">02</span>
+          <div class="brief-txt">
+            <span class="chip chip-sky" data-ko="비자·취업 · VISA &amp; JOB" data-en="VISA &amp; JOB">비자·취업 · VISA &amp; JOB</span>
+            <h3 data-ko="유학생 아르바이트·구직비자, 한국어 능력이 가른다" data-en="Korean proficiency to shape part-time work and job-seeking visas">유학생 아르바이트·구직비자, 한국어 능력이 가른다</h3>
+            <p data-ko="법무부가 유학생 시간제 취업의 한국어 요건과 구직비자(D-10) 체류 기간을 연계하는 제도 개편을 검토 중입니다. 시행 시점과 세부 기준은 아직 확정되지 않았습니다." data-en="The Ministry of Justice is reviewing a change that would tie Korean-language requirements to part-time work for international students and to the length of the D-10 job-seeking visa. The timing and details are not yet fixed.">법무부가 유학생 시간제 취업의 한국어 요건과 구직비자(D-10) 체류 기간을 연계하는 제도 개편을 검토 중입니다. 시행 시점과 세부 기준은 아직 확정되지 않았습니다.</p>
+            <p class="brief-src">
+              <b data-ko="코리아타임스" data-en="The Korea Times">코리아타임스</b>
+              <span class="dot" aria-hidden="true">·</span>
+              <time datetime="2026-12-03">2026.12.03</time>
+              <span class="dot" aria-hidden="true">·</span>
+              <a href="https://www.koreatimes.co.kr/southkorea/society/20261203/koreas-push-for-stricter-language-requirements-risks-losing-foreign-students" target="_blank" rel="noopener"><span data-ko="원문 보기" data-en="Read the original">원문 보기</span><span class="ar" aria-hidden="true">→</span></a>
+            </p>
+          </div>
+        </li>
+
+        <li class="brief-item">
+          <span class="brief-no" aria-hidden="true">03</span>
+          <div class="brief-txt">
+            <span class="chip chip-ink" data-ko="대학·행사 · CAMPUS" data-en="CAMPUS">대학·행사 · CAMPUS</span>
+            <h3 data-ko="경성대 취업박람회에 기업 16곳·유학생 600명" data-en="16 companies and 600 international students at Kyungsung University job fair">경성대 취업박람회에 기업 16곳·유학생 600명</h3>
+            <p data-ko="부산 지역 기업과 외국인 유학생을 한자리에서 이은 채용 면접과 비자 상담 현장입니다. 12월 7일 경성대학교 건학기념관에서 열렸습니다." data-en="A job fair linking Busan employers and international students for interviews, visa counselling and career consulting. It was held on 7 December at Kyungsung University.">부산 지역 기업과 외국인 유학생을 한자리에서 이은 채용 면접과 비자 상담 현장입니다. 12월 7일 경성대학교 건학기념관에서 열렸습니다.</p>
+            <p class="brief-src">
+              <b data-ko="부산일보" data-en="Busan Ilbo">부산일보</b>
+              <span class="dot" aria-hidden="true">·</span>
+              <time datetime="2026-12-07">2026.12.07</time>
+              <span class="dot" aria-hidden="true">·</span>
+              <a href="https://www.busan.com/view/newsunicollvill/view.php?code=2026120715041527306" target="_blank" rel="noopener"><span data-ko="원문 보기" data-en="Read the original">원문 보기</span><span class="ar" aria-hidden="true">→</span></a>
+            </p>
+          </div>
+        </li>
+
+        <li class="brief-item">
+          <span class="brief-no" aria-hidden="true">04</span>
+          <div class="brief-txt">
+            <span class="chip chip-sky" data-ko="공공기관 · POLICY" data-en="POLICY">공공기관 · POLICY</span>
+            <h3 data-ko="부산에 공공기관 14곳, 해양·무역·관광 집적" data-en="14 public institutions to relocate to Busan, clustering marine and trade agencies">부산에 공공기관 14곳, 해양·무역·관광 집적</h3>
+            <p data-ko="정부가 12월 23일 제2차 공공기관 지방이전 계획을 발표했습니다. 부산에는 14개 기관이 오며 해양공공기관 7곳과 KOTRA·KOICA 등이 포함됩니다. 부산시는 24일 회의를 열어 임시청사·주거·교육 등 정착 지원을 논의할 예정입니다." data-en="The government announced its second public-institution relocation plan on 23 December. Fourteen institutions are coming to Busan, including seven marine agencies, KOTRA and KOICA. The city is due to meet on 24 December on temporary offices, housing and education support.">정부가 12월 23일 제2차 공공기관 지방이전 계획을 발표했습니다. 부산에는 14개 기관이 오며 해양공공기관 7곳과 KOTRA·KOICA 등이 포함됩니다. 부산시는 24일 회의를 열어 임시청사·주거·교육 등 정착 지원을 논의할 예정입니다.</p>
+            <p class="brief-src">
+              <b data-ko="연합뉴스" data-en="Yonhap">연합뉴스</b>
+              <span class="dot" aria-hidden="true">·</span>
+              <time datetime="2026-12-23">2026.12.23</time>
+              <span class="dot" aria-hidden="true">·</span>
+              <a href="https://www.yna.co.kr/view/AKR20261223068251051" target="_blank" rel="noopener"><span data-ko="원문 보기" data-en="Read the original">원문 보기</span><span class="ar" aria-hidden="true">→</span></a>
+            </p>
+          </div>
+        </li>
+
+        <li class="brief-item">
+          <span class="brief-no" aria-hidden="true">05</span>
+          <div class="brief-txt">
+            <span class="chip chip-ink" data-ko="창업 · STARTUP" data-en="STARTUP">창업 · STARTUP</span>
+            <h3 data-ko="외국인 창업가·유학생 한자리, OASIS 창업 지원 안내" data-en="Foreign founders and international students meet — OASIS start-up support introduced">외국인 창업가·유학생 한자리, OASIS 창업 지원 안내</h3>
+            <p data-ko="부산글로벌도시재단과 부산기술창업투자원이 연 외국인 (예비)창업가 네트워킹 데이입니다. 12월 8일 부산유학생통합지원허브에서 열려 창업이민 인재양성 프로그램 OASIS와 창업 특강을 소개했습니다." data-en="A networking day for foreign (prospective) founders and international students, hosted by the Busan Global City Foundation and the Busan Institute of Technology &amp; Start-up Investment. Held on 8 December at the Busan international student support hub, it introduced the OASIS start-up immigration talent programme and two talks.">부산글로벌도시재단과 부산기술창업투자원이 연 외국인 (예비)창업가 네트워킹 데이입니다. 12월 8일 부산유학생통합지원허브에서 열려 창업이민 인재양성 프로그램 OASIS와 창업 특강을 소개했습니다.</p>
+            <p class="brief-src">
+              <b data-ko="부산광역시글로벌도시재단" data-en="Busan Global City Foundation">부산광역시글로벌도시재단</b>
+              <span class="dot" aria-hidden="true">·</span>
+              <time datetime="2026-12-10">2026.12.10</time>
+              <span class="dot" aria-hidden="true">·</span>
+              <a href="https://www.bgcf.or.kr/bbs/board.php?bo_table=info&amp;wr_id=337" target="_blank" rel="noopener"><span data-ko="원문 보기" data-en="Read the original">원문 보기</span><span class="ar" aria-hidden="true">→</span></a>
+            </p>
+          </div>
+        </li>
+
+      </ol>
+    </div>
+
+    <p class="brief-note" data-ko="이 브리프는 2026년 12월 보도된 각 매체 기사를 바탕으로 확인된 사실만 정리한 요약이며, 기사 원문과 사진의 저작권은 해당 매체에 있습니다. 자세한 내용은 각 원문 링크에서 확인해 주세요." data-en="This brief condenses verified facts from the reports cited above, all published in December 2026. The articles and photographs remain the property of each outlet; please follow the original links for the full story.">이 브리프는 2026년 12월 보도된 각 매체 기사를 바탕으로 확인된 사실만 정리한 요약이며, 기사 원문과 사진의 저작권은 해당 매체에 있습니다. 자세한 내용은 각 원문 링크에서 확인해 주세요.</p>
   </div>
 </section>
 
@@ -2107,6 +2310,7 @@ h1.mast em{font-style:normal;color:var(--pink)}
       <div class="ftr-col">
         <h4 data-ko="매거진" data-en="Magazine">매거진</h4>
         <a href="#vol01" data-ko="Vol.01 창간호" data-en="Vol.01">Vol.01 창간호</a>
+        <a href="#brief01" data-ko="부산 글로벌 브리프 제1호 (2026.12.23)" data-en="Busan Global Brief No. 1 (23 Dec 2026)">부산 글로벌 브리프 제1호 (2026.12.23)</a>
         <a href="#issue01-jie" data-ko="Issue 01 · Jie 인터뷰 (대만)" data-en="Issue 01 · the Jie interview (Taiwan)">Issue 01 · Jie 인터뷰 (대만)</a>
         <a href="#issue02-niyatbek" data-ko="Issue 02 · Niyatbek 인터뷰 (우즈베키스탄)" data-en="Issue 02 · the Niyatbek interview (Uzbekistan)">Issue 02 · Niyatbek 인터뷰 (우즈베키스탄)</a>
         <a href="#issue03-kitty" data-ko="Issue 03 · Kitty 인터뷰 지면 (홍콩)" data-en="Issue 03 · the Kitty interview, printed (Hong Kong)">Issue 03 · Kitty 인터뷰 지면 (홍콩)</a>
